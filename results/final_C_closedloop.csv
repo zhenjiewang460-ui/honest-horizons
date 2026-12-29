@@ -1,0 +1,17 @@
+sensing,controller,min_time_gap_s,share_below_0p9s,rms_jerk,strongest_braking,mean_time_gap_s,rms_accel,mean_smallest_distance_m,worst_smallest_distance_m
+clean,"reactive ACC, default",1.566,0.000,0.748,-1.791,1.853,0.628,5.044,1.703
+clean,"reactive ACC, tuned",1.620,0.000,0.488,-1.624,2.044,0.637,5.572,1.906
+clean,"preview, constant speed",1.734,0.000,0.662,-1.649,2.039,0.596,5.465,0.902
+clean,"preview, GRU",1.438,0.001,0.343,-1.116,1.937,0.480,5.764,0.442
+clean,"preview, GRU + 90 % bound",1.476,0.000,0.345,-1.181,1.983,0.482,5.895,0.822
+degraded,"reactive ACC, default",1.662,0.000,1.388,-2.095,2.104,0.686,5.625,1.408
+degraded,"reactive ACC, tuned",1.734,0.000,0.854,-1.850,2.251,0.659,6.062,1.991
+degraded,"preview, constant speed",1.839,0.000,1.296,-1.954,2.280,0.649,6.097,1.471
+degraded,"preview, GRU",1.655,0.000,0.550,-1.377,2.168,0.510,6.415,1.135
+degraded,"preview, GRU + 90 % bound",1.693,0.000,0.512,-1.272,2.295,0.496,6.830,2.115
+clean,"difference 5 minus 2",-0.144,0.000,-0.144,0.442,-0.062,-0.155,0.324
+clean,"  95 % lower",-0.186,0.000,-0.162,0.309,-0.095,-0.173,-0.016
+clean,"  95 % upper",-0.113,0.000,-0.124,0.548,-0.027,-0.136,0.644
+degraded,"difference 5 minus 2",-0.042,0.000,-0.342,0.578,0.044,-0.163,0.769
+degraded,"  95 % lower",-0.073,0.000,-0.361,0.463,0.007,-0.179,0.413
+degraded,"  95 % upper",-0.010,0.000,-0.324,0.709,0.082,-0.148,1.104

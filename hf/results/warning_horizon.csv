@@ -1,0 +1,57 @@
+controller,score,jolt above,shortest warning time,look ahead,threshold from B,jolts,recall,precision,warnings per min,median lead
+"reactive","constant acceleration",2,1,2,1.90,145,0.145,0.093,0.95,2.1
+"reactive","GRU",2,1,2,1.30,145,0.152,0.174,0.65,2.0
+"reactive","GRU with interval",2,1,2,1.70,145,0.166,0.166,0.76,2.1
+"reactive","true future (yardstick)",2,1,2,1.40,145,0.807,0.619,0.94,2.2
+"preview, accepted","constant acceleration",2,1,2,1.20,146,0.110,0.056,1.26,2.3
+"preview, accepted","GRU",2,1,2,0.50,146,0.082,0.060,0.97,2.0
+"preview, accepted","GRU with interval",2,1,2,0.70,146,0.123,0.058,1.52,2.0
+"preview, accepted","true future (yardstick)",2,1,2,1.30,146,0.390,0.338,0.84,2.3
+"reactive","constant acceleration",2,1,3,1.90,136,0.184,0.126,0.93,2.8
+"reactive","GRU",2,1,3,1.30,136,0.162,0.204,0.61,2.8
+"reactive","GRU with interval",2,1,3,1.70,136,0.184,0.205,0.69,2.6
+"reactive","true future (yardstick)",2,1,3,1.40,136,0.824,0.646,0.93,3.2
+"preview, accepted","constant acceleration",2,1,3,1.40,142,0.099,0.071,0.94,2.5
+"preview, accepted","GRU",2,1,3,0.50,142,0.113,0.086,0.97,2.3
+"preview, accepted","GRU with interval",2,1,3,0.70,142,0.162,0.077,1.47,2.5
+"preview, accepted","true future (yardstick)",2,1,3,1.30,142,0.423,0.373,0.84,3.3
+"reactive","constant acceleration",2,1,4,2.10,133,0.173,0.147,0.79,3.1
+"reactive","GRU",2,1,4,1.20,133,0.233,0.204,0.80,3.2
+"reactive","GRU with interval",2,1,4,1.60,133,0.218,0.175,0.89,2.6
+"reactive","true future (yardstick)",2,1,4,1.40,133,0.842,0.643,0.95,4.2
+"preview, accepted","constant acceleration",2,1,4,1.40,141,0.121,0.082,0.97,2.9
+"preview, accepted","GRU",2,1,4,0.90,141,0.071,0.097,0.65,3.5
+"preview, accepted","GRU with interval",2,1,4,1.30,141,0.085,0.083,0.91,3.5
+"preview, accepted","true future (yardstick)",2,1,4,1.30,141,0.454,0.382,0.87,4.2
+"reactive","constant acceleration",2,0.5,4,2.20,131,0.229,0.164,0.92,3.0
+"reactive","GRU",2,0.5,4,1.30,131,0.237,0.266,0.64,2.9
+"reactive","GRU with interval",2,0.5,4,1.70,131,0.244,0.243,0.74,2.3
+"reactive","true future (yardstick)",2,0.5,4,1.50,131,0.794,0.705,0.87,4.1
+"preview, accepted","constant acceleration",2,0.5,4,3.25,134,0.187,0.083,1.37,3.1
+"preview, accepted","GRU",2,0.5,4,1.00,134,0.239,0.197,0.74,1.0
+"preview, accepted","GRU with interval",2,0.5,4,1.40,134,0.231,0.155,0.92,1.3
+"preview, accepted","true future (yardstick)",2,0.5,4,1.40,134,0.515,0.429,0.91,3.5
+"reactive","constant acceleration",2,2,4,1.60,138,0.152,0.110,0.99,3.0
+"reactive","GRU",2,2,4,0.90,138,0.174,0.170,0.61,3.5
+"reactive","GRU with interval",2,2,4,1.10,138,0.181,0.134,0.81,3.6
+"reactive","true future (yardstick)",2,2,4,1.40,138,0.804,0.684,0.81,4.2
+"preview, accepted","constant acceleration",2,2,4,1.30,148,0.101,0.060,1.11,3.3
+"preview, accepted","GRU",2,2,4,0.80,148,0.081,0.083,0.75,4.0
+"preview, accepted","GRU with interval",2,2,4,1.30,148,0.061,0.073,0.69,3.9
+"preview, accepted","true future (yardstick)",2,2,4,1.30,148,0.318,0.350,0.67,4.4
+"reactive","constant acceleration",1.5,1,4,2.00,391,0.113,0.289,0.69,3.2
+"reactive","GRU",1.5,1,4,1.20,391,0.156,0.404,0.76,2.5
+"reactive","GRU with interval",1.5,1,4,1.60,391,0.164,0.365,0.84,2.7
+"reactive","true future (yardstick)",1.5,1,4,1.40,391,0.432,0.890,0.95,4.0
+"preview, accepted","constant acceleration",1.5,1,4,1.30,224,0.125,0.105,1.23,3.0
+"preview, accepted","GRU",1.5,1,4,0.90,224,0.071,0.162,0.59,3.9
+"preview, accepted","GRU with interval",1.5,1,4,1.30,224,0.116,0.149,0.87,3.6
+"preview, accepted","true future (yardstick)",1.5,1,4,1.30,224,0.375,0.466,0.86,4.0
+"reactive","constant acceleration",3,1,4,2.10,32,0.219,0.045,0.84,2.8
+"reactive","GRU",3,1,4,1.30,32,0.250,0.085,0.64,1.9
+"reactive","GRU with interval",3,1,4,1.70,32,0.312,0.094,0.71,1.9
+"reactive","true future (yardstick)",3,1,4,1.40,32,0.812,0.176,0.95,4.3
+"preview, accepted","constant acceleration",3,1,4,1.40,73,0.219,0.067,1.07,2.8
+"preview, accepted","GRU",3,1,4,0.90,73,0.137,0.073,0.69,2.5
+"preview, accepted","GRU with interval",3,1,4,1.30,73,0.192,0.070,0.96,2.9
+"preview, accepted","true future (yardstick)",3,1,4,1.30,73,0.479,0.236,0.87,4.1

@@ -1,0 +1,5 @@
+# Do variables of the step functions change size or class? (Octave, instrumented copies, 8 cases x 75 samples)
+74 variables in 5 step functions, 0 change size or class
+75 variables in 5 step functions, 0 change size or class
+75 variables in 5 step functions, 0 change size or class
+78 variables in 5 step functions, 0 change size or class

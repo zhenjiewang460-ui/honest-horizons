@@ -1,0 +1,9 @@
+expectation,verdict,evidence
+HA1,refuted,"context S at a jolt, preview minus reactive: US-101 +0.004 [-0.066, 0.062], I-80 +0.007 [-0.050, 0.065]"
+HA2,holds,"factor g at which the ranking by A turns: US-101 none, I-80 none"
+HA3,holds,"largest rank correlation of the context part with a measure of V2.4-HF: reactive 0.60, preview 0.69"
+HB1,not assessable,"B per minute on US-101, preview minus reactive +0.030 [-0.032, 0.085]; runs with two jolts or more: 9 and 19 of 120"
+HB2,holds,"rank correlation of B with jolts per minute: reactive 0.72, preview 0.89"
+HW1 reactive,refuted,"GRU, 3 to 5 s ahead: recall 0.12, precision 0.10, recall by chance 0.08"
+HW1 preview,refuted,"GRU, 3 to 5 s ahead: recall 0.09, precision 0.09, recall by chance 0.08"
+HW2,refuted,"half of the forecast error left, reactive, 3 to 5 s: recall 0.58, precision 0.45"

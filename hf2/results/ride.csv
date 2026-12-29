@@ -1,0 +1,13 @@
+group,controller,runs,minutes,rms,p99,jolts,jolts per min,A: M per min,A: M*S per min,mean context S at a jolt,B per min,runs with two jolts or more
+"B, development","reactive",24,25.6,0.501,1.536,14,0.546,0.677,0.535,0.791,0.099,4
+"B, development","preview, accepted",24,25.6,0.406,1.570,22,0.858,0.962,0.835,0.870,0.092,4
+"B, development","preview, guard off",24,25.6,0.351,1.190,4,0.156,0.248,0.214,0.869,0.000,0
+"US-101, C and C2","reactive",120,145.3,0.483,1.450,53,0.365,0.422,0.325,0.748,0.034,9
+"US-101, C and C2","preview, accepted",120,145.3,0.370,1.307,82,0.564,0.655,0.498,0.752,0.064,19
+"US-101, C and C2","preview, guard off",120,145.3,0.343,1.118,28,0.193,0.264,0.177,0.634,0.000,0
+"I-80","reactive",90,111.4,0.641,2.268,147,1.319,1.855,0.928,0.529,0.199,41
+"I-80","preview, accepted",90,111.4,0.513,2.098,128,1.148,1.509,0.760,0.537,0.316,36
+"I-80","preview, guard off",90,111.4,0.446,1.699,55,0.493,0.774,0.337,0.438,0.008,9
+"I-80 without cars with tracking faults","reactive",64,77.4,0.564,1.841,77,0.995,1.199,0.632,0.531,0.148,19
+"I-80 without cars with tracking faults","preview, accepted",64,77.4,0.439,1.685,73,0.944,1.013,0.545,0.562,0.244,22
+"I-80 without cars with tracking faults","preview, guard off",64,77.4,0.385,1.356,29,0.375,0.434,0.217,0.488,0.000,2

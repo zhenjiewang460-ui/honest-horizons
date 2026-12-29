@@ -1,0 +1,211 @@
+Honest Horizons acceptance, MATLAB R2026b, 2026-12-29 01:49:50
+
+---- T0 Environment
+3D Scenarios 26.2
+5G Toolbox 26.2
+6G Exploration Library for 5G Toolbox 26.2.4
+AUTOSAR Blockset 26.2
+Aerospace Blockset 26.2
+Aerospace Toolbox 26.2
+Antenna Toolbox 26.2
+Audio Toolbox 26.2
+Automated Driving Toolbox 26.2
+Bioinformatics Toolbox 26.2
+Bluetooth Toolbox 26.2
+C2000 Microcontroller Blockset 26.2
+Communications Toolbox 26.2
+Computer Vision Toolbox 26.2
+Control System Toolbox 26.2
+Curve Fitting Toolbox 26.2
+DDS Blockset 26.2
+DSP HDL Toolbox 26.2
+DSP System Toolbox 26.2
+Data Acquisition Toolbox 26.2
+Database Toolbox 26.2
+Datafeed Toolbox 26.2
+Deep Learning HDL Toolbox 26.2
+Deep Learning Toolbox 26.2
+Econometrics Toolbox 26.2
+Embedded Coder 26.2
+Financial Instruments Toolbox 26.2
+Financial Toolbox 26.2
+Fixed-Point Designer 26.2
+Fuzzy Logic Toolbox 26.2
+GPU Coder 26.2
+Global Optimization Toolbox 26.2
+HDL Coder 26.2
+HDL Verifier 26.2
+Image Acquisition Toolbox 26.2
+Image Processing Toolbox 26.2
+Industrial Communication Toolbox 26.2
+Instrument Control Toolbox 26.2
+LTE Toolbox 26.2
+MATLAB 26.2
+MATLAB Coder 26.2
+MATLAB Compiler 26.2
+MATLAB Compiler SDK 26.2
+MATLAB Copilot 26.2
+MATLAB Report Generator 26.2
+MATLAB Test 26.2
+Mapping Toolbox 26.2
+Medical Imaging Toolbox 26.2
+Mixed-Signal Blockset 26.2
+Model Predictive Control Toolbox 26.2
+Model-Based Calibration Toolbox 26.2
+Motor Control Blockset 26.2
+Navigation Toolbox 26.2
+Optimization Toolbox 26.2
+Parallel Computing Toolbox 26.2
+Partial Differential Equation Toolbox 26.2
+Phased Array System Toolbox 26.2
+Point Cloud Toolbox 26.2
+Powertrain Blockset 26.2
+Predictive Maintenance Toolbox 26.2
+RF Blockset 26.2
+RF PCB Toolbox 26.2
+RF Toolbox 26.2
+ROS Toolbox 26.2
+Radar Toolbox 26.2
+Raspberry Pi Blockset 26.2
+Reinforcement Learning Toolbox 26.2
+Requirements Toolbox 26.2
+Risk Management Toolbox 26.2
+Robotics System Toolbox 26.2
+Robust Control Toolbox 26.2
+Room Acoustics Simulation 26.2
+STM32 Microcontroller Blockset 26.2
+Satellite Communications Toolbox 26.2
+Sensor Fusion and Tracking Toolbox 26.2
+SerDes Toolbox 26.2
+Signal Integrity Toolbox 26.2
+Signal Processing Toolbox 26.2
+SimBiology 26.2
+SimEvents 26.2
+Simscape 26.2
+Simscape Battery 26.2
+Simscape Driveline 26.2
+Simscape Electrical 26.2
+Simscape Fluids 26.2
+Simscape Multibody 26.2
+Simulink 26.2
+Simulink 3D Animation 26.2
+Simulink Check 26.2
+Simulink Code Inspector 26.2
+Simulink Coder 26.2
+Simulink Compiler 26.2
+Simulink Control Design 26.2
+Simulink Copilot 26.2
+Simulink Coverage 26.2
+Simulink Design Optimization 26.2
+Simulink Design Verifier 26.2
+Simulink Desktop Real-Time 26.2
+Simulink FMU Builder 26.2
+Simulink Fault Analyzer 26.2
+Simulink PLC Coder 26.2
+Simulink Real-Time 26.2
+Simulink Report Generator 26.2
+Simulink Test 26.2
+SoC Blockset 26.2
+Stateflow 26.2
+Statistics and Machine Learning Toolbox 26.2
+Symbolic Math Toolbox 26.2
+System Composer 26.2
+System Identification Toolbox 26.2
+Text Analytics Toolbox 26.2
+UAV Toolbox 26.2
+Vehicle Dynamics Blockset 26.2
+Vehicle Network Toolbox 26.2
+Vision HDL Toolbox 26.2
+Visual Inspection Toolbox 26.2
+WLAN Toolbox 26.2
+Wavelet Toolbox 26.2
+Wireless HDL Toolbox 26.2
+Wireless Network Toolbox 26.2
+Wireless Testbench 26.2
+GLNXA64
+C compiler: gcc
+T0 PASS 
+
+---- T1 Syntax check of all files
+149 files, 0 with syntax errors
+T1 PASS 
+
+---- T2 Unit tests
+PASS  tGradient          back-propagation vs finite differences: max error 4.1e-11
+PASS  tBlank             inputs with K = 0 do not change when all leaders are changed
+PASS  tCausal            9037 windows: inputs identical after the future was randomised
+PASS  tLeaky             zero-phase filter reacts to the future (1.98 m), as intended for targets only
+PASS  tKalmanTwin        recursive vs batch Kalman filter: max difference 0.0e+00
+PASS  tWaveExact         max error 0.000 m up to 4.8 s (interpolation only)
+PASS  tEligibility       1 of 18070 eligible windows lost their future (no survivorship selection)
+PASS  tDelayedFeedback   a 5 s forecast issued at t influences intervals from t+5 s on, not earlier
+PASS  tConformal         mean coverage 0.903 for nominal 0.900
+PASS  tEmbargo           skipped: full data not present
+PASS  tStepTwin          98 forecasts, max |recursive - batch| = 0.0000 m
+PASS  tClosedLoop        4 controllers with noise, drop-outs and latency: finite, smallest gap 0.6 m
+T2 PASS 
+
+---- T3 Edge cases and future scrambling
+Edge cases, MATLAB 26.2.0.3468271 (R2026b) Update 2
+1  future scrambled after t* = 269 s: 9037 windows, largest input change 0 (recorded data)
+2  control: zero-phase speed at t0 does change, by up to 206 m/s
+3  5 % NaN and 1 % Inf in the sensors: finite, smallest distance 3.21 m (clean 3.24 m)
+4  leader lost for 2 s: finite, largest gap change 0.09 m
+5  sensor starts 0.5 s late: finite, smallest distance 3.24 m
+6  tracks of 1, 2, 6, 41 and 45 samples run
+7  standing leader: ego stops, smallest distance 2.00 m, final speed 0.000 m/s
+8  20000 random controller inputs: finite, lowest command -8.00 m/s^2, largest jerk 20.0 m/s^3
+9  2000 random predictor inputs: 0 not finite, negative or without width
+edge cases PASSED
+T3 PASS 
+
+---- T4 Closed loop against stored V1 numbers
+closed loop, 24 runs: largest difference to the stored reference 5.0e-09
+T4 PASS 
+
+---- T5 One-minute demo
+
+17544 forecasts for 378 vehicles. RMSE [m] at 1 2 3 4 5 s and mean over the horizon
+constant speed     0.82  2.01  3.61  5.64  8.02  4.12   expected 5 s: 8.02   ok 
+GRU, 1 leader      0.62  1.32  2.26  3.58  5.34  2.66   expected 5 s: 5.34   ok 
+GRU, 4 leaders     0.60  1.24  1.95  2.76  3.71  2.05   expected 5 s: 3.71   ok 
+90 % intervals cover 90.0 / 89.6 / 89.5 % of the outcomes at 1 / 3 / 5 s
+Following vehicle 507: rms jerk 0.58 m/s^3 (tuned reactive ACC) and 0.29 m/s^3 (forecast preview)
+T5 PASS 
+
+---- T6 Locked test repeated from frozen weights
+cv     RMSE at 5 s 7.434 m, published 7.434 m
+idm    RMSE at 5 s 4.699 m, published 4.699 m
+ridge  RMSE at 5 s 3.745 m, published 3.745 m
+gru    RMSE at 5 s 3.373 m, published 3.373 m
+81713 windows of 1286 vehicles, never used for training
+T6 PASS 
+
+---- T7 Simulink model: build, compile, 24 runs, negative control
+[警告: The model name 'hh_closed_loop' is shadowing another name
+in the MATLAB workspace or path. Type "which -all
+hh_closed_loop" at the command line to find the other uses of
+this name. You should change the name of the model to avoid
+problems.] 
+[> 位置：<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('build_hh_model', '<project>/simulink/build_hh_model.m', 24)" style="font-weight:bold">build_hh_model</a> (<a href="matlab: opentoline('<project>/simulink/build_hh_model.m',24,0)">第 24 行</a>)
+位置: <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_simulink', '<project>/simulink/run_simulink.m', 19)" style="font-weight:bold">run_simulink</a> (<a href="matlab: opentoline('<project>/simulink/run_simulink.m',19,0)">第 19 行</a>)
+位置: <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('tum_acceptance>simulinkTest', '<project>/tum_acceptance.m', 77)" style="font-weight:bold">tum_acceptance>simulinkTest</a> (<a href="matlab: opentoline('<project>/tum_acceptance.m',77,0)">第 77 行</a>)
+位置: <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('tum_acceptance>@()simulinkTest(out)', '<project>/tum_acceptance.m', 25)" style="font-weight:bold">tum_acceptance>@()simulinkTest(out)</a> (<a href="matlab: opentoline('<project>/tum_acceptance.m',25,0)">第 25 行</a>)
+位置: <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('tum_acceptance', '<project>/tum_acceptance.m', 32)" style="font-weight:bold">tum_acceptance</a> (<a href="matlab: opentoline('<project>/tum_acceptance.m',32,0)">第 32 行</a>)] 
+stage 1 build    ok: <project>/simulink/hh_closed_loop.slx
+stage 2 compile  ok
+stage 3 compare  24 runs, largest deviation 7.1e-15
+stage 4 control  deviation 3.8e-02 with a wrong actuator lag (must be large)
+SIMULINK ACCEPTANCE PASSED
+T7 PASS 
+
+---- T8 Network against gruLayer
+hand-written GRU vs dlnetwork, same update gate:                          max |difference| = 1.85e+00
+hand-written GRU vs dlnetwork, complementary update gate (signs changed): max |difference| = 4.17e-07
+gruLayer uses the complementary update gate (signs changed)
+T8 PASS 
+
+---- T9 LSTM trained with the toolbox
+T9 NOT RUN only with tum_acceptance('full'), Deep Learning Toolbox and blocks A, B from the V1 package
+
+ACCEPTED: 9 passed, 0 failed, 1 not run. Results: acceptance/20261229_014950_MATLAB_R2026b

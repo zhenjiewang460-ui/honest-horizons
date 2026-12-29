@@ -1,0 +1,7 @@
+dry run: model graph complete, NO .slx written
+blocks 131, lines 145, MATLAB Function blocks 6
+fault case 1 mode 0: max |graph - reference|  gap 0.0e+00  v 0.0e+00  cmd 0.0e+00  p 0.0e+00  half 0.0e+00
+fault case 1 mode 3: max |graph - reference|  gap 0.0e+00  v 0.0e+00  cmd 0.0e+00  p 0.0e+00  half 0.0e+00
+fault case 2 mode 0: max |graph - reference|  gap 0.0e+00  v 0.0e+00  cmd 0.0e+00  p 0.0e+00  half 0.0e+00
+fault case 2 mode 3: max |graph - reference|  gap 0.0e+00  v 0.0e+00  cmd 0.0e+00  p 0.0e+00  half 0.0e+00
+dry run PASSED (wiring equals reference; not a Simulink result)

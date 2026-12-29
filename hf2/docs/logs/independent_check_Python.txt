@@ -1,0 +1,5 @@
+Python, tests/independent_check.py
+('I-80', 1) jolts 147  M/min 1.855  M*S/min 0.928  S 0.529  B/min 0.199
+('I-80', 2) jolts 128  M/min 1.509  M*S/min 0.760  S 0.537  B/min 0.316
+('US-101', 1) jolts 53  M/min 0.422  M*S/min 0.325  S 0.748  B/min 0.034
+('US-101', 2) jolts 82  M/min 0.655  M*S/min 0.498  S 0.752  B/min 0.064

@@ -1,0 +1,101 @@
+C2, all: 60 runs
+                                   contact  <1.5 m  mean   worst  jerk  time gap | from 4 s: contact <1.5 m
+reactive, tuned                       0       0    8.52   1.62  0.477   1.96    |              0      0
+repaired (GRU + bound + fallback)     0       0    8.27   2.05  0.348   1.86    |              0      0
+  without bound                       0       3    7.91   1.01  0.348   1.76    |              0      3
+  without fallback (V1 frozen)        0       2    8.08   0.69  0.365   1.86    |              0      2
+  fixed intervals                     0       0    8.29   2.05  0.351   1.87    |              0      0
+  one visible leader                  0       0    8.26   2.05  0.359   1.89    |              0      0
+  training seed 2                     0       0    8.33   2.05  0.367   1.87    |              0      0
+  training seed 3                     0       0    8.30   2.05  0.347   1.87    |              0      0
+preview, constant speed               0       1    8.62   1.49  0.675   1.98    |              0      1
+C2, without tracking faults: 58 runs
+                                   contact  <1.5 m  mean   worst  jerk  time gap | from 4 s: contact <1.5 m
+reactive, tuned                       0       0    8.37   1.62  0.473   1.96    |              0      0
+repaired (GRU + bound + fallback)     0       0    8.12   2.05  0.347   1.87    |              0      0
+  without bound                       0       3    7.76   1.01  0.347   1.77    |              0      3
+  without fallback (V1 frozen)        0       2    7.93   0.69  0.365   1.86    |              0      2
+  fixed intervals                     0       0    8.16   2.05  0.350   1.88    |              0      0
+  one visible leader                  0       0    8.11   2.05  0.358   1.89    |              0      0
+  training seed 2                     0       0    8.20   2.05  0.365   1.87    |              0      0
+  training seed 3                     0       0    8.16   2.05  0.347   1.87    |              0      0
+preview, constant speed               0       1    8.46   1.49  0.668   1.99    |              0      1
+C2, with tracking faults: 2 runs
+                                   contact  <1.5 m  mean   worst  jerk  time gap | from 4 s: contact <1.5 m
+reactive, tuned                       0       0   12.76  12.13  0.614   1.86    |              0      0
+repaired (GRU + bound + fallback)     0       0   12.40  11.41  0.371   1.68    |              0      0
+  without bound                       0       0   12.08  10.77  0.381   1.65    |              0      0
+  without fallback (V1 frozen)        0       0   12.26  11.41  0.371   1.67    |              0      0
+  fixed intervals                     0       0   12.27  11.16  0.378   1.69    |              0      0
+  one visible leader                  0       0   12.42  11.45  0.366   1.69    |              0      0
+  training seed 2                     0       0   12.31  11.23  0.409   1.70    |              0      0
+  training seed 3                     0       0   12.27  11.15  0.372   1.69    |              0      0
+preview, constant speed               0       0   13.37  13.34  0.856   1.91    |              0      0
+I-80, all: 90 runs
+                                   contact  <1.5 m  mean   worst  jerk  time gap | from 4 s: contact <1.5 m
+reactive, tuned                       0       0    7.71   1.62  0.641   2.10    |              0      0
+repaired (GRU + bound + fallback)     0       0    7.97   1.84  0.446   2.14    |              0      0
+  without bound                       1      10    7.27  -3.94  0.481   1.89    |              1     10
+  without fallback (V1 frozen)        0       2    7.81   0.65  0.449   2.13    |              0      2
+  fixed intervals                     0       0    8.01   1.83  0.461   2.16    |              0      0
+  one visible leader                  0       0    8.04   1.99  0.480   2.18    |              0      0
+  training seed 2                     0       0    7.89   1.99  0.452   2.13    |              0      0
+  training seed 3                     0       0    8.02   1.87  0.451   2.15    |              0      0
+preview, constant speed               0       0    7.80   1.68  0.847   2.10    |              0      0
+I-80, without tracking faults: 64 runs
+                                   contact  <1.5 m  mean   worst  jerk  time gap | from 4 s: contact <1.5 m
+reactive, tuned                       0       0    7.92   1.62  0.564   2.08    |              0      0
+repaired (GRU + bound + fallback)     0       0    8.24   2.02  0.385   2.09    |              0      0
+  without bound                       0       5    7.57   0.29  0.411   1.88    |              0      5
+  without fallback (V1 frozen)        0       1    8.08   0.65  0.387   2.08    |              0      1
+  fixed intervals                     0       0    8.29   2.02  0.402   2.12    |              0      0
+  one visible leader                  0       0    8.33   1.99  0.427   2.14    |              0      0
+  training seed 2                     0       0    8.14   2.00  0.400   2.09    |              0      0
+  training seed 3                     0       0    8.27   2.02  0.394   2.10    |              0      0
+preview, constant speed               0       0    8.00   1.68  0.780   2.08    |              0      0
+I-80, with tracking faults: 26 runs
+                                   contact  <1.5 m  mean   worst  jerk  time gap | from 4 s: contact <1.5 m
+reactive, tuned                       0       0    7.22   1.67  0.831   2.14    |              0      0
+repaired (GRU + bound + fallback)     0       0    7.32   1.84  0.594   2.24    |              0      0
+  without bound                       1       5    6.52  -3.94  0.652   1.92    |              1      5
+  without fallback (V1 frozen)        0       1    7.14   0.67  0.602   2.24    |              0      1
+  fixed intervals                     0       0    7.33   1.83  0.607   2.25    |              0      0
+  one visible leader                  0       0    7.34   1.99  0.612   2.30    |              0      0
+  training seed 2                     0       0    7.30   1.99  0.580   2.21    |              0      0
+  training seed 3                     0       0    7.43   1.87  0.592   2.25    |              0      0
+preview, constant speed               0       0    7.31   1.78  1.012   2.15    |              0      0
+guard: C2   none 0 reactive, tuned                      runs 60 contacts 0 smallest 1.62 contact speed 0.0 jerk 0.477 time gap 1.96 below 0.9 s 0.000
+guard: C2   none 0 V2: GRU + bound + fallback + guard   runs 60 contacts 0 smallest 2.14 contact speed 0.0 jerk 0.369 time gap 1.86 below 0.9 s 0.000
+guard: I-80 none 0 reactive, tuned                      runs 90 contacts 0 smallest 1.62 contact speed 0.0 jerk 0.641 time gap 2.10 below 0.9 s 0.000
+guard: I-80 none 0 V2: GRU + bound + fallback + guard   runs 90 contacts 0 smallest 1.84 contact speed 0.0 jerk 0.513 time gap 2.14 below 0.9 s 0.000
+guard: C    brake 2 reactive, tuned                      runs 55 contacts 0 smallest 1.64 contact speed 0.0 jerk 0.464 time gap 1.86 below 0.9 s 0.000
+guard: C    brake 2 V2: GRU + bound + fallback + guard   runs 55 contacts 0 smallest 1.40 contact speed 0.0 jerk 0.969 time gap 1.77 below 0.9 s 0.000
+guard: C    brake 4 reactive, tuned                      runs 55 contacts 0 smallest 1.10 contact speed 0.0 jerk 0.695 time gap 1.63 below 0.9 s 0.003
+guard: C    brake 4 V2: GRU + bound + fallback + guard   runs 55 contacts 0 smallest 0.84 contact speed 0.0 jerk 0.875 time gap 1.65 below 0.9 s 0.015
+guard: C    brake 6 reactive, tuned                      runs 55 contacts 0 smallest 1.03 contact speed 0.0 jerk 0.833 time gap 1.58 below 0.9 s 0.011
+guard: C    brake 6 V2: GRU + bound + fallback + guard   runs 55 contacts 0 smallest 0.56 contact speed 0.0 jerk 0.932 time gap 1.51 below 0.9 s 0.057
+guard: C    brake 8 reactive, tuned                      runs 55 contacts 0 smallest 1.03 contact speed 0.0 jerk 0.926 time gap 1.60 below 0.9 s 0.010
+guard: C    brake 8 V2: GRU + bound + fallback + guard   runs 55 contacts 0 smallest 0.38 contact speed 0.0 jerk 1.061 time gap 1.49 below 0.9 s 0.111
+guard: C    cutin 4.5 reactive, tuned                      runs 47 contacts 0 smallest 2.65 contact speed 0.0 jerk 0.898 time gap 1.93 below 0.9 s 0.000
+guard: C    cutin 4.5 V2: GRU + bound + fallback + guard   runs 47 contacts 0 smallest 3.67 contact speed 0.0 jerk 0.820 time gap 2.00 below 0.9 s 0.006
+brake 2  reactive, tuned                    runs 55 contacts 0 <1.5 m 0 mean 1.82 worst 1.64 contact speed 0.0 m/s
+brake 2  repaired (GRU + bound + fallback)  runs 55 contacts 0 <1.5 m 23 mean 1.49 worst 0.65 contact speed 0.0 m/s
+brake 2    without bound                    runs 55 contacts 54 <1.5 m 55 mean -5.51 worst -7.67 contact speed 1.5 m/s
+brake 2  preview, constant speed            runs 55 contacts 0 <1.5 m 0 mean 1.77 worst 1.69 contact speed 0.0 m/s
+brake 4  reactive, tuned                    runs 55 contacts 0 <1.5 m 44 mean 1.33 worst 1.10 contact speed 0.0 m/s
+brake 4  repaired (GRU + bound + fallback)  runs 55 contacts 11 <1.5 m 50 mean 0.46 worst -1.69 contact speed 2.3 m/s
+brake 4    without bound                    runs 55 contacts 54 <1.5 m 55 mean -5.64 worst -7.66 contact speed 1.4 m/s
+brake 4  preview, constant speed            runs 55 contacts 0 <1.5 m 3 mean 1.72 worst 1.32 contact speed 0.0 m/s
+brake 6  reactive, tuned                    runs 55 contacts 0 <1.5 m 46 mean 1.26 worst 1.03 contact speed 0.0 m/s
+brake 6  repaired (GRU + bound + fallback)  runs 55 contacts 9 <1.5 m 50 mean 0.59 worst -2.18 contact speed 2.2 m/s
+brake 6    without bound                    runs 55 contacts 54 <1.5 m 55 mean -5.54 worst -7.64 contact speed 1.2 m/s
+brake 6  preview, constant speed            runs 55 contacts 0 <1.5 m 36 mean 1.27 worst 0.44 contact speed 0.0 m/s
+brake 8  reactive, tuned                    runs 55 contacts 0 <1.5 m 42 mean 1.29 worst 1.03 contact speed 0.0 m/s
+brake 8  repaired (GRU + bound + fallback)  runs 55 contacts 6 <1.5 m 49 mean 0.76 worst -1.71 contact speed 2.4 m/s
+brake 8    without bound                    runs 55 contacts 54 <1.5 m 55 mean -5.54 worst -7.64 contact speed 1.2 m/s
+brake 8  preview, constant speed            runs 55 contacts 0 <1.5 m 43 mean 1.03 worst 0.33 contact speed 0.0 m/s
+cut-in: 47 runs, in 0 the car already overlaps at once and no controller can avoid it (left out)
+cutin 4.5  reactive, tuned                    runs 47 contacts 0 <1.5 m 0 mean 9.79 worst 2.65 contact speed 0.0 m/s
+cutin 4.5  repaired (GRU + bound + fallback)  runs 47 contacts 0 <1.5 m 0 mean 8.56 worst 3.67 contact speed 0.0 m/s
+cutin 4.5    without bound                    runs 47 contacts 0 <1.5 m 0 mean 8.36 worst 2.40 contact speed 0.0 m/s
+cutin 4.5  preview, constant speed            runs 47 contacts 0 <1.5 m 0 mean 9.89 worst 1.73 contact speed 0.0 m/s

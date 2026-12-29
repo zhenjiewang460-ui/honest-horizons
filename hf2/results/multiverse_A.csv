@@ -1,0 +1,2161 @@
+road,jolt limit,T10,curve,jc,beta,ride before the start,ratio g=0,ratio g=1,ratio g=infinity,ranking turns at g
+US-101,1.5,5,exponential,1,0,counted from the start,0.895,0.910,0.935,NaN
+I-80,1.5,5,exponential,1,0,counted from the start,0.763,0.752,0.728,NaN
+US-101,1.5,5,exponential,1,0,calm,0.895,0.932,0.988,NaN
+I-80,1.5,5,exponential,1,0,calm,0.763,0.782,0.815,NaN
+US-101,1.5,5,exponential,1,0.25,counted from the start,0.786,0.798,0.818,NaN
+I-80,1.5,5,exponential,1,0.25,counted from the start,0.668,0.658,0.638,NaN
+US-101,1.5,5,exponential,1,0.25,calm,0.786,0.817,0.865,NaN
+I-80,1.5,5,exponential,1,0.25,calm,0.668,0.687,0.720,NaN
+US-101,1.5,5,exponential,1,0.5,counted from the start,0.699,0.709,0.725,NaN
+I-80,1.5,5,exponential,1,0.5,counted from the start,0.587,0.579,0.562,NaN
+US-101,1.5,5,exponential,1,0.5,calm,0.699,0.726,0.768,NaN
+I-80,1.5,5,exponential,1,0.5,calm,0.587,0.606,0.639,NaN
+US-101,1.5,5,exponential,1,0.75,counted from the start,0.629,0.638,0.652,NaN
+I-80,1.5,5,exponential,1,0.75,counted from the start,0.518,0.512,0.499,NaN
+US-101,1.5,5,exponential,1,0.75,calm,0.629,0.653,0.690,NaN
+I-80,1.5,5,exponential,1,0.75,calm,0.518,0.537,0.568,NaN
+US-101,1.5,5,exponential,2,0,counted from the start,0.895,0.898,0.902,NaN
+I-80,1.5,5,exponential,2,0,counted from the start,0.763,0.744,0.712,NaN
+US-101,1.5,5,exponential,2,0,calm,0.895,0.918,0.948,NaN
+I-80,1.5,5,exponential,2,0,calm,0.763,0.779,0.801,NaN
+US-101,1.5,5,exponential,2,0.25,counted from the start,0.786,0.788,0.791,NaN
+I-80,1.5,5,exponential,2,0.25,counted from the start,0.668,0.650,0.622,NaN
+US-101,1.5,5,exponential,2,0.25,calm,0.786,0.807,0.833,NaN
+I-80,1.5,5,exponential,2,0.25,calm,0.668,0.684,0.706,NaN
+US-101,1.5,5,exponential,2,0.5,counted from the start,0.699,0.701,0.703,NaN
+I-80,1.5,5,exponential,2,0.5,counted from the start,0.587,0.572,0.547,NaN
+US-101,1.5,5,exponential,2,0.5,calm,0.699,0.718,0.741,NaN
+I-80,1.5,5,exponential,2,0.5,calm,0.587,0.603,0.624,NaN
+US-101,1.5,5,exponential,2,0.75,counted from the start,0.629,0.631,0.634,NaN
+I-80,1.5,5,exponential,2,0.75,counted from the start,0.518,0.506,0.485,NaN
+US-101,1.5,5,exponential,2,0.75,calm,0.629,0.646,0.668,NaN
+I-80,1.5,5,exponential,2,0.75,calm,0.518,0.533,0.554,NaN
+US-101,1.5,5,exponential,4,0,counted from the start,0.895,0.892,0.890,NaN
+I-80,1.5,5,exponential,4,0,counted from the start,0.763,0.740,0.706,NaN
+US-101,1.5,5,exponential,4,0,calm,0.895,0.912,0.933,NaN
+I-80,1.5,5,exponential,4,0,calm,0.763,0.780,0.800,NaN
+US-101,1.5,5,exponential,4,0.25,counted from the start,0.786,0.784,0.781,NaN
+I-80,1.5,5,exponential,4,0.25,counted from the start,0.668,0.647,0.616,NaN
+US-101,1.5,5,exponential,4,0.25,calm,0.786,0.802,0.820,NaN
+I-80,1.5,5,exponential,4,0.25,calm,0.668,0.684,0.704,NaN
+US-101,1.5,5,exponential,4,0.5,counted from the start,0.699,0.697,0.695,NaN
+I-80,1.5,5,exponential,4,0.5,counted from the start,0.587,0.569,0.542,NaN
+US-101,1.5,5,exponential,4,0.5,calm,0.699,0.714,0.731,NaN
+I-80,1.5,5,exponential,4,0.5,calm,0.587,0.602,0.621,NaN
+US-101,1.5,5,exponential,4,0.75,counted from the start,0.629,0.628,0.627,NaN
+I-80,1.5,5,exponential,4,0.75,counted from the start,0.518,0.503,0.480,NaN
+US-101,1.5,5,exponential,4,0.75,calm,0.629,0.643,0.659,NaN
+I-80,1.5,5,exponential,4,0.75,calm,0.518,0.533,0.551,NaN
+US-101,1.5,5,hyperbola,1,0,counted from the start,0.895,0.907,0.926,NaN
+I-80,1.5,5,hyperbola,1,0,counted from the start,0.763,0.742,0.701,NaN
+US-101,1.5,5,hyperbola,1,0,calm,0.895,0.929,0.981,NaN
+I-80,1.5,5,hyperbola,1,0,calm,0.763,0.781,0.809,NaN
+US-101,1.5,5,hyperbola,1,0.25,counted from the start,0.786,0.795,0.810,NaN
+I-80,1.5,5,hyperbola,1,0.25,counted from the start,0.668,0.649,0.613,NaN
+US-101,1.5,5,hyperbola,1,0.25,calm,0.786,0.815,0.860,NaN
+I-80,1.5,5,hyperbola,1,0.25,calm,0.668,0.685,0.713,NaN
+US-101,1.5,5,hyperbola,1,0.5,counted from the start,0.699,0.707,0.719,NaN
+I-80,1.5,5,hyperbola,1,0.5,counted from the start,0.587,0.571,0.540,NaN
+US-101,1.5,5,hyperbola,1,0.5,calm,0.699,0.724,0.763,NaN
+I-80,1.5,5,hyperbola,1,0.5,calm,0.587,0.604,0.631,NaN
+US-101,1.5,5,hyperbola,1,0.75,counted from the start,0.629,0.636,0.647,NaN
+I-80,1.5,5,hyperbola,1,0.75,counted from the start,0.518,0.504,0.478,NaN
+US-101,1.5,5,hyperbola,1,0.75,calm,0.629,0.651,0.685,NaN
+I-80,1.5,5,hyperbola,1,0.75,calm,0.518,0.534,0.560,NaN
+US-101,1.5,5,hyperbola,2,0,counted from the start,0.895,0.894,0.893,NaN
+I-80,1.5,5,hyperbola,2,0,counted from the start,0.763,0.735,0.695,NaN
+US-101,1.5,5,hyperbola,2,0,calm,0.895,0.915,0.941,NaN
+I-80,1.5,5,hyperbola,2,0,calm,0.763,0.777,0.796,NaN
+US-101,1.5,5,hyperbola,2,0.25,counted from the start,0.786,0.785,0.784,NaN
+I-80,1.5,5,hyperbola,2,0.25,counted from the start,0.668,0.643,0.606,NaN
+US-101,1.5,5,hyperbola,2,0.25,calm,0.786,0.804,0.826,NaN
+I-80,1.5,5,hyperbola,2,0.25,calm,0.668,0.681,0.699,NaN
+US-101,1.5,5,hyperbola,2,0.5,counted from the start,0.699,0.699,0.698,NaN
+I-80,1.5,5,hyperbola,2,0.5,counted from the start,0.587,0.565,0.532,NaN
+US-101,1.5,5,hyperbola,2,0.5,calm,0.699,0.715,0.736,NaN
+I-80,1.5,5,hyperbola,2,0.5,calm,0.587,0.600,0.616,NaN
+US-101,1.5,5,hyperbola,2,0.75,counted from the start,0.629,0.629,0.630,NaN
+I-80,1.5,5,hyperbola,2,0.75,counted from the start,0.518,0.499,0.470,NaN
+US-101,1.5,5,hyperbola,2,0.75,calm,0.629,0.644,0.663,NaN
+I-80,1.5,5,hyperbola,2,0.75,calm,0.518,0.530,0.546,NaN
+US-101,1.5,5,hyperbola,4,0,counted from the start,0.895,0.888,0.881,NaN
+I-80,1.5,5,hyperbola,4,0,counted from the start,0.763,0.733,0.693,NaN
+US-101,1.5,5,hyperbola,4,0,calm,0.895,0.909,0.925,NaN
+I-80,1.5,5,hyperbola,4,0,calm,0.763,0.778,0.795,NaN
+US-101,1.5,5,hyperbola,4,0.25,counted from the start,0.786,0.781,0.774,NaN
+I-80,1.5,5,hyperbola,4,0.25,counted from the start,0.668,0.641,0.604,NaN
+US-101,1.5,5,hyperbola,4,0.25,calm,0.786,0.799,0.814,NaN
+I-80,1.5,5,hyperbola,4,0.25,calm,0.668,0.681,0.697,NaN
+US-101,1.5,5,hyperbola,4,0.5,counted from the start,0.699,0.695,0.690,NaN
+I-80,1.5,5,hyperbola,4,0.5,counted from the start,0.587,0.563,0.530,NaN
+US-101,1.5,5,hyperbola,4,0.5,calm,0.699,0.712,0.726,NaN
+I-80,1.5,5,hyperbola,4,0.5,calm,0.587,0.599,0.614,NaN
+US-101,1.5,5,hyperbola,4,0.75,counted from the start,0.629,0.626,0.623,NaN
+I-80,1.5,5,hyperbola,4,0.75,counted from the start,0.518,0.497,0.468,NaN
+US-101,1.5,5,hyperbola,4,0.75,calm,0.629,0.641,0.654,NaN
+I-80,1.5,5,hyperbola,4,0.75,calm,0.518,0.530,0.543,NaN
+US-101,1.5,5,ramp,1,0,counted from the start,0.895,0.918,0.956,NaN
+I-80,1.5,5,ramp,1,0,counted from the start,0.763,0.762,0.761,NaN
+US-101,1.5,5,ramp,1,0,calm,0.895,0.935,0.999,NaN
+I-80,1.5,5,ramp,1,0,calm,0.763,0.786,0.826,NaN
+US-101,1.5,5,ramp,1,0.25,counted from the start,0.786,0.804,0.835,NaN
+I-80,1.5,5,ramp,1,0.25,counted from the start,0.668,0.667,0.667,NaN
+US-101,1.5,5,ramp,1,0.25,calm,0.786,0.820,0.875,NaN
+I-80,1.5,5,ramp,1,0.25,calm,0.668,0.691,0.733,NaN
+US-101,1.5,5,ramp,1,0.5,counted from the start,0.699,0.714,0.739,NaN
+I-80,1.5,5,ramp,1,0.5,counted from the start,0.587,0.587,0.588,NaN
+US-101,1.5,5,ramp,1,0.5,calm,0.699,0.729,0.776,NaN
+I-80,1.5,5,ramp,1,0.5,calm,0.587,0.611,0.653,NaN
+US-101,1.5,5,ramp,1,0.75,counted from the start,0.629,0.642,0.663,NaN
+I-80,1.5,5,ramp,1,0.75,counted from the start,0.518,0.520,0.523,NaN
+US-101,1.5,5,ramp,1,0.75,calm,0.629,0.655,0.696,NaN
+I-80,1.5,5,ramp,1,0.75,calm,0.518,0.541,0.583,NaN
+US-101,1.5,5,ramp,2,0,counted from the start,0.895,0.906,0.922,NaN
+I-80,1.5,5,ramp,2,0,counted from the start,0.763,0.754,0.738,NaN
+US-101,1.5,5,ramp,2,0,calm,0.895,0.923,0.959,NaN
+I-80,1.5,5,ramp,2,0,calm,0.763,0.783,0.811,NaN
+US-101,1.5,5,ramp,2,0.25,counted from the start,0.786,0.795,0.807,NaN
+I-80,1.5,5,ramp,2,0.25,counted from the start,0.668,0.660,0.645,NaN
+US-101,1.5,5,ramp,2,0.25,calm,0.786,0.810,0.842,NaN
+I-80,1.5,5,ramp,2,0.25,calm,0.668,0.688,0.717,NaN
+US-101,1.5,5,ramp,2,0.5,counted from the start,0.699,0.706,0.716,NaN
+I-80,1.5,5,ramp,2,0.5,counted from the start,0.587,0.580,0.568,NaN
+US-101,1.5,5,ramp,2,0.5,calm,0.699,0.721,0.749,NaN
+I-80,1.5,5,ramp,2,0.5,calm,0.587,0.607,0.636,NaN
+US-101,1.5,5,ramp,2,0.75,counted from the start,0.629,0.635,0.643,NaN
+I-80,1.5,5,ramp,2,0.75,counted from the start,0.518,0.513,0.504,NaN
+US-101,1.5,5,ramp,2,0.75,calm,0.629,0.649,0.674,NaN
+I-80,1.5,5,ramp,2,0.75,calm,0.518,0.538,0.567,NaN
+US-101,1.5,5,ramp,4,0,counted from the start,0.895,0.901,0.909,NaN
+I-80,1.5,5,ramp,4,0,counted from the start,0.763,0.751,0.730,NaN
+US-101,1.5,5,ramp,4,0,calm,0.895,0.917,0.944,NaN
+I-80,1.5,5,ramp,4,0,calm,0.763,0.783,0.810,NaN
+US-101,1.5,5,ramp,4,0.25,counted from the start,0.786,0.790,0.796,NaN
+I-80,1.5,5,ramp,4,0.25,counted from the start,0.668,0.656,0.637,NaN
+US-101,1.5,5,ramp,4,0.25,calm,0.786,0.806,0.830,NaN
+I-80,1.5,5,ramp,4,0.25,calm,0.668,0.688,0.715,NaN
+US-101,1.5,5,ramp,4,0.5,counted from the start,0.699,0.703,0.707,NaN
+I-80,1.5,5,ramp,4,0.5,counted from the start,0.587,0.577,0.561,NaN
+US-101,1.5,5,ramp,4,0.5,calm,0.699,0.717,0.739,NaN
+I-80,1.5,5,ramp,4,0.5,calm,0.587,0.607,0.633,NaN
+US-101,1.5,5,ramp,4,0.75,counted from the start,0.629,0.632,0.636,NaN
+I-80,1.5,5,ramp,4,0.75,counted from the start,0.518,0.511,0.498,NaN
+US-101,1.5,5,ramp,4,0.75,calm,0.629,0.646,0.666,NaN
+I-80,1.5,5,ramp,4,0.75,calm,0.518,0.538,0.564,NaN
+US-101,1.5,7.5,exponential,1,0,counted from the start,0.895,0.926,0.979,NaN
+I-80,1.5,7.5,exponential,1,0,counted from the start,0.763,0.761,0.757,NaN
+US-101,1.5,7.5,exponential,1,0,calm,0.895,0.945,1.024,7.05
+I-80,1.5,7.5,exponential,1,0,calm,0.763,0.788,0.832,NaN
+US-101,1.5,7.5,exponential,1,0.25,counted from the start,0.786,0.813,0.858,NaN
+I-80,1.5,7.5,exponential,1,0.25,counted from the start,0.668,0.666,0.662,NaN
+US-101,1.5,7.5,exponential,1,0.25,calm,0.786,0.830,0.899,NaN
+I-80,1.5,7.5,exponential,1,0.25,calm,0.668,0.693,0.737,NaN
+US-101,1.5,7.5,exponential,1,0.5,counted from the start,0.699,0.723,0.762,NaN
+I-80,1.5,7.5,exponential,1,0.5,counted from the start,0.587,0.586,0.584,NaN
+US-101,1.5,7.5,exponential,1,0.5,calm,0.699,0.738,0.800,NaN
+I-80,1.5,7.5,exponential,1,0.5,calm,0.587,0.611,0.654,NaN
+US-101,1.5,7.5,exponential,1,0.75,counted from the start,0.629,0.651,0.686,NaN
+I-80,1.5,7.5,exponential,1,0.75,counted from the start,0.518,0.518,0.518,NaN
+US-101,1.5,7.5,exponential,1,0.75,calm,0.629,0.664,0.720,NaN
+I-80,1.5,7.5,exponential,1,0.75,calm,0.518,0.542,0.583,NaN
+US-101,1.5,7.5,exponential,2,0,counted from the start,0.895,0.910,0.930,NaN
+I-80,1.5,7.5,exponential,2,0,counted from the start,0.763,0.751,0.731,NaN
+US-101,1.5,7.5,exponential,2,0,calm,0.895,0.927,0.969,NaN
+I-80,1.5,7.5,exponential,2,0,calm,0.763,0.784,0.813,NaN
+US-101,1.5,7.5,exponential,2,0.25,counted from the start,0.786,0.799,0.816,NaN
+I-80,1.5,7.5,exponential,2,0.25,counted from the start,0.668,0.657,0.638,NaN
+US-101,1.5,7.5,exponential,2,0.25,calm,0.786,0.815,0.852,NaN
+I-80,1.5,7.5,exponential,2,0.25,calm,0.668,0.688,0.717,NaN
+US-101,1.5,7.5,exponential,2,0.5,counted from the start,0.699,0.710,0.726,NaN
+I-80,1.5,7.5,exponential,2,0.5,counted from the start,0.587,0.578,0.562,NaN
+US-101,1.5,7.5,exponential,2,0.5,calm,0.699,0.725,0.759,NaN
+I-80,1.5,7.5,exponential,2,0.5,calm,0.587,0.607,0.635,NaN
+US-101,1.5,7.5,exponential,2,0.75,counted from the start,0.629,0.640,0.654,NaN
+I-80,1.5,7.5,exponential,2,0.75,counted from the start,0.518,0.511,0.498,NaN
+US-101,1.5,7.5,exponential,2,0.75,calm,0.629,0.653,0.684,NaN
+I-80,1.5,7.5,exponential,2,0.75,calm,0.518,0.538,0.565,NaN
+US-101,1.5,7.5,exponential,4,0,counted from the start,0.895,0.902,0.912,NaN
+I-80,1.5,7.5,exponential,4,0,counted from the start,0.763,0.747,0.722,NaN
+US-101,1.5,7.5,exponential,4,0,calm,0.895,0.919,0.949,NaN
+I-80,1.5,7.5,exponential,4,0,calm,0.763,0.783,0.809,NaN
+US-101,1.5,7.5,exponential,4,0.25,counted from the start,0.786,0.792,0.800,NaN
+I-80,1.5,7.5,exponential,4,0.25,counted from the start,0.668,0.653,0.630,NaN
+US-101,1.5,7.5,exponential,4,0.25,calm,0.786,0.808,0.835,NaN
+I-80,1.5,7.5,exponential,4,0.25,calm,0.668,0.688,0.713,NaN
+US-101,1.5,7.5,exponential,4,0.5,counted from the start,0.699,0.705,0.712,NaN
+I-80,1.5,7.5,exponential,4,0.5,counted from the start,0.587,0.574,0.554,NaN
+US-101,1.5,7.5,exponential,4,0.5,calm,0.699,0.720,0.744,NaN
+I-80,1.5,7.5,exponential,4,0.5,calm,0.587,0.606,0.631,NaN
+US-101,1.5,7.5,exponential,4,0.75,counted from the start,0.629,0.635,0.642,NaN
+I-80,1.5,7.5,exponential,4,0.75,counted from the start,0.518,0.508,0.491,NaN
+US-101,1.5,7.5,exponential,4,0.75,calm,0.629,0.648,0.671,NaN
+I-80,1.5,7.5,exponential,4,0.75,calm,0.518,0.537,0.561,NaN
+US-101,1.5,7.5,hyperbola,1,0,counted from the start,0.895,0.917,0.953,NaN
+I-80,1.5,7.5,hyperbola,1,0,counted from the start,0.763,0.747,0.716,NaN
+US-101,1.5,7.5,hyperbola,1,0,calm,0.895,0.939,1.008,19.86
+I-80,1.5,7.5,hyperbola,1,0,calm,0.763,0.784,0.820,NaN
+US-101,1.5,7.5,hyperbola,1,0.25,counted from the start,0.786,0.805,0.836,NaN
+I-80,1.5,7.5,hyperbola,1,0.25,counted from the start,0.668,0.654,0.626,NaN
+US-101,1.5,7.5,hyperbola,1,0.25,calm,0.786,0.825,0.886,NaN
+I-80,1.5,7.5,hyperbola,1,0.25,calm,0.668,0.688,0.723,NaN
+US-101,1.5,7.5,hyperbola,1,0.5,counted from the start,0.699,0.716,0.744,NaN
+I-80,1.5,7.5,hyperbola,1,0.5,counted from the start,0.587,0.575,0.551,NaN
+US-101,1.5,7.5,hyperbola,1,0.5,calm,0.699,0.734,0.788,NaN
+I-80,1.5,7.5,hyperbola,1,0.5,calm,0.587,0.607,0.639,NaN
+US-101,1.5,7.5,hyperbola,1,0.75,counted from the start,0.629,0.645,0.671,NaN
+I-80,1.5,7.5,hyperbola,1,0.75,counted from the start,0.518,0.508,0.488,NaN
+US-101,1.5,7.5,hyperbola,1,0.75,calm,0.629,0.661,0.709,NaN
+I-80,1.5,7.5,hyperbola,1,0.75,calm,0.518,0.537,0.568,NaN
+US-101,1.5,7.5,hyperbola,2,0,counted from the start,0.895,0.900,0.907,NaN
+I-80,1.5,7.5,hyperbola,2,0,counted from the start,0.763,0.739,0.702,NaN
+US-101,1.5,7.5,hyperbola,2,0,calm,0.895,0.921,0.954,NaN
+I-80,1.5,7.5,hyperbola,2,0,calm,0.763,0.780,0.802,NaN
+US-101,1.5,7.5,hyperbola,2,0.25,counted from the start,0.786,0.790,0.796,NaN
+I-80,1.5,7.5,hyperbola,2,0.25,counted from the start,0.668,0.646,0.612,NaN
+US-101,1.5,7.5,hyperbola,2,0.25,calm,0.786,0.809,0.839,NaN
+I-80,1.5,7.5,hyperbola,2,0.25,calm,0.668,0.684,0.704,NaN
+US-101,1.5,7.5,hyperbola,2,0.5,counted from the start,0.699,0.704,0.710,NaN
+I-80,1.5,7.5,hyperbola,2,0.5,counted from the start,0.587,0.567,0.538,NaN
+US-101,1.5,7.5,hyperbola,2,0.5,calm,0.699,0.721,0.748,NaN
+I-80,1.5,7.5,hyperbola,2,0.5,calm,0.587,0.602,0.621,NaN
+US-101,1.5,7.5,hyperbola,2,0.75,counted from the start,0.629,0.634,0.640,NaN
+I-80,1.5,7.5,hyperbola,2,0.75,counted from the start,0.518,0.501,0.476,NaN
+US-101,1.5,7.5,hyperbola,2,0.75,calm,0.629,0.649,0.674,NaN
+I-80,1.5,7.5,hyperbola,2,0.75,calm,0.518,0.532,0.550,NaN
+US-101,1.5,7.5,hyperbola,4,0,counted from the start,0.895,0.892,0.889,NaN
+I-80,1.5,7.5,hyperbola,4,0,counted from the start,0.763,0.736,0.697,NaN
+US-101,1.5,7.5,hyperbola,4,0,calm,0.895,0.913,0.933,NaN
+I-80,1.5,7.5,hyperbola,4,0,calm,0.763,0.779,0.799,NaN
+US-101,1.5,7.5,hyperbola,4,0.25,counted from the start,0.786,0.784,0.782,NaN
+I-80,1.5,7.5,hyperbola,4,0.25,counted from the start,0.668,0.643,0.608,NaN
+US-101,1.5,7.5,hyperbola,4,0.25,calm,0.786,0.802,0.822,NaN
+I-80,1.5,7.5,hyperbola,4,0.25,calm,0.668,0.683,0.701,NaN
+US-101,1.5,7.5,hyperbola,4,0.5,counted from the start,0.699,0.698,0.697,NaN
+I-80,1.5,7.5,hyperbola,4,0.5,counted from the start,0.587,0.564,0.533,NaN
+US-101,1.5,7.5,hyperbola,4,0.5,calm,0.699,0.715,0.733,NaN
+I-80,1.5,7.5,hyperbola,4,0.5,calm,0.587,0.601,0.617,NaN
+US-101,1.5,7.5,hyperbola,4,0.75,counted from the start,0.629,0.629,0.629,NaN
+I-80,1.5,7.5,hyperbola,4,0.75,counted from the start,0.518,0.499,0.472,NaN
+US-101,1.5,7.5,hyperbola,4,0.75,calm,0.629,0.644,0.661,NaN
+I-80,1.5,7.5,hyperbola,4,0.75,calm,0.518,0.531,0.546,NaN
+US-101,1.5,7.5,ramp,1,0,counted from the start,0.895,0.940,1.021,8.88
+I-80,1.5,7.5,ramp,1,0,counted from the start,0.763,0.774,0.803,NaN
+US-101,1.5,7.5,ramp,1,0,calm,0.895,0.953,1.048,3.60
+I-80,1.5,7.5,ramp,1,0,calm,0.763,0.794,0.852,NaN
+US-101,1.5,7.5,ramp,1,0.25,counted from the start,0.786,0.825,0.894,NaN
+I-80,1.5,7.5,ramp,1,0.25,counted from the start,0.668,0.678,0.703,NaN
+US-101,1.5,7.5,ramp,1,0.25,calm,0.786,0.837,0.921,NaN
+I-80,1.5,7.5,ramp,1,0.25,calm,0.668,0.699,0.758,NaN
+US-101,1.5,7.5,ramp,1,0.5,counted from the start,0.699,0.733,0.793,NaN
+I-80,1.5,7.5,ramp,1,0.5,counted from the start,0.587,0.596,0.620,NaN
+US-101,1.5,7.5,ramp,1,0.5,calm,0.699,0.744,0.820,NaN
+I-80,1.5,7.5,ramp,1,0.5,calm,0.587,0.617,0.676,NaN
+US-101,1.5,7.5,ramp,1,0.75,counted from the start,0.629,0.660,0.713,NaN
+I-80,1.5,7.5,ramp,1,0.75,counted from the start,0.518,0.528,0.551,NaN
+US-101,1.5,7.5,ramp,1,0.75,calm,0.629,0.670,0.738,NaN
+I-80,1.5,7.5,ramp,1,0.75,calm,0.518,0.548,0.605,NaN
+US-101,1.5,7.5,ramp,2,0,counted from the start,0.895,0.925,0.969,NaN
+I-80,1.5,7.5,ramp,2,0,counted from the start,0.763,0.765,0.769,NaN
+US-101,1.5,7.5,ramp,2,0,calm,0.895,0.936,0.992,NaN
+I-80,1.5,7.5,ramp,2,0,calm,0.763,0.790,0.831,NaN
+US-101,1.5,7.5,ramp,2,0.25,counted from the start,0.786,0.811,0.848,NaN
+I-80,1.5,7.5,ramp,2,0.25,counted from the start,0.668,0.669,0.672,NaN
+US-101,1.5,7.5,ramp,2,0.25,calm,0.786,0.823,0.873,NaN
+I-80,1.5,7.5,ramp,2,0.25,calm,0.668,0.695,0.736,NaN
+US-101,1.5,7.5,ramp,2,0.5,counted from the start,0.699,0.721,0.753,NaN
+I-80,1.5,7.5,ramp,2,0.5,counted from the start,0.587,0.589,0.592,NaN
+US-101,1.5,7.5,ramp,2,0.5,calm,0.699,0.732,0.777,NaN
+I-80,1.5,7.5,ramp,2,0.5,calm,0.587,0.614,0.655,NaN
+US-101,1.5,7.5,ramp,2,0.75,counted from the start,0.629,0.649,0.678,NaN
+I-80,1.5,7.5,ramp,2,0.75,counted from the start,0.518,0.521,0.526,NaN
+US-101,1.5,7.5,ramp,2,0.75,calm,0.629,0.659,0.701,NaN
+I-80,1.5,7.5,ramp,2,0.75,calm,0.518,0.544,0.585,NaN
+US-101,1.5,7.5,ramp,4,0,counted from the start,0.895,0.918,0.949,NaN
+I-80,1.5,7.5,ramp,4,0,counted from the start,0.763,0.761,0.757,NaN
+US-101,1.5,7.5,ramp,4,0,calm,0.895,0.929,0.971,NaN
+I-80,1.5,7.5,ramp,4,0,calm,0.763,0.790,0.827,NaN
+US-101,1.5,7.5,ramp,4,0.25,counted from the start,0.786,0.806,0.832,NaN
+I-80,1.5,7.5,ramp,4,0.25,counted from the start,0.668,0.665,0.661,NaN
+US-101,1.5,7.5,ramp,4,0.25,calm,0.786,0.817,0.855,NaN
+I-80,1.5,7.5,ramp,4,0.25,calm,0.668,0.695,0.732,NaN
+US-101,1.5,7.5,ramp,4,0.5,counted from the start,0.699,0.716,0.739,NaN
+I-80,1.5,7.5,ramp,4,0.5,counted from the start,0.587,0.585,0.582,NaN
+US-101,1.5,7.5,ramp,4,0.5,calm,0.699,0.727,0.762,NaN
+I-80,1.5,7.5,ramp,4,0.5,calm,0.587,0.614,0.650,NaN
+US-101,1.5,7.5,ramp,4,0.75,counted from the start,0.629,0.644,0.664,NaN
+I-80,1.5,7.5,ramp,4,0.75,counted from the start,0.518,0.518,0.517,NaN
+US-101,1.5,7.5,ramp,4,0.75,calm,0.629,0.655,0.687,NaN
+I-80,1.5,7.5,ramp,4,0.75,calm,0.518,0.544,0.580,NaN
+US-101,1.5,10,exponential,1,0,counted from the start,0.895,0.939,1.016,11.69
+I-80,1.5,10,exponential,1,0,counted from the start,0.763,0.767,0.778,NaN
+US-101,1.5,10,exponential,1,0,calm,0.895,0.955,1.053,3.26
+I-80,1.5,10,exponential,1,0,calm,0.763,0.792,0.844,NaN
+US-101,1.5,10,exponential,1,0.25,counted from the start,0.786,0.824,0.890,NaN
+I-80,1.5,10,exponential,1,0.25,counted from the start,0.668,0.672,0.682,NaN
+US-101,1.5,10,exponential,1,0.25,calm,0.786,0.839,0.925,NaN
+I-80,1.5,10,exponential,1,0.25,calm,0.668,0.697,0.749,NaN
+US-101,1.5,10,exponential,1,0.5,counted from the start,0.699,0.733,0.791,NaN
+I-80,1.5,10,exponential,1,0.5,counted from the start,0.587,0.591,0.602,NaN
+US-101,1.5,10,exponential,1,0.5,calm,0.699,0.746,0.824,NaN
+I-80,1.5,10,exponential,1,0.5,calm,0.587,0.615,0.667,NaN
+US-101,1.5,10,exponential,1,0.75,counted from the start,0.629,0.659,0.712,NaN
+I-80,1.5,10,exponential,1,0.75,counted from the start,0.518,0.523,0.535,NaN
+US-101,1.5,10,exponential,1,0.75,calm,0.629,0.671,0.742,NaN
+I-80,1.5,10,exponential,1,0.75,calm,0.518,0.546,0.596,NaN
+US-101,1.5,10,exponential,2,0,counted from the start,0.895,0.920,0.955,NaN
+I-80,1.5,10,exponential,2,0,counted from the start,0.763,0.757,0.746,NaN
+US-101,1.5,10,exponential,2,0,calm,0.895,0.934,0.987,NaN
+I-80,1.5,10,exponential,2,0,calm,0.763,0.787,0.822,NaN
+US-101,1.5,10,exponential,2,0.25,counted from the start,0.786,0.807,0.837,NaN
+I-80,1.5,10,exponential,2,0.25,counted from the start,0.668,0.662,0.652,NaN
+US-101,1.5,10,exponential,2,0.25,calm,0.786,0.821,0.868,NaN
+I-80,1.5,10,exponential,2,0.25,calm,0.668,0.692,0.726,NaN
+US-101,1.5,10,exponential,2,0.5,counted from the start,0.699,0.718,0.744,NaN
+I-80,1.5,10,exponential,2,0.5,counted from the start,0.587,0.583,0.574,NaN
+US-101,1.5,10,exponential,2,0.5,calm,0.699,0.731,0.774,NaN
+I-80,1.5,10,exponential,2,0.5,calm,0.587,0.610,0.645,NaN
+US-101,1.5,10,exponential,2,0.75,counted from the start,0.629,0.646,0.670,NaN
+I-80,1.5,10,exponential,2,0.75,counted from the start,0.518,0.515,0.510,NaN
+US-101,1.5,10,exponential,2,0.75,calm,0.629,0.658,0.697,NaN
+I-80,1.5,10,exponential,2,0.75,calm,0.518,0.541,0.574,NaN
+US-101,1.5,10,exponential,4,0,counted from the start,0.895,0.911,0.932,NaN
+I-80,1.5,10,exponential,4,0,counted from the start,0.763,0.753,0.735,NaN
+US-101,1.5,10,exponential,4,0,calm,0.895,0.926,0.963,NaN
+I-80,1.5,10,exponential,4,0,calm,0.763,0.786,0.817,NaN
+US-101,1.5,10,exponential,4,0.25,counted from the start,0.786,0.800,0.818,NaN
+I-80,1.5,10,exponential,4,0.25,counted from the start,0.668,0.658,0.642,NaN
+US-101,1.5,10,exponential,4,0.25,calm,0.786,0.814,0.847,NaN
+I-80,1.5,10,exponential,4,0.25,calm,0.668,0.691,0.722,NaN
+US-101,1.5,10,exponential,4,0.5,counted from the start,0.699,0.711,0.727,NaN
+I-80,1.5,10,exponential,4,0.5,counted from the start,0.587,0.579,0.565,NaN
+US-101,1.5,10,exponential,4,0.5,calm,0.699,0.725,0.755,NaN
+I-80,1.5,10,exponential,4,0.5,calm,0.587,0.610,0.639,NaN
+US-101,1.5,10,exponential,4,0.75,counted from the start,0.629,0.641,0.655,NaN
+I-80,1.5,10,exponential,4,0.75,counted from the start,0.518,0.512,0.501,NaN
+US-101,1.5,10,exponential,4,0.75,calm,0.629,0.653,0.681,NaN
+I-80,1.5,10,exponential,4,0.75,calm,0.518,0.540,0.569,NaN
+US-101,1.5,10,hyperbola,1,0,counted from the start,0.895,0.925,0.974,NaN
+I-80,1.5,10,hyperbola,1,0,counted from the start,0.763,0.751,0.726,NaN
+US-101,1.5,10,hyperbola,1,0,calm,0.895,0.947,1.028,5.90
+I-80,1.5,10,hyperbola,1,0,calm,0.763,0.786,0.826,NaN
+US-101,1.5,10,hyperbola,1,0.25,counted from the start,0.786,0.812,0.854,NaN
+I-80,1.5,10,hyperbola,1,0.25,counted from the start,0.668,0.657,0.635,NaN
+US-101,1.5,10,hyperbola,1,0.25,calm,0.786,0.831,0.903,NaN
+I-80,1.5,10,hyperbola,1,0.25,calm,0.668,0.691,0.729,NaN
+US-101,1.5,10,hyperbola,1,0.5,counted from the start,0.699,0.722,0.760,NaN
+I-80,1.5,10,hyperbola,1,0.5,counted from the start,0.587,0.578,0.560,NaN
+US-101,1.5,10,hyperbola,1,0.5,calm,0.699,0.740,0.804,NaN
+I-80,1.5,10,hyperbola,1,0.5,calm,0.587,0.609,0.646,NaN
+US-101,1.5,10,hyperbola,1,0.75,counted from the start,0.629,0.651,0.686,NaN
+I-80,1.5,10,hyperbola,1,0.75,counted from the start,0.518,0.511,0.496,NaN
+US-101,1.5,10,hyperbola,1,0.75,calm,0.629,0.666,0.724,NaN
+I-80,1.5,10,hyperbola,1,0.75,calm,0.518,0.539,0.574,NaN
+US-101,1.5,10,hyperbola,2,0,counted from the start,0.895,0.904,0.917,NaN
+I-80,1.5,10,hyperbola,2,0,counted from the start,0.763,0.741,0.707,NaN
+US-101,1.5,10,hyperbola,2,0,calm,0.895,0.925,0.964,NaN
+I-80,1.5,10,hyperbola,2,0,calm,0.763,0.781,0.805,NaN
+US-101,1.5,10,hyperbola,2,0.25,counted from the start,0.786,0.794,0.806,NaN
+I-80,1.5,10,hyperbola,2,0.25,counted from the start,0.668,0.648,0.617,NaN
+US-101,1.5,10,hyperbola,2,0.25,calm,0.786,0.813,0.848,NaN
+I-80,1.5,10,hyperbola,2,0.25,calm,0.668,0.685,0.708,NaN
+US-101,1.5,10,hyperbola,2,0.5,counted from the start,0.699,0.707,0.718,NaN
+I-80,1.5,10,hyperbola,2,0.5,counted from the start,0.587,0.570,0.542,NaN
+US-101,1.5,10,hyperbola,2,0.5,calm,0.699,0.724,0.756,NaN
+I-80,1.5,10,hyperbola,2,0.5,calm,0.587,0.603,0.625,NaN
+US-101,1.5,10,hyperbola,2,0.75,counted from the start,0.629,0.637,0.648,NaN
+I-80,1.5,10,hyperbola,2,0.75,counted from the start,0.518,0.504,0.480,NaN
+US-101,1.5,10,hyperbola,2,0.75,calm,0.629,0.652,0.682,NaN
+I-80,1.5,10,hyperbola,2,0.75,calm,0.518,0.534,0.555,NaN
+US-101,1.5,10,hyperbola,4,0,counted from the start,0.895,0.895,0.896,NaN
+I-80,1.5,10,hyperbola,4,0,counted from the start,0.763,0.737,0.701,NaN
+US-101,1.5,10,hyperbola,4,0,calm,0.895,0.916,0.940,NaN
+I-80,1.5,10,hyperbola,4,0,calm,0.763,0.780,0.802,NaN
+US-101,1.5,10,hyperbola,4,0.25,counted from the start,0.786,0.787,0.788,NaN
+I-80,1.5,10,hyperbola,4,0.25,counted from the start,0.668,0.645,0.611,NaN
+US-101,1.5,10,hyperbola,4,0.25,calm,0.786,0.805,0.827,NaN
+I-80,1.5,10,hyperbola,4,0.25,calm,0.668,0.684,0.704,NaN
+US-101,1.5,10,hyperbola,4,0.5,counted from the start,0.699,0.700,0.702,NaN
+I-80,1.5,10,hyperbola,4,0.5,counted from the start,0.587,0.566,0.537,NaN
+US-101,1.5,10,hyperbola,4,0.5,calm,0.699,0.717,0.738,NaN
+I-80,1.5,10,hyperbola,4,0.5,calm,0.587,0.602,0.621,NaN
+US-101,1.5,10,hyperbola,4,0.75,counted from the start,0.629,0.631,0.634,NaN
+I-80,1.5,10,hyperbola,4,0.75,counted from the start,0.518,0.500,0.475,NaN
+US-101,1.5,10,hyperbola,4,0.75,calm,0.629,0.646,0.666,NaN
+I-80,1.5,10,hyperbola,4,0.75,calm,0.518,0.532,0.550,NaN
+US-101,1.5,10,ramp,1,0,counted from the start,0.895,0.957,1.076,2.64
+I-80,1.5,10,ramp,1,0,counted from the start,0.763,0.780,0.829,NaN
+US-101,1.5,10,ramp,1,0,calm,0.895,0.966,1.090,2.04
+I-80,1.5,10,ramp,1,0,calm,0.763,0.798,0.866,NaN
+US-101,1.5,10,ramp,1,0.25,counted from the start,0.786,0.840,0.942,NaN
+I-80,1.5,10,ramp,1,0.25,counted from the start,0.668,0.683,0.727,NaN
+US-101,1.5,10,ramp,1,0.25,calm,0.786,0.849,0.958,NaN
+I-80,1.5,10,ramp,1,0.25,calm,0.668,0.703,0.772,NaN
+US-101,1.5,10,ramp,1,0.5,counted from the start,0.699,0.746,0.836,NaN
+I-80,1.5,10,ramp,1,0.5,counted from the start,0.587,0.601,0.643,NaN
+US-101,1.5,10,ramp,1,0.5,calm,0.699,0.755,0.853,NaN
+I-80,1.5,10,ramp,1,0.5,calm,0.587,0.622,0.691,NaN
+US-101,1.5,10,ramp,1,0.75,counted from the start,0.629,0.672,0.752,NaN
+I-80,1.5,10,ramp,1,0.75,counted from the start,0.518,0.532,0.573,NaN
+US-101,1.5,10,ramp,1,0.75,calm,0.629,0.679,0.768,NaN
+I-80,1.5,10,ramp,1,0.75,calm,0.518,0.552,0.620,NaN
+US-101,1.5,10,ramp,2,0,counted from the start,0.895,0.940,1.009,17.98
+I-80,1.5,10,ramp,2,0,counted from the start,0.763,0.771,0.788,NaN
+US-101,1.5,10,ramp,2,0,calm,0.895,0.947,1.021,7.09
+I-80,1.5,10,ramp,2,0,calm,0.763,0.794,0.842,NaN
+US-101,1.5,10,ramp,2,0.25,counted from the start,0.786,0.824,0.883,NaN
+I-80,1.5,10,ramp,2,0.25,counted from the start,0.668,0.675,0.690,NaN
+US-101,1.5,10,ramp,2,0.25,calm,0.786,0.832,0.898,NaN
+I-80,1.5,10,ramp,2,0.25,calm,0.668,0.699,0.748,NaN
+US-101,1.5,10,ramp,2,0.5,counted from the start,0.699,0.733,0.785,NaN
+I-80,1.5,10,ramp,2,0.5,counted from the start,0.587,0.594,0.608,NaN
+US-101,1.5,10,ramp,2,0.5,calm,0.699,0.741,0.800,NaN
+I-80,1.5,10,ramp,2,0.5,calm,0.587,0.618,0.667,NaN
+US-101,1.5,10,ramp,2,0.75,counted from the start,0.629,0.659,0.706,NaN
+I-80,1.5,10,ramp,2,0.75,counted from the start,0.518,0.525,0.541,NaN
+US-101,1.5,10,ramp,2,0.75,calm,0.629,0.667,0.721,NaN
+I-80,1.5,10,ramp,2,0.75,calm,0.518,0.548,0.597,NaN
+US-101,1.5,10,ramp,4,0,counted from the start,0.895,0.932,0.984,NaN
+I-80,1.5,10,ramp,4,0,counted from the start,0.763,0.766,0.774,NaN
+US-101,1.5,10,ramp,4,0,calm,0.895,0.939,0.995,NaN
+I-80,1.5,10,ramp,4,0,calm,0.763,0.794,0.838,NaN
+US-101,1.5,10,ramp,4,0.25,counted from the start,0.786,0.818,0.862,NaN
+I-80,1.5,10,ramp,4,0.25,counted from the start,0.668,0.671,0.676,NaN
+US-101,1.5,10,ramp,4,0.25,calm,0.786,0.825,0.876,NaN
+I-80,1.5,10,ramp,4,0.25,calm,0.668,0.699,0.743,NaN
+US-101,1.5,10,ramp,4,0.5,counted from the start,0.699,0.727,0.766,NaN
+I-80,1.5,10,ramp,4,0.5,counted from the start,0.587,0.590,0.596,NaN
+US-101,1.5,10,ramp,4,0.5,calm,0.699,0.735,0.780,NaN
+I-80,1.5,10,ramp,4,0.5,calm,0.587,0.617,0.661,NaN
+US-101,1.5,10,ramp,4,0.75,counted from the start,0.629,0.654,0.689,NaN
+I-80,1.5,10,ramp,4,0.75,counted from the start,0.518,0.522,0.530,NaN
+US-101,1.5,10,ramp,4,0.75,calm,0.629,0.662,0.703,NaN
+I-80,1.5,10,ramp,4,0.75,calm,0.518,0.548,0.591,NaN
+US-101,1.5,15,exponential,1,0,counted from the start,0.895,0.953,1.063,3.16
+I-80,1.5,15,exponential,1,0,counted from the start,0.763,0.774,0.805,NaN
+US-101,1.5,15,exponential,1,0,calm,0.895,0.965,1.087,2.09
+I-80,1.5,15,exponential,1,0,calm,0.763,0.796,0.858,NaN
+US-101,1.5,15,exponential,1,0.25,counted from the start,0.786,0.836,0.932,NaN
+I-80,1.5,15,exponential,1,0.25,counted from the start,0.668,0.678,0.706,NaN
+US-101,1.5,15,exponential,1,0.25,calm,0.786,0.848,0.956,NaN
+I-80,1.5,15,exponential,1,0.25,calm,0.668,0.701,0.764,NaN
+US-101,1.5,15,exponential,1,0.5,counted from the start,0.699,0.744,0.828,NaN
+I-80,1.5,15,exponential,1,0.5,counted from the start,0.587,0.597,0.624,NaN
+US-101,1.5,15,exponential,1,0.5,calm,0.699,0.755,0.852,NaN
+I-80,1.5,15,exponential,1,0.5,calm,0.587,0.619,0.682,NaN
+US-101,1.5,15,exponential,1,0.75,counted from the start,0.629,0.670,0.746,NaN
+I-80,1.5,15,exponential,1,0.75,counted from the start,0.518,0.529,0.556,NaN
+US-101,1.5,15,exponential,1,0.75,calm,0.629,0.680,0.768,NaN
+I-80,1.5,15,exponential,1,0.75,calm,0.518,0.550,0.611,NaN
+US-101,1.5,15,exponential,2,0,counted from the start,0.895,0.933,0.990,NaN
+I-80,1.5,15,exponential,2,0,counted from the start,0.763,0.764,0.767,NaN
+US-101,1.5,15,exponential,2,0,calm,0.895,0.944,1.012,12.47
+I-80,1.5,15,exponential,2,0,calm,0.763,0.791,0.834,NaN
+US-101,1.5,15,exponential,2,0.25,counted from the start,0.786,0.819,0.868,NaN
+I-80,1.5,15,exponential,2,0.25,counted from the start,0.668,0.669,0.672,NaN
+US-101,1.5,15,exponential,2,0.25,calm,0.786,0.830,0.890,NaN
+I-80,1.5,15,exponential,2,0.25,calm,0.668,0.696,0.740,NaN
+US-101,1.5,15,exponential,2,0.5,counted from the start,0.699,0.728,0.772,NaN
+I-80,1.5,15,exponential,2,0.5,counted from the start,0.587,0.589,0.592,NaN
+US-101,1.5,15,exponential,2,0.5,calm,0.699,0.739,0.794,NaN
+I-80,1.5,15,exponential,2,0.5,calm,0.587,0.615,0.658,NaN
+US-101,1.5,15,exponential,2,0.75,counted from the start,0.629,0.655,0.695,NaN
+I-80,1.5,15,exponential,2,0.75,counted from the start,0.518,0.521,0.526,NaN
+US-101,1.5,15,exponential,2,0.75,calm,0.629,0.665,0.716,NaN
+I-80,1.5,15,exponential,2,0.75,calm,0.518,0.545,0.588,NaN
+US-101,1.5,15,exponential,4,0,counted from the start,0.895,0.924,0.964,NaN
+I-80,1.5,15,exponential,4,0,counted from the start,0.763,0.760,0.754,NaN
+US-101,1.5,15,exponential,4,0,calm,0.895,0.934,0.984,NaN
+I-80,1.5,15,exponential,4,0,calm,0.763,0.791,0.830,NaN
+US-101,1.5,15,exponential,4,0.25,counted from the start,0.786,0.811,0.845,NaN
+I-80,1.5,15,exponential,4,0.25,counted from the start,0.668,0.665,0.659,NaN
+US-101,1.5,15,exponential,4,0.25,calm,0.786,0.821,0.866,NaN
+I-80,1.5,15,exponential,4,0.25,calm,0.668,0.696,0.734,NaN
+US-101,1.5,15,exponential,4,0.5,counted from the start,0.699,0.721,0.751,NaN
+I-80,1.5,15,exponential,4,0.5,counted from the start,0.587,0.585,0.581,NaN
+US-101,1.5,15,exponential,4,0.5,calm,0.699,0.731,0.772,NaN
+I-80,1.5,15,exponential,4,0.5,calm,0.587,0.614,0.652,NaN
+US-101,1.5,15,exponential,4,0.75,counted from the start,0.629,0.649,0.676,NaN
+I-80,1.5,15,exponential,4,0.75,counted from the start,0.518,0.518,0.516,NaN
+US-101,1.5,15,exponential,4,0.75,calm,0.629,0.659,0.697,NaN
+I-80,1.5,15,exponential,4,0.75,calm,0.518,0.545,0.582,NaN
+US-101,1.5,15,hyperbola,1,0,counted from the start,0.895,0.931,0.994,NaN
+I-80,1.5,15,hyperbola,1,0,counted from the start,0.763,0.755,0.738,NaN
+US-101,1.5,15,hyperbola,1,0,calm,0.895,0.953,1.046,3.66
+I-80,1.5,15,hyperbola,1,0,calm,0.763,0.788,0.832,NaN
+US-101,1.5,15,hyperbola,1,0.25,counted from the start,0.786,0.818,0.873,NaN
+I-80,1.5,15,hyperbola,1,0.25,counted from the start,0.668,0.661,0.646,NaN
+US-101,1.5,15,hyperbola,1,0.25,calm,0.786,0.837,0.921,NaN
+I-80,1.5,15,hyperbola,1,0.25,calm,0.668,0.693,0.736,NaN
+US-101,1.5,15,hyperbola,1,0.5,counted from the start,0.699,0.728,0.777,NaN
+I-80,1.5,15,hyperbola,1,0.5,counted from the start,0.587,0.581,0.570,NaN
+US-101,1.5,15,hyperbola,1,0.5,calm,0.699,0.745,0.820,NaN
+I-80,1.5,15,hyperbola,1,0.5,calm,0.587,0.611,0.653,NaN
+US-101,1.5,15,hyperbola,1,0.75,counted from the start,0.629,0.656,0.701,NaN
+I-80,1.5,15,hyperbola,1,0.75,counted from the start,0.518,0.514,0.506,NaN
+US-101,1.5,15,hyperbola,1,0.75,calm,0.629,0.671,0.739,NaN
+I-80,1.5,15,hyperbola,1,0.75,calm,0.518,0.541,0.581,NaN
+US-101,1.5,15,hyperbola,2,0,counted from the start,0.895,0.909,0.930,NaN
+I-80,1.5,15,hyperbola,2,0,counted from the start,0.763,0.745,0.715,NaN
+US-101,1.5,15,hyperbola,2,0,calm,0.895,0.930,0.975,NaN
+I-80,1.5,15,hyperbola,2,0,calm,0.763,0.783,0.810,NaN
+US-101,1.5,15,hyperbola,2,0.25,counted from the start,0.786,0.799,0.817,NaN
+I-80,1.5,15,hyperbola,2,0.25,counted from the start,0.668,0.652,0.624,NaN
+US-101,1.5,15,hyperbola,2,0.25,calm,0.786,0.817,0.858,NaN
+I-80,1.5,15,hyperbola,2,0.25,calm,0.668,0.687,0.714,NaN
+US-101,1.5,15,hyperbola,2,0.5,counted from the start,0.699,0.711,0.727,NaN
+I-80,1.5,15,hyperbola,2,0.5,counted from the start,0.587,0.573,0.549,NaN
+US-101,1.5,15,hyperbola,2,0.5,calm,0.699,0.728,0.765,NaN
+I-80,1.5,15,hyperbola,2,0.5,calm,0.587,0.605,0.631,NaN
+US-101,1.5,15,hyperbola,2,0.75,counted from the start,0.629,0.641,0.656,NaN
+I-80,1.5,15,hyperbola,2,0.75,counted from the start,0.518,0.506,0.487,NaN
+US-101,1.5,15,hyperbola,2,0.75,calm,0.629,0.656,0.690,NaN
+I-80,1.5,15,hyperbola,2,0.75,calm,0.518,0.536,0.560,NaN
+US-101,1.5,15,hyperbola,4,0,counted from the start,0.895,0.900,0.906,NaN
+I-80,1.5,15,hyperbola,4,0,counted from the start,0.763,0.741,0.707,NaN
+US-101,1.5,15,hyperbola,4,0,calm,0.895,0.919,0.949,NaN
+I-80,1.5,15,hyperbola,4,0,calm,0.763,0.782,0.806,NaN
+US-101,1.5,15,hyperbola,4,0.25,counted from the start,0.786,0.790,0.796,NaN
+I-80,1.5,15,hyperbola,4,0.25,counted from the start,0.668,0.648,0.617,NaN
+US-101,1.5,15,hyperbola,4,0.25,calm,0.786,0.808,0.835,NaN
+I-80,1.5,15,hyperbola,4,0.25,calm,0.668,0.686,0.709,NaN
+US-101,1.5,15,hyperbola,4,0.5,counted from the start,0.699,0.704,0.709,NaN
+I-80,1.5,15,hyperbola,4,0.5,counted from the start,0.587,0.569,0.542,NaN
+US-101,1.5,15,hyperbola,4,0.5,calm,0.699,0.720,0.745,NaN
+I-80,1.5,15,hyperbola,4,0.5,calm,0.587,0.604,0.626,NaN
+US-101,1.5,15,hyperbola,4,0.75,counted from the start,0.629,0.634,0.640,NaN
+I-80,1.5,15,hyperbola,4,0.75,counted from the start,0.518,0.503,0.480,NaN
+US-101,1.5,15,hyperbola,4,0.75,calm,0.629,0.649,0.672,NaN
+I-80,1.5,15,hyperbola,4,0.75,calm,0.518,0.535,0.555,NaN
+US-101,1.5,15,ramp,1,0,counted from the start,0.895,0.975,1.147,1.53
+I-80,1.5,15,ramp,1,0,counted from the start,0.763,0.788,0.870,NaN
+US-101,1.5,15,ramp,1,0,calm,0.895,0.979,1.137,1.43
+I-80,1.5,15,ramp,1,0,calm,0.763,0.803,0.887,NaN
+US-101,1.5,15,ramp,1,0.25,counted from the start,0.786,0.856,1.005,98.04
+I-80,1.5,15,ramp,1,0.25,counted from the start,0.668,0.690,0.765,NaN
+US-101,1.5,15,ramp,1,0.25,calm,0.786,0.861,1.001,305.59
+I-80,1.5,15,ramp,1,0.25,calm,0.668,0.708,0.794,NaN
+US-101,1.5,15,ramp,1,0.5,counted from the start,0.699,0.761,0.892,NaN
+I-80,1.5,15,ramp,1,0.5,counted from the start,0.587,0.608,0.677,NaN
+US-101,1.5,15,ramp,1,0.5,calm,0.699,0.766,0.892,NaN
+I-80,1.5,15,ramp,1,0.5,calm,0.587,0.627,0.712,NaN
+US-101,1.5,15,ramp,1,0.75,counted from the start,0.629,0.685,0.802,NaN
+I-80,1.5,15,ramp,1,0.75,counted from the start,0.518,0.538,0.603,NaN
+US-101,1.5,15,ramp,1,0.75,calm,0.629,0.690,0.804,NaN
+I-80,1.5,15,ramp,1,0.75,calm,0.518,0.557,0.640,NaN
+US-101,1.5,15,ramp,2,0,counted from the start,0.895,0.958,1.065,2.76
+I-80,1.5,15,ramp,2,0,counted from the start,0.763,0.779,0.824,NaN
+US-101,1.5,15,ramp,2,0,calm,0.895,0.960,1.057,2.76
+I-80,1.5,15,ramp,2,0,calm,0.763,0.800,0.862,NaN
+US-101,1.5,15,ramp,2,0.25,counted from the start,0.786,0.840,0.933,NaN
+I-80,1.5,15,ramp,2,0.25,counted from the start,0.668,0.683,0.722,NaN
+US-101,1.5,15,ramp,2,0.25,calm,0.786,0.844,0.931,NaN
+I-80,1.5,15,ramp,2,0.25,calm,0.668,0.705,0.768,NaN
+US-101,1.5,15,ramp,2,0.5,counted from the start,0.699,0.747,0.828,NaN
+I-80,1.5,15,ramp,2,0.5,counted from the start,0.587,0.601,0.637,NaN
+US-101,1.5,15,ramp,2,0.5,calm,0.699,0.751,0.829,NaN
+I-80,1.5,15,ramp,2,0.5,calm,0.587,0.623,0.686,NaN
+US-101,1.5,15,ramp,2,0.75,counted from the start,0.629,0.672,0.744,NaN
+I-80,1.5,15,ramp,2,0.75,counted from the start,0.518,0.532,0.567,NaN
+US-101,1.5,15,ramp,2,0.75,calm,0.629,0.676,0.747,NaN
+I-80,1.5,15,ramp,2,0.75,calm,0.518,0.554,0.616,NaN
+US-101,1.5,15,ramp,4,0,counted from the start,0.895,0.950,1.035,4.63
+I-80,1.5,15,ramp,4,0,counted from the start,0.763,0.776,0.807,NaN
+US-101,1.5,15,ramp,4,0,calm,0.895,0.951,1.028,5.17
+I-80,1.5,15,ramp,4,0,calm,0.763,0.800,0.858,NaN
+US-101,1.5,15,ramp,4,0.25,counted from the start,0.786,0.833,0.906,NaN
+I-80,1.5,15,ramp,4,0.25,counted from the start,0.668,0.679,0.707,NaN
+US-101,1.5,15,ramp,4,0.25,calm,0.786,0.836,0.905,NaN
+I-80,1.5,15,ramp,4,0.25,calm,0.668,0.705,0.763,NaN
+US-101,1.5,15,ramp,4,0.5,counted from the start,0.699,0.741,0.804,NaN
+I-80,1.5,15,ramp,4,0.5,counted from the start,0.587,0.598,0.623,NaN
+US-101,1.5,15,ramp,4,0.5,calm,0.699,0.744,0.806,NaN
+I-80,1.5,15,ramp,4,0.5,calm,0.587,0.623,0.681,NaN
+US-101,1.5,15,ramp,4,0.75,counted from the start,0.629,0.666,0.723,NaN
+I-80,1.5,15,ramp,4,0.75,counted from the start,0.518,0.529,0.555,NaN
+US-101,1.5,15,ramp,4,0.75,calm,0.629,0.670,0.727,NaN
+I-80,1.5,15,ramp,4,0.75,calm,0.518,0.554,0.609,NaN
+US-101,1.5,20,exponential,1,0,counted from the start,0.895,0.963,1.101,2.10
+I-80,1.5,20,exponential,1,0,counted from the start,0.763,0.778,0.824,NaN
+US-101,1.5,20,exponential,1,0,calm,0.895,0.973,1.113,1.67
+I-80,1.5,20,exponential,1,0,calm,0.763,0.798,0.868,NaN
+US-101,1.5,20,exponential,1,0.25,counted from the start,0.786,0.845,0.965,NaN
+I-80,1.5,20,exponential,1,0.25,counted from the start,0.668,0.682,0.723,NaN
+US-101,1.5,20,exponential,1,0.25,calm,0.786,0.855,0.980,NaN
+I-80,1.5,20,exponential,1,0.25,calm,0.668,0.703,0.774,NaN
+US-101,1.5,20,exponential,1,0.5,counted from the start,0.699,0.752,0.858,NaN
+I-80,1.5,20,exponential,1,0.5,counted from the start,0.587,0.600,0.639,NaN
+US-101,1.5,20,exponential,1,0.5,calm,0.699,0.761,0.874,NaN
+I-80,1.5,20,exponential,1,0.5,calm,0.587,0.622,0.692,NaN
+US-101,1.5,20,exponential,1,0.75,counted from the start,0.629,0.677,0.772,NaN
+I-80,1.5,20,exponential,1,0.75,counted from the start,0.518,0.531,0.570,NaN
+US-101,1.5,20,exponential,1,0.75,calm,0.629,0.685,0.787,NaN
+I-80,1.5,20,exponential,1,0.75,calm,0.518,0.552,0.621,NaN
+US-101,1.5,20,exponential,2,0,counted from the start,0.895,0.943,1.019,8.78
+I-80,1.5,20,exponential,2,0,counted from the start,0.763,0.769,0.783,NaN
+US-101,1.5,20,exponential,2,0,calm,0.895,0.951,1.031,4.84
+I-80,1.5,20,exponential,2,0,calm,0.763,0.794,0.843,NaN
+US-101,1.5,20,exponential,2,0.25,counted from the start,0.786,0.827,0.893,NaN
+I-80,1.5,20,exponential,2,0.25,counted from the start,0.668,0.673,0.686,NaN
+US-101,1.5,20,exponential,2,0.25,calm,0.786,0.836,0.908,NaN
+I-80,1.5,20,exponential,2,0.25,calm,0.668,0.699,0.749,NaN
+US-101,1.5,20,exponential,2,0.5,counted from the start,0.699,0.736,0.794,NaN
+I-80,1.5,20,exponential,2,0.5,counted from the start,0.587,0.592,0.605,NaN
+US-101,1.5,20,exponential,2,0.5,calm,0.699,0.744,0.810,NaN
+I-80,1.5,20,exponential,2,0.5,calm,0.587,0.618,0.668,NaN
+US-101,1.5,20,exponential,2,0.75,counted from the start,0.629,0.662,0.714,NaN
+I-80,1.5,20,exponential,2,0.75,counted from the start,0.518,0.524,0.538,NaN
+US-101,1.5,20,exponential,2,0.75,calm,0.629,0.670,0.730,NaN
+I-80,1.5,20,exponential,2,0.75,calm,0.518,0.548,0.597,NaN
+US-101,1.5,20,exponential,4,0,counted from the start,0.895,0.933,0.990,NaN
+I-80,1.5,20,exponential,4,0,counted from the start,0.763,0.765,0.768,NaN
+US-101,1.5,20,exponential,4,0,calm,0.895,0.941,1.001,101.60
+I-80,1.5,20,exponential,4,0,calm,0.763,0.794,0.839,NaN
+US-101,1.5,20,exponential,4,0.25,counted from the start,0.786,0.819,0.867,NaN
+I-80,1.5,20,exponential,4,0.25,counted from the start,0.668,0.669,0.672,NaN
+US-101,1.5,20,exponential,4,0.25,calm,0.786,0.827,0.882,NaN
+I-80,1.5,20,exponential,4,0.25,calm,0.668,0.699,0.744,NaN
+US-101,1.5,20,exponential,4,0.5,counted from the start,0.699,0.728,0.771,NaN
+I-80,1.5,20,exponential,4,0.5,counted from the start,0.587,0.589,0.593,NaN
+US-101,1.5,20,exponential,4,0.5,calm,0.699,0.737,0.786,NaN
+I-80,1.5,20,exponential,4,0.5,calm,0.587,0.617,0.662,NaN
+US-101,1.5,20,exponential,4,0.75,counted from the start,0.629,0.655,0.693,NaN
+I-80,1.5,20,exponential,4,0.75,counted from the start,0.518,0.521,0.527,NaN
+US-101,1.5,20,exponential,4,0.75,calm,0.629,0.664,0.709,NaN
+I-80,1.5,20,exponential,4,0.75,calm,0.518,0.548,0.592,NaN
+US-101,1.5,20,hyperbola,1,0,counted from the start,0.895,0.937,1.010,17.75
+I-80,1.5,20,hyperbola,1,0,counted from the start,0.763,0.758,0.747,NaN
+US-101,1.5,20,hyperbola,1,0,calm,0.895,0.958,1.061,2.85
+I-80,1.5,20,hyperbola,1,0,calm,0.763,0.790,0.837,NaN
+US-101,1.5,20,hyperbola,1,0.25,counted from the start,0.786,0.823,0.887,NaN
+I-80,1.5,20,hyperbola,1,0.25,counted from the start,0.668,0.664,0.654,NaN
+US-101,1.5,20,hyperbola,1,0.25,calm,0.786,0.842,0.934,NaN
+I-80,1.5,20,hyperbola,1,0.25,calm,0.668,0.694,0.740,NaN
+US-101,1.5,20,hyperbola,1,0.5,counted from the start,0.699,0.732,0.790,NaN
+I-80,1.5,20,hyperbola,1,0.5,counted from the start,0.587,0.584,0.577,NaN
+US-101,1.5,20,hyperbola,1,0.5,calm,0.699,0.749,0.832,NaN
+I-80,1.5,20,hyperbola,1,0.5,calm,0.587,0.612,0.657,NaN
+US-101,1.5,20,hyperbola,1,0.75,counted from the start,0.629,0.659,0.712,NaN
+I-80,1.5,20,hyperbola,1,0.75,counted from the start,0.518,0.516,0.512,NaN
+US-101,1.5,20,hyperbola,1,0.75,calm,0.629,0.674,0.750,NaN
+I-80,1.5,20,hyperbola,1,0.75,calm,0.518,0.542,0.586,NaN
+US-101,1.5,20,hyperbola,2,0,counted from the start,0.895,0.914,0.940,NaN
+I-80,1.5,20,hyperbola,2,0,counted from the start,0.763,0.748,0.721,NaN
+US-101,1.5,20,hyperbola,2,0,calm,0.895,0.933,0.984,NaN
+I-80,1.5,20,hyperbola,2,0,calm,0.763,0.784,0.814,NaN
+US-101,1.5,20,hyperbola,2,0.25,counted from the start,0.786,0.803,0.826,NaN
+I-80,1.5,20,hyperbola,2,0.25,counted from the start,0.668,0.654,0.630,NaN
+US-101,1.5,20,hyperbola,2,0.25,calm,0.786,0.821,0.866,NaN
+I-80,1.5,20,hyperbola,2,0.25,calm,0.668,0.689,0.718,NaN
+US-101,1.5,20,hyperbola,2,0.5,counted from the start,0.699,0.714,0.735,NaN
+I-80,1.5,20,hyperbola,2,0.5,counted from the start,0.587,0.575,0.554,NaN
+US-101,1.5,20,hyperbola,2,0.5,calm,0.699,0.731,0.773,NaN
+I-80,1.5,20,hyperbola,2,0.5,calm,0.587,0.607,0.635,NaN
+US-101,1.5,20,hyperbola,2,0.75,counted from the start,0.629,0.643,0.663,NaN
+I-80,1.5,20,hyperbola,2,0.75,counted from the start,0.518,0.509,0.492,NaN
+US-101,1.5,20,hyperbola,2,0.75,calm,0.629,0.658,0.697,NaN
+I-80,1.5,20,hyperbola,2,0.75,calm,0.518,0.537,0.564,NaN
+US-101,1.5,20,hyperbola,4,0,counted from the start,0.895,0.904,0.915,NaN
+I-80,1.5,20,hyperbola,4,0,counted from the start,0.763,0.743,0.713,NaN
+US-101,1.5,20,hyperbola,4,0,calm,0.895,0.923,0.956,NaN
+I-80,1.5,20,hyperbola,4,0,calm,0.763,0.783,0.810,NaN
+US-101,1.5,20,hyperbola,4,0.25,counted from the start,0.786,0.794,0.804,NaN
+I-80,1.5,20,hyperbola,4,0.25,counted from the start,0.668,0.650,0.622,NaN
+US-101,1.5,20,hyperbola,4,0.25,calm,0.786,0.811,0.842,NaN
+I-80,1.5,20,hyperbola,4,0.25,calm,0.668,0.688,0.713,NaN
+US-101,1.5,20,hyperbola,4,0.5,counted from the start,0.699,0.707,0.716,NaN
+I-80,1.5,20,hyperbola,4,0.5,counted from the start,0.587,0.571,0.547,NaN
+US-101,1.5,20,hyperbola,4,0.5,calm,0.699,0.723,0.751,NaN
+I-80,1.5,20,hyperbola,4,0.5,calm,0.587,0.606,0.630,NaN
+US-101,1.5,20,hyperbola,4,0.75,counted from the start,0.629,0.637,0.646,NaN
+I-80,1.5,20,hyperbola,4,0.75,counted from the start,0.518,0.505,0.484,NaN
+US-101,1.5,20,hyperbola,4,0.75,calm,0.629,0.651,0.678,NaN
+I-80,1.5,20,hyperbola,4,0.75,calm,0.518,0.536,0.559,NaN
+US-101,1.5,20,ramp,1,0,counted from the start,0.895,0.986,1.200,1.24
+I-80,1.5,20,ramp,1,0,counted from the start,0.763,0.789,0.889,NaN
+US-101,1.5,20,ramp,1,0,calm,0.895,0.987,1.169,1.22
+I-80,1.5,20,ramp,1,0,calm,0.763,0.804,0.894,NaN
+US-101,1.5,20,ramp,1,0.25,counted from the start,0.786,0.865,1.051,9.79
+I-80,1.5,20,ramp,1,0.25,counted from the start,0.668,0.692,0.782,NaN
+US-101,1.5,20,ramp,1,0.25,calm,0.786,0.868,1.030,14.09
+I-80,1.5,20,ramp,1,0.25,calm,0.668,0.709,0.802,NaN
+US-101,1.5,20,ramp,1,0.5,counted from the start,0.699,0.769,0.933,NaN
+I-80,1.5,20,ramp,1,0.5,counted from the start,0.587,0.609,0.693,NaN
+US-101,1.5,20,ramp,1,0.5,calm,0.699,0.773,0.918,NaN
+I-80,1.5,20,ramp,1,0.5,calm,0.587,0.628,0.721,NaN
+US-101,1.5,20,ramp,1,0.75,counted from the start,0.629,0.692,0.838,NaN
+I-80,1.5,20,ramp,1,0.75,counted from the start,0.518,0.540,0.619,NaN
+US-101,1.5,20,ramp,1,0.75,calm,0.629,0.695,0.827,NaN
+I-80,1.5,20,ramp,1,0.75,calm,0.518,0.558,0.649,NaN
+US-101,1.5,20,ramp,2,0,counted from the start,0.895,0.968,1.106,1.87
+I-80,1.5,20,ramp,2,0,counted from the start,0.763,0.782,0.840,NaN
+US-101,1.5,20,ramp,2,0,calm,0.895,0.967,1.081,2.06
+I-80,1.5,20,ramp,2,0,calm,0.763,0.801,0.870,NaN
+US-101,1.5,20,ramp,2,0.25,counted from the start,0.786,0.849,0.968,NaN
+I-80,1.5,20,ramp,2,0.25,counted from the start,0.668,0.685,0.738,NaN
+US-101,1.5,20,ramp,2,0.25,calm,0.786,0.850,0.952,NaN
+I-80,1.5,20,ramp,2,0.25,calm,0.668,0.707,0.777,NaN
+US-101,1.5,20,ramp,2,0.5,counted from the start,0.699,0.755,0.859,NaN
+I-80,1.5,20,ramp,2,0.5,counted from the start,0.587,0.603,0.653,NaN
+US-101,1.5,20,ramp,2,0.5,calm,0.699,0.757,0.849,NaN
+I-80,1.5,20,ramp,2,0.5,calm,0.587,0.625,0.696,NaN
+US-101,1.5,20,ramp,2,0.75,counted from the start,0.629,0.679,0.771,NaN
+I-80,1.5,20,ramp,2,0.75,counted from the start,0.518,0.534,0.582,NaN
+US-101,1.5,20,ramp,2,0.75,calm,0.629,0.682,0.765,NaN
+I-80,1.5,20,ramp,2,0.75,calm,0.518,0.556,0.625,NaN
+US-101,1.5,20,ramp,4,0,counted from the start,0.895,0.960,1.072,2.49
+I-80,1.5,20,ramp,4,0,counted from the start,0.763,0.779,0.823,NaN
+US-101,1.5,20,ramp,4,0,calm,0.895,0.958,1.048,3.13
+I-80,1.5,20,ramp,4,0,calm,0.763,0.802,0.866,NaN
+US-101,1.5,20,ramp,4,0.25,counted from the start,0.786,0.842,0.938,NaN
+I-80,1.5,20,ramp,4,0.25,counted from the start,0.668,0.682,0.722,NaN
+US-101,1.5,20,ramp,4,0.25,calm,0.786,0.842,0.923,NaN
+I-80,1.5,20,ramp,4,0.25,calm,0.668,0.707,0.773,NaN
+US-101,1.5,20,ramp,4,0.5,counted from the start,0.699,0.749,0.832,NaN
+I-80,1.5,20,ramp,4,0.5,counted from the start,0.587,0.601,0.639,NaN
+US-101,1.5,20,ramp,4,0.5,calm,0.699,0.750,0.823,NaN
+I-80,1.5,20,ramp,4,0.5,calm,0.587,0.626,0.691,NaN
+US-101,1.5,20,ramp,4,0.75,counted from the start,0.629,0.673,0.747,NaN
+I-80,1.5,20,ramp,4,0.75,counted from the start,0.518,0.532,0.569,NaN
+US-101,1.5,20,ramp,4,0.75,calm,0.629,0.675,0.742,NaN
+I-80,1.5,20,ramp,4,0.75,calm,0.518,0.556,0.620,NaN
+US-101,2,5,exponential,1,0,counted from the start,1.867,1.872,1.881,NaN
+I-80,2,5,exponential,1,0,counted from the start,0.996,0.996,0.998,NaN
+US-101,2,5,exponential,1,0,calm,1.867,1.882,1.906,NaN
+I-80,2,5,exponential,1,0,calm,0.996,0.997,1.000,NaN
+US-101,2,5,exponential,1,0.25,counted from the start,1.695,1.690,1.683,NaN
+I-80,2,5,exponential,1,0.25,counted from the start,0.900,0.902,0.907,NaN
+US-101,2,5,exponential,1,0.25,calm,1.695,1.705,1.721,NaN
+I-80,2,5,exponential,1,0.25,calm,0.900,0.903,0.910,NaN
+US-101,2,5,exponential,1,0.5,counted from the start,1.550,1.537,1.518,NaN
+I-80,2,5,exponential,1,0.5,counted from the start,0.814,0.817,0.825,NaN
+US-101,2,5,exponential,1,0.5,calm,1.550,1.555,1.562,NaN
+I-80,2,5,exponential,1,0.5,calm,0.814,0.819,0.829,NaN
+US-101,2,5,exponential,1,0.75,counted from the start,1.426,1.407,1.378,NaN
+I-80,2,5,exponential,1,0.75,counted from the start,0.737,0.742,0.752,NaN
+US-101,2,5,exponential,1,0.75,calm,1.426,1.426,1.425,NaN
+I-80,2,5,exponential,1,0.75,calm,0.737,0.745,0.758,NaN
+US-101,2,5,exponential,2,0,counted from the start,1.867,1.853,1.835,NaN
+I-80,2,5,exponential,2,0,counted from the start,0.996,0.986,0.969,NaN
+US-101,2,5,exponential,2,0,calm,1.867,1.867,1.869,NaN
+I-80,2,5,exponential,2,0,calm,0.996,0.996,0.997,NaN
+US-101,2,5,exponential,2,0.25,counted from the start,1.695,1.675,1.650,NaN
+I-80,2,5,exponential,2,0.25,counted from the start,0.900,0.890,0.874,NaN
+US-101,2,5,exponential,2,0.25,calm,1.695,1.694,1.693,NaN
+I-80,2,5,exponential,2,0.25,calm,0.900,0.900,0.901,NaN
+US-101,2,5,exponential,2,0.5,counted from the start,1.550,1.525,1.495,NaN
+I-80,2,5,exponential,2,0.5,counted from the start,0.814,0.805,0.790,NaN
+US-101,2,5,exponential,2,0.5,calm,1.550,1.547,1.544,NaN
+I-80,2,5,exponential,2,0.5,calm,0.814,0.815,0.816,NaN
+US-101,2,5,exponential,2,0.75,counted from the start,1.426,1.398,1.364,NaN
+I-80,2,5,exponential,2,0.75,counted from the start,0.737,0.730,0.717,NaN
+US-101,2,5,exponential,2,0.75,calm,1.426,1.421,1.416,NaN
+I-80,2,5,exponential,2,0.75,calm,0.737,0.739,0.741,NaN
+US-101,2,5,exponential,4,0,counted from the start,1.867,1.844,1.819,NaN
+I-80,2,5,exponential,4,0,counted from the start,0.996,0.983,0.962,NaN
+US-101,2,5,exponential,4,0,calm,1.867,1.861,1.855,NaN
+I-80,2,5,exponential,4,0,calm,0.996,1.004,1.013,0.40
+US-101,2,5,exponential,4,0.25,counted from the start,1.695,1.668,1.637,NaN
+I-80,2,5,exponential,4,0.25,counted from the start,0.900,0.886,0.866,NaN
+US-101,2,5,exponential,4,0.25,calm,1.695,1.689,1.683,NaN
+I-80,2,5,exponential,4,0.25,calm,0.900,0.907,0.917,NaN
+US-101,2,5,exponential,4,0.5,counted from the start,1.550,1.520,1.486,NaN
+I-80,2,5,exponential,4,0.5,counted from the start,0.814,0.801,0.781,NaN
+US-101,2,5,exponential,4,0.5,calm,1.550,1.544,1.537,NaN
+I-80,2,5,exponential,4,0.5,calm,0.814,0.821,0.830,NaN
+US-101,2,5,exponential,4,0.75,counted from the start,1.426,1.394,1.359,NaN
+I-80,2,5,exponential,4,0.75,counted from the start,0.737,0.725,0.707,NaN
+US-101,2,5,exponential,4,0.75,calm,1.426,1.419,1.412,NaN
+I-80,2,5,exponential,4,0.75,calm,0.737,0.745,0.754,NaN
+US-101,2,5,hyperbola,1,0,counted from the start,1.867,1.876,1.891,NaN
+I-80,2,5,hyperbola,1,0,counted from the start,0.996,0.978,0.940,NaN
+US-101,2,5,hyperbola,1,0,calm,1.867,1.886,1.913,NaN
+I-80,2,5,hyperbola,1,0,calm,0.996,0.996,0.998,NaN
+US-101,2,5,hyperbola,1,0.25,counted from the start,1.695,1.694,1.693,NaN
+I-80,2,5,hyperbola,1,0.25,counted from the start,0.900,0.886,0.857,NaN
+US-101,2,5,hyperbola,1,0.25,calm,1.695,1.708,1.728,NaN
+I-80,2,5,hyperbola,1,0.25,calm,0.900,0.903,0.908,NaN
+US-101,2,5,hyperbola,1,0.5,counted from the start,1.550,1.541,1.528,NaN
+I-80,2,5,hyperbola,1,0.5,counted from the start,0.814,0.803,0.782,NaN
+US-101,2,5,hyperbola,1,0.5,calm,1.550,1.557,1.569,NaN
+I-80,2,5,hyperbola,1,0.5,calm,0.814,0.819,0.827,NaN
+US-101,2,5,hyperbola,1,0.75,counted from the start,1.426,1.411,1.388,NaN
+I-80,2,5,hyperbola,1,0.75,counted from the start,0.737,0.730,0.714,NaN
+US-101,2,5,hyperbola,1,0.75,calm,1.426,1.428,1.431,NaN
+I-80,2,5,hyperbola,1,0.75,calm,0.737,0.744,0.756,NaN
+US-101,2,5,hyperbola,2,0,counted from the start,1.867,1.860,1.852,NaN
+I-80,2,5,hyperbola,2,0,counted from the start,0.996,0.973,0.937,NaN
+US-101,2,5,hyperbola,2,0,calm,1.867,1.872,1.878,NaN
+I-80,2,5,hyperbola,2,0,calm,0.996,0.996,0.997,NaN
+US-101,2,5,hyperbola,2,0.25,counted from the start,1.695,1.682,1.666,NaN
+I-80,2,5,hyperbola,2,0.25,counted from the start,0.900,0.879,0.846,NaN
+US-101,2,5,hyperbola,2,0.25,calm,1.695,1.698,1.702,NaN
+I-80,2,5,hyperbola,2,0.25,calm,0.900,0.900,0.901,NaN
+US-101,2,5,hyperbola,2,0.5,counted from the start,1.550,1.533,1.511,NaN
+I-80,2,5,hyperbola,2,0.5,counted from the start,0.814,0.795,0.766,NaN
+US-101,2,5,hyperbola,2,0.5,calm,1.550,1.551,1.552,NaN
+I-80,2,5,hyperbola,2,0.5,calm,0.814,0.815,0.816,NaN
+US-101,2,5,hyperbola,2,0.75,counted from the start,1.426,1.405,1.380,NaN
+I-80,2,5,hyperbola,2,0.75,counted from the start,0.737,0.721,0.695,NaN
+US-101,2,5,hyperbola,2,0.75,calm,1.426,1.424,1.423,NaN
+I-80,2,5,hyperbola,2,0.75,calm,0.737,0.739,0.741,NaN
+US-101,2,5,hyperbola,4,0,counted from the start,1.867,1.853,1.838,NaN
+I-80,2,5,hyperbola,4,0,counted from the start,0.996,0.974,0.942,NaN
+US-101,2,5,hyperbola,4,0,calm,1.867,1.866,1.865,NaN
+I-80,2,5,hyperbola,4,0,calm,0.996,1.004,1.014,0.39
+US-101,2,5,hyperbola,4,0.25,counted from the start,1.695,1.677,1.656,NaN
+I-80,2,5,hyperbola,4,0.25,counted from the start,0.900,0.879,0.849,NaN
+US-101,2,5,hyperbola,4,0.25,calm,1.695,1.694,1.692,NaN
+I-80,2,5,hyperbola,4,0.25,calm,0.900,0.907,0.916,NaN
+US-101,2,5,hyperbola,4,0.5,counted from the start,1.550,1.529,1.505,NaN
+I-80,2,5,hyperbola,4,0.5,counted from the start,0.814,0.795,0.767,NaN
+US-101,2,5,hyperbola,4,0.5,calm,1.550,1.548,1.545,NaN
+I-80,2,5,hyperbola,4,0.5,calm,0.814,0.821,0.830,NaN
+US-101,2,5,hyperbola,4,0.75,counted from the start,1.426,1.403,1.377,NaN
+I-80,2,5,hyperbola,4,0.75,counted from the start,0.737,0.720,0.696,NaN
+US-101,2,5,hyperbola,4,0.75,calm,1.426,1.423,1.420,NaN
+I-80,2,5,hyperbola,4,0.75,calm,0.737,0.745,0.753,NaN
+US-101,2,5,ramp,1,0,counted from the start,1.867,1.872,1.881,NaN
+I-80,2,5,ramp,1,0,counted from the start,0.996,1.011,1.053,0.22
+US-101,2,5,ramp,1,0,calm,1.867,1.877,1.892,NaN
+I-80,2,5,ramp,1,0,calm,0.996,0.997,0.999,NaN
+US-101,2,5,ramp,1,0.25,counted from the start,1.695,1.689,1.681,NaN
+I-80,2,5,ramp,1,0.25,counted from the start,0.900,0.915,0.954,NaN
+US-101,2,5,ramp,1,0.25,calm,1.695,1.700,1.707,NaN
+I-80,2,5,ramp,1,0.25,calm,0.900,0.903,0.910,NaN
+US-101,2,5,ramp,1,0.5,counted from the start,1.550,1.535,1.513,NaN
+I-80,2,5,ramp,1,0.5,counted from the start,0.814,0.828,0.865,NaN
+US-101,2,5,ramp,1,0.5,calm,1.550,1.550,1.550,NaN
+I-80,2,5,ramp,1,0.5,calm,0.814,0.820,0.831,NaN
+US-101,2,5,ramp,1,0.75,counted from the start,1.426,1.404,1.371,NaN
+I-80,2,5,ramp,1,0.75,counted from the start,0.737,0.751,0.785,NaN
+US-101,2,5,ramp,1,0.75,calm,1.426,1.421,1.413,NaN
+I-80,2,5,ramp,1,0.75,calm,0.737,0.745,0.760,NaN
+US-101,2,5,ramp,2,0,counted from the start,1.867,1.852,1.833,NaN
+I-80,2,5,ramp,2,0,counted from the start,0.996,0.997,1.001,6.89
+US-101,2,5,ramp,2,0,calm,1.867,1.862,1.856,NaN
+I-80,2,5,ramp,2,0,calm,0.996,0.995,0.995,NaN
+US-101,2,5,ramp,2,0.25,counted from the start,1.695,1.673,1.645,NaN
+I-80,2,5,ramp,2,0.25,counted from the start,0.900,0.900,0.901,NaN
+US-101,2,5,ramp,2,0.25,calm,1.695,1.689,1.681,NaN
+I-80,2,5,ramp,2,0.25,calm,0.900,0.900,0.900,NaN
+US-101,2,5,ramp,2,0.5,counted from the start,1.550,1.523,1.488,NaN
+I-80,2,5,ramp,2,0.5,counted from the start,0.814,0.813,0.812,NaN
+US-101,2,5,ramp,2,0.5,calm,1.550,1.542,1.532,NaN
+I-80,2,5,ramp,2,0.5,calm,0.814,0.814,0.815,NaN
+US-101,2,5,ramp,2,0.75,counted from the start,1.426,1.394,1.355,NaN
+I-80,2,5,ramp,2,0.75,counted from the start,0.737,0.737,0.735,NaN
+US-101,2,5,ramp,2,0.75,calm,1.426,1.416,1.404,NaN
+I-80,2,5,ramp,2,0.75,calm,0.737,0.739,0.741,NaN
+US-101,2,5,ramp,4,0,counted from the start,1.867,1.843,1.815,NaN
+I-80,2,5,ramp,4,0,counted from the start,0.996,0.992,0.985,NaN
+US-101,2,5,ramp,4,0,calm,1.867,1.855,1.843,NaN
+I-80,2,5,ramp,4,0,calm,0.996,1.002,1.011,0.51
+US-101,2,5,ramp,4,0.25,counted from the start,1.695,1.666,1.632,NaN
+I-80,2,5,ramp,4,0.25,counted from the start,0.900,0.894,0.884,NaN
+US-101,2,5,ramp,4,0.25,calm,1.695,1.684,1.671,NaN
+I-80,2,5,ramp,4,0.25,calm,0.900,0.906,0.915,NaN
+US-101,2,5,ramp,4,0.5,counted from the start,1.550,1.517,1.478,NaN
+I-80,2,5,ramp,4,0.5,counted from the start,0.814,0.807,0.796,NaN
+US-101,2,5,ramp,4,0.5,calm,1.550,1.538,1.525,NaN
+I-80,2,5,ramp,4,0.5,calm,0.814,0.820,0.829,NaN
+US-101,2,5,ramp,4,0.75,counted from the start,1.426,1.390,1.349,NaN
+I-80,2,5,ramp,4,0.75,counted from the start,0.737,0.731,0.719,NaN
+US-101,2,5,ramp,4,0.75,calm,1.426,1.414,1.401,NaN
+I-80,2,5,ramp,4,0.75,calm,0.737,0.744,0.753,NaN
+US-101,2,7.5,exponential,1,0,counted from the start,1.867,1.896,1.944,NaN
+I-80,2,7.5,exponential,1,0,counted from the start,0.996,1.009,1.045,0.25
+US-101,2,7.5,exponential,1,0,calm,1.867,1.900,1.949,NaN
+I-80,2,7.5,exponential,1,0,calm,0.996,1.002,1.013,0.65
+US-101,2,7.5,exponential,1,0.25,counted from the start,1.695,1.715,1.746,NaN
+I-80,2,7.5,exponential,1,0.25,counted from the start,0.900,0.913,0.948,NaN
+US-101,2,7.5,exponential,1,0.25,calm,1.695,1.724,1.768,NaN
+I-80,2,7.5,exponential,1,0.25,calm,0.900,0.908,0.922,NaN
+US-101,2,7.5,exponential,1,0.5,counted from the start,1.550,1.562,1.581,NaN
+I-80,2,7.5,exponential,1,0.5,counted from the start,0.814,0.827,0.862,NaN
+US-101,2,7.5,exponential,1,0.5,calm,1.550,1.575,1.613,NaN
+I-80,2,7.5,exponential,1,0.5,calm,0.814,0.824,0.842,NaN
+US-101,2,7.5,exponential,1,0.75,counted from the start,1.426,1.431,1.441,NaN
+I-80,2,7.5,exponential,1,0.75,counted from the start,0.737,0.751,0.785,NaN
+US-101,2,7.5,exponential,1,0.75,calm,1.426,1.447,1.479,NaN
+I-80,2,7.5,exponential,1,0.75,calm,0.737,0.749,0.770,NaN
+US-101,2,7.5,exponential,2,0,counted from the start,1.867,1.865,1.864,NaN
+I-80,2,7.5,exponential,2,0,counted from the start,0.996,0.995,0.994,NaN
+US-101,2,7.5,exponential,2,0,calm,1.867,1.874,1.883,NaN
+I-80,2,7.5,exponential,2,0,calm,0.996,0.998,1.001,5.59
+US-101,2,7.5,exponential,2,0.25,counted from the start,1.695,1.687,1.677,NaN
+I-80,2,7.5,exponential,2,0.25,counted from the start,0.900,0.898,0.896,NaN
+US-101,2,7.5,exponential,2,0.25,calm,1.695,1.701,1.709,NaN
+I-80,2,7.5,exponential,2,0.25,calm,0.900,0.902,0.905,NaN
+US-101,2,7.5,exponential,2,0.5,counted from the start,1.550,1.537,1.520,NaN
+I-80,2,7.5,exponential,2,0.5,counted from the start,0.814,0.812,0.809,NaN
+US-101,2,7.5,exponential,2,0.5,calm,1.550,1.555,1.561,NaN
+I-80,2,7.5,exponential,2,0.5,calm,0.814,0.817,0.821,NaN
+US-101,2,7.5,exponential,2,0.75,counted from the start,1.426,1.409,1.389,NaN
+I-80,2,7.5,exponential,2,0.75,counted from the start,0.737,0.736,0.734,NaN
+US-101,2,7.5,exponential,2,0.75,calm,1.426,1.429,1.434,NaN
+I-80,2,7.5,exponential,2,0.75,calm,0.737,0.741,0.746,NaN
+US-101,2,7.5,exponential,4,0,counted from the start,1.867,1.852,1.835,NaN
+I-80,2,7.5,exponential,4,0,counted from the start,0.996,0.989,0.978,NaN
+US-101,2,7.5,exponential,4,0,calm,1.867,1.863,1.858,NaN
+I-80,2,7.5,exponential,4,0,calm,0.996,1.004,1.015,0.38
+US-101,2,7.5,exponential,4,0.25,counted from the start,1.695,1.675,1.651,NaN
+I-80,2,7.5,exponential,4,0.25,counted from the start,0.900,0.892,0.880,NaN
+US-101,2,7.5,exponential,4,0.25,calm,1.695,1.691,1.687,NaN
+I-80,2,7.5,exponential,4,0.25,calm,0.900,0.908,0.918,NaN
+US-101,2,7.5,exponential,4,0.5,counted from the start,1.550,1.526,1.498,NaN
+I-80,2,7.5,exponential,4,0.5,counted from the start,0.814,0.806,0.794,NaN
+US-101,2,7.5,exponential,4,0.5,calm,1.550,1.546,1.542,NaN
+I-80,2,7.5,exponential,4,0.5,calm,0.814,0.822,0.832,NaN
+US-101,2,7.5,exponential,4,0.75,counted from the start,1.426,1.400,1.370,NaN
+I-80,2,7.5,exponential,4,0.75,counted from the start,0.737,0.730,0.718,NaN
+US-101,2,7.5,exponential,4,0.75,calm,1.426,1.422,1.418,NaN
+I-80,2,7.5,exponential,4,0.75,calm,0.737,0.746,0.756,NaN
+US-101,2,7.5,hyperbola,1,0,counted from the start,1.867,1.897,1.945,NaN
+I-80,2,7.5,hyperbola,1,0,counted from the start,0.996,0.987,0.968,NaN
+US-101,2,7.5,hyperbola,1,0,calm,1.867,1.905,1.962,NaN
+I-80,2,7.5,hyperbola,1,0,calm,0.996,1.001,1.010,0.78
+US-101,2,7.5,hyperbola,1,0.25,counted from the start,1.695,1.716,1.749,NaN
+I-80,2,7.5,hyperbola,1,0.25,counted from the start,0.900,0.894,0.881,NaN
+US-101,2,7.5,hyperbola,1,0.25,calm,1.695,1.729,1.780,NaN
+I-80,2,7.5,hyperbola,1,0.25,calm,0.900,0.907,0.919,NaN
+US-101,2,7.5,hyperbola,1,0.5,counted from the start,1.550,1.564,1.586,NaN
+I-80,2,7.5,hyperbola,1,0.5,counted from the start,0.814,0.810,0.803,NaN
+US-101,2,7.5,hyperbola,1,0.5,calm,1.550,1.580,1.624,NaN
+I-80,2,7.5,hyperbola,1,0.5,calm,0.814,0.822,0.837,NaN
+US-101,2,7.5,hyperbola,1,0.75,counted from the start,1.426,1.434,1.448,NaN
+I-80,2,7.5,hyperbola,1,0.75,counted from the start,0.737,0.736,0.734,NaN
+US-101,2,7.5,hyperbola,1,0.75,calm,1.426,1.451,1.490,NaN
+I-80,2,7.5,hyperbola,1,0.75,calm,0.737,0.747,0.765,NaN
+US-101,2,7.5,hyperbola,2,0,counted from the start,1.867,1.869,1.872,NaN
+I-80,2,7.5,hyperbola,2,0,counted from the start,0.996,0.978,0.948,NaN
+US-101,2,7.5,hyperbola,2,0,calm,1.867,1.880,1.896,NaN
+I-80,2,7.5,hyperbola,2,0,calm,0.996,0.998,1.001,4.50
+US-101,2,7.5,hyperbola,2,0.25,counted from the start,1.695,1.691,1.687,NaN
+I-80,2,7.5,hyperbola,2,0.25,counted from the start,0.900,0.883,0.856,NaN
+US-101,2,7.5,hyperbola,2,0.25,calm,1.695,1.707,1.721,NaN
+I-80,2,7.5,hyperbola,2,0.25,calm,0.900,0.902,0.905,NaN
+US-101,2,7.5,hyperbola,2,0.5,counted from the start,1.550,1.542,1.532,NaN
+I-80,2,7.5,hyperbola,2,0.5,counted from the start,0.814,0.799,0.775,NaN
+US-101,2,7.5,hyperbola,2,0.5,calm,1.550,1.560,1.573,NaN
+I-80,2,7.5,hyperbola,2,0.5,calm,0.814,0.816,0.819,NaN
+US-101,2,7.5,hyperbola,2,0.75,counted from the start,1.426,1.415,1.402,NaN
+I-80,2,7.5,hyperbola,2,0.75,counted from the start,0.737,0.725,0.704,NaN
+US-101,2,7.5,hyperbola,2,0.75,calm,1.426,1.434,1.445,NaN
+I-80,2,7.5,hyperbola,2,0.75,calm,0.737,0.740,0.744,NaN
+US-101,2,7.5,hyperbola,4,0,counted from the start,1.867,1.857,1.846,NaN
+I-80,2,7.5,hyperbola,4,0,counted from the start,0.996,0.976,0.948,NaN
+US-101,2,7.5,hyperbola,4,0,calm,1.867,1.869,1.872,NaN
+I-80,2,7.5,hyperbola,4,0,calm,0.996,1.004,1.015,0.36
+US-101,2,7.5,hyperbola,4,0.25,counted from the start,1.695,1.681,1.664,NaN
+I-80,2,7.5,hyperbola,4,0.25,counted from the start,0.900,0.881,0.854,NaN
+US-101,2,7.5,hyperbola,4,0.25,calm,1.695,1.697,1.700,NaN
+I-80,2,7.5,hyperbola,4,0.25,calm,0.900,0.908,0.918,NaN
+US-101,2,7.5,hyperbola,4,0.5,counted from the start,1.550,1.532,1.513,NaN
+I-80,2,7.5,hyperbola,4,0.5,counted from the start,0.814,0.797,0.772,NaN
+US-101,2,7.5,hyperbola,4,0.5,calm,1.550,1.552,1.554,NaN
+I-80,2,7.5,hyperbola,4,0.5,calm,0.814,0.822,0.831,NaN
+US-101,2,7.5,hyperbola,4,0.75,counted from the start,1.426,1.407,1.385,NaN
+I-80,2,7.5,hyperbola,4,0.75,counted from the start,0.737,0.722,0.699,NaN
+US-101,2,7.5,hyperbola,4,0.75,calm,1.426,1.427,1.429,NaN
+I-80,2,7.5,hyperbola,4,0.75,calm,0.737,0.745,0.755,NaN
+US-101,2,7.5,ramp,1,0,counted from the start,1.867,1.899,1.954,NaN
+I-80,2,7.5,ramp,1,0,counted from the start,0.996,1.026,1.119,0.11
+US-101,2,7.5,ramp,1,0,calm,1.867,1.893,1.933,NaN
+I-80,2,7.5,ramp,1,0,calm,0.996,1.003,1.016,0.51
+US-101,2,7.5,ramp,1,0.25,counted from the start,1.695,1.716,1.751,NaN
+I-80,2,7.5,ramp,1,0.25,counted from the start,0.900,0.928,1.013,22.84
+US-101,2,7.5,ramp,1,0.25,calm,1.695,1.718,1.753,NaN
+I-80,2,7.5,ramp,1,0.25,calm,0.900,0.909,0.927,NaN
+US-101,2,7.5,ramp,1,0.5,counted from the start,1.550,1.562,1.582,NaN
+I-80,2,7.5,ramp,1,0.5,counted from the start,0.814,0.840,0.918,NaN
+US-101,2,7.5,ramp,1,0.5,calm,1.550,1.569,1.598,NaN
+I-80,2,7.5,ramp,1,0.5,calm,0.814,0.825,0.848,NaN
+US-101,2,7.5,ramp,1,0.75,counted from the start,1.426,1.431,1.439,NaN
+I-80,2,7.5,ramp,1,0.75,counted from the start,0.737,0.762,0.834,NaN
+US-101,2,7.5,ramp,1,0.75,calm,1.426,1.441,1.465,NaN
+I-80,2,7.5,ramp,1,0.75,calm,0.737,0.751,0.777,NaN
+US-101,2,7.5,ramp,2,0,counted from the start,1.867,1.867,1.868,NaN
+I-80,2,7.5,ramp,2,0,counted from the start,0.996,1.009,1.039,0.26
+US-101,2,7.5,ramp,2,0,calm,1.867,1.867,1.867,NaN
+I-80,2,7.5,ramp,2,0,calm,0.996,0.998,1.002,3.72
+US-101,2,7.5,ramp,2,0.25,counted from the start,1.695,1.687,1.677,NaN
+I-80,2,7.5,ramp,2,0.25,counted from the start,0.900,0.911,0.936,NaN
+US-101,2,7.5,ramp,2,0.25,calm,1.695,1.695,1.694,NaN
+I-80,2,7.5,ramp,2,0.25,calm,0.900,0.903,0.907,NaN
+US-101,2,7.5,ramp,2,0.5,counted from the start,1.550,1.536,1.517,NaN
+I-80,2,7.5,ramp,2,0.5,counted from the start,0.814,0.824,0.845,NaN
+US-101,2,7.5,ramp,2,0.5,calm,1.550,1.548,1.547,NaN
+I-80,2,7.5,ramp,2,0.5,calm,0.814,0.818,0.824,NaN
+US-101,2,7.5,ramp,2,0.75,counted from the start,1.426,1.407,1.383,NaN
+I-80,2,7.5,ramp,2,0.75,counted from the start,0.737,0.746,0.766,NaN
+US-101,2,7.5,ramp,2,0.75,calm,1.426,1.423,1.420,NaN
+I-80,2,7.5,ramp,2,0.75,calm,0.737,0.742,0.750,NaN
+US-101,2,7.5,ramp,4,0,counted from the start,1.867,1.853,1.837,NaN
+I-80,2,7.5,ramp,4,0,counted from the start,0.996,1.001,1.013,0.67
+US-101,2,7.5,ramp,4,0,calm,1.867,1.855,1.842,NaN
+I-80,2,7.5,ramp,4,0,calm,0.996,1.004,1.015,0.39
+US-101,2,7.5,ramp,4,0.25,counted from the start,1.695,1.675,1.650,NaN
+I-80,2,7.5,ramp,4,0.25,counted from the start,0.900,0.904,0.911,NaN
+US-101,2,7.5,ramp,4,0.25,calm,1.695,1.684,1.672,NaN
+I-80,2,7.5,ramp,4,0.25,calm,0.900,0.908,0.920,NaN
+US-101,2,7.5,ramp,4,0.5,counted from the start,1.550,1.524,1.494,NaN
+I-80,2,7.5,ramp,4,0.5,counted from the start,0.814,0.816,0.821,NaN
+US-101,2,7.5,ramp,4,0.5,calm,1.550,1.539,1.528,NaN
+I-80,2,7.5,ramp,4,0.5,calm,0.814,0.823,0.835,NaN
+US-101,2,7.5,ramp,4,0.75,counted from the start,1.426,1.396,1.362,NaN
+I-80,2,7.5,ramp,4,0.75,counted from the start,0.737,0.739,0.743,NaN
+US-101,2,7.5,ramp,4,0.75,calm,1.426,1.415,1.403,NaN
+I-80,2,7.5,ramp,4,0.75,calm,0.737,0.747,0.759,NaN
+US-101,2,10,exponential,1,0,counted from the start,1.867,1.910,1.981,NaN
+I-80,2,10,exponential,1,0,counted from the start,0.996,1.013,1.060,0.20
+US-101,2,10,exponential,1,0,calm,1.867,1.907,1.967,NaN
+I-80,2,10,exponential,1,0,calm,0.996,1.000,1.007,1.13
+US-101,2,10,exponential,1,0.25,counted from the start,1.695,1.727,1.778,NaN
+I-80,2,10,exponential,1,0.25,counted from the start,0.900,0.917,0.962,NaN
+US-101,2,10,exponential,1,0.25,calm,1.695,1.731,1.785,NaN
+I-80,2,10,exponential,1,0.25,calm,0.900,0.906,0.919,NaN
+US-101,2,10,exponential,1,0.5,counted from the start,1.550,1.572,1.609,NaN
+I-80,2,10,exponential,1,0.5,counted from the start,0.814,0.830,0.875,NaN
+US-101,2,10,exponential,1,0.5,calm,1.550,1.582,1.629,NaN
+I-80,2,10,exponential,1,0.5,calm,0.814,0.823,0.840,NaN
+US-101,2,10,exponential,1,0.75,counted from the start,1.426,1.441,1.465,NaN
+I-80,2,10,exponential,1,0.75,counted from the start,0.737,0.754,0.797,NaN
+US-101,2,10,exponential,1,0.75,calm,1.426,1.453,1.495,NaN
+I-80,2,10,exponential,1,0.75,calm,0.737,0.748,0.769,NaN
+US-101,2,10,exponential,2,0,counted from the start,1.867,1.874,1.885,NaN
+I-80,2,10,exponential,2,0,counted from the start,0.996,0.998,1.004,2.25
+US-101,2,10,exponential,2,0,calm,1.867,1.876,1.888,NaN
+I-80,2,10,exponential,2,0,calm,0.996,0.996,0.998,NaN
+US-101,2,10,exponential,2,0.25,counted from the start,1.695,1.694,1.693,NaN
+I-80,2,10,exponential,2,0.25,counted from the start,0.900,0.902,0.906,NaN
+US-101,2,10,exponential,2,0.25,calm,1.695,1.703,1.714,NaN
+I-80,2,10,exponential,2,0.25,calm,0.900,0.901,0.903,NaN
+US-101,2,10,exponential,2,0.5,counted from the start,1.550,1.543,1.534,NaN
+I-80,2,10,exponential,2,0.5,counted from the start,0.814,0.815,0.819,NaN
+US-101,2,10,exponential,2,0.5,calm,1.550,1.557,1.566,NaN
+I-80,2,10,exponential,2,0.5,calm,0.814,0.816,0.820,NaN
+US-101,2,10,exponential,2,0.75,counted from the start,1.426,1.414,1.399,NaN
+I-80,2,10,exponential,2,0.75,counted from the start,0.737,0.739,0.743,NaN
+US-101,2,10,exponential,2,0.75,calm,1.426,1.431,1.439,NaN
+I-80,2,10,exponential,2,0.75,calm,0.737,0.741,0.746,NaN
+US-101,2,10,exponential,4,0,counted from the start,1.867,1.859,1.849,NaN
+I-80,2,10,exponential,4,0,counted from the start,0.996,0.992,0.987,NaN
+US-101,2,10,exponential,4,0,calm,1.867,1.863,1.859,NaN
+I-80,2,10,exponential,4,0,calm,0.996,1.003,1.012,0.46
+US-101,2,10,exponential,4,0.25,counted from the start,1.695,1.680,1.662,NaN
+I-80,2,10,exponential,4,0.25,counted from the start,0.900,0.896,0.888,NaN
+US-101,2,10,exponential,4,0.25,calm,1.695,1.691,1.688,NaN
+I-80,2,10,exponential,4,0.25,calm,0.900,0.907,0.917,NaN
+US-101,2,10,exponential,4,0.5,counted from the start,1.550,1.530,1.507,NaN
+I-80,2,10,exponential,4,0.5,counted from the start,0.814,0.809,0.801,NaN
+US-101,2,10,exponential,4,0.5,calm,1.550,1.546,1.542,NaN
+I-80,2,10,exponential,4,0.5,calm,0.814,0.822,0.832,NaN
+US-101,2,10,exponential,4,0.75,counted from the start,1.426,1.403,1.376,NaN
+I-80,2,10,exponential,4,0.75,counted from the start,0.737,0.733,0.726,NaN
+US-101,2,10,exponential,4,0.75,calm,1.426,1.422,1.418,NaN
+I-80,2,10,exponential,4,0.75,calm,0.737,0.746,0.756,NaN
+US-101,2,10,hyperbola,1,0,counted from the start,1.867,1.906,1.969,NaN
+I-80,2,10,hyperbola,1,0,counted from the start,0.996,0.989,0.973,NaN
+US-101,2,10,hyperbola,1,0,calm,1.867,1.913,1.982,NaN
+I-80,2,10,hyperbola,1,0,calm,0.996,0.999,1.006,1.45
+US-101,2,10,hyperbola,1,0.25,counted from the start,1.695,1.724,1.772,NaN
+I-80,2,10,hyperbola,1,0.25,counted from the start,0.900,0.896,0.886,NaN
+US-101,2,10,hyperbola,1,0.25,calm,1.695,1.737,1.799,NaN
+I-80,2,10,hyperbola,1,0.25,calm,0.900,0.905,0.915,NaN
+US-101,2,10,hyperbola,1,0.5,counted from the start,1.550,1.572,1.606,NaN
+I-80,2,10,hyperbola,1,0.5,counted from the start,0.814,0.812,0.809,NaN
+US-101,2,10,hyperbola,1,0.5,calm,1.550,1.587,1.643,NaN
+I-80,2,10,hyperbola,1,0.5,calm,0.814,0.821,0.835,NaN
+US-101,2,10,hyperbola,1,0.75,counted from the start,1.426,1.441,1.467,NaN
+I-80,2,10,hyperbola,1,0.75,counted from the start,0.737,0.738,0.740,NaN
+US-101,2,10,hyperbola,1,0.75,calm,1.426,1.458,1.508,NaN
+I-80,2,10,hyperbola,1,0.75,calm,0.737,0.747,0.764,NaN
+US-101,2,10,hyperbola,2,0,counted from the start,1.867,1.873,1.881,NaN
+I-80,2,10,hyperbola,2,0,counted from the start,0.996,0.980,0.952,NaN
+US-101,2,10,hyperbola,2,0,calm,1.867,1.883,1.903,NaN
+I-80,2,10,hyperbola,2,0,calm,0.996,0.997,0.999,NaN
+US-101,2,10,hyperbola,2,0.25,counted from the start,1.695,1.695,1.694,NaN
+I-80,2,10,hyperbola,2,0.25,counted from the start,0.900,0.885,0.860,NaN
+US-101,2,10,hyperbola,2,0.25,calm,1.695,1.710,1.728,NaN
+I-80,2,10,hyperbola,2,0.25,calm,0.900,0.901,0.903,NaN
+US-101,2,10,hyperbola,2,0.5,counted from the start,1.550,1.545,1.539,NaN
+I-80,2,10,hyperbola,2,0.5,counted from the start,0.814,0.801,0.779,NaN
+US-101,2,10,hyperbola,2,0.5,calm,1.550,1.563,1.579,NaN
+I-80,2,10,hyperbola,2,0.5,calm,0.814,0.816,0.818,NaN
+US-101,2,10,hyperbola,2,0.75,counted from the start,1.426,1.418,1.408,NaN
+I-80,2,10,hyperbola,2,0.75,counted from the start,0.737,0.726,0.708,NaN
+US-101,2,10,hyperbola,2,0.75,calm,1.426,1.437,1.451,NaN
+I-80,2,10,hyperbola,2,0.75,calm,0.737,0.740,0.744,NaN
+US-101,2,10,hyperbola,4,0,counted from the start,1.867,1.859,1.849,NaN
+I-80,2,10,hyperbola,4,0,counted from the start,0.996,0.978,0.950,NaN
+US-101,2,10,hyperbola,4,0,calm,1.867,1.870,1.874,NaN
+I-80,2,10,hyperbola,4,0,calm,0.996,1.004,1.014,0.40
+US-101,2,10,hyperbola,4,0.25,counted from the start,1.695,1.682,1.667,NaN
+I-80,2,10,hyperbola,4,0.25,counted from the start,0.900,0.882,0.856,NaN
+US-101,2,10,hyperbola,4,0.25,calm,1.695,1.698,1.702,NaN
+I-80,2,10,hyperbola,4,0.25,calm,0.900,0.907,0.917,NaN
+US-101,2,10,hyperbola,4,0.5,counted from the start,1.550,1.533,1.514,NaN
+I-80,2,10,hyperbola,4,0.5,counted from the start,0.814,0.798,0.774,NaN
+US-101,2,10,hyperbola,4,0.5,calm,1.550,1.553,1.556,NaN
+I-80,2,10,hyperbola,4,0.5,calm,0.814,0.821,0.831,NaN
+US-101,2,10,hyperbola,4,0.75,counted from the start,1.426,1.407,1.386,NaN
+I-80,2,10,hyperbola,4,0.75,counted from the start,0.737,0.723,0.701,NaN
+US-101,2,10,hyperbola,4,0.75,calm,1.426,1.428,1.431,NaN
+I-80,2,10,hyperbola,4,0.75,calm,0.737,0.745,0.755,NaN
+US-101,2,10,ramp,1,0,counted from the start,1.867,1.919,2.008,NaN
+I-80,2,10,ramp,1,0,counted from the start,0.996,1.028,1.131,0.11
+US-101,2,10,ramp,1,0,calm,1.867,1.900,1.950,NaN
+I-80,2,10,ramp,1,0,calm,0.996,1.001,1.010,0.85
+US-101,2,10,ramp,1,0.25,counted from the start,1.695,1.733,1.797,NaN
+I-80,2,10,ramp,1,0.25,counted from the start,0.900,0.930,1.026,11.95
+US-101,2,10,ramp,1,0.25,calm,1.695,1.725,1.769,NaN
+I-80,2,10,ramp,1,0.25,calm,0.900,0.908,0.924,NaN
+US-101,2,10,ramp,1,0.5,counted from the start,1.550,1.577,1.622,NaN
+I-80,2,10,ramp,1,0.5,counted from the start,0.814,0.843,0.933,NaN
+US-101,2,10,ramp,1,0.5,calm,1.550,1.576,1.615,NaN
+I-80,2,10,ramp,1,0.5,calm,0.814,0.825,0.846,NaN
+US-101,2,10,ramp,1,0.75,counted from the start,1.426,1.444,1.473,NaN
+I-80,2,10,ramp,1,0.75,counted from the start,0.737,0.765,0.850,NaN
+US-101,2,10,ramp,1,0.75,calm,1.426,1.447,1.481,NaN
+I-80,2,10,ramp,1,0.75,calm,0.737,0.751,0.778,NaN
+US-101,2,10,ramp,2,0,counted from the start,1.867,1.882,1.904,NaN
+I-80,2,10,ramp,2,0,counted from the start,0.996,1.012,1.050,0.21
+US-101,2,10,ramp,2,0,calm,1.867,1.869,1.871,NaN
+I-80,2,10,ramp,2,0,calm,0.996,0.997,0.998,NaN
+US-101,2,10,ramp,2,0.25,counted from the start,1.695,1.700,1.706,NaN
+I-80,2,10,ramp,2,0.25,counted from the start,0.900,0.914,0.948,NaN
+US-101,2,10,ramp,2,0.25,calm,1.695,1.696,1.698,NaN
+I-80,2,10,ramp,2,0.25,calm,0.900,0.902,0.906,NaN
+US-101,2,10,ramp,2,0.5,counted from the start,1.550,1.546,1.542,NaN
+I-80,2,10,ramp,2,0.5,counted from the start,0.814,0.827,0.859,NaN
+US-101,2,10,ramp,2,0.5,calm,1.550,1.550,1.551,NaN
+I-80,2,10,ramp,2,0.5,calm,0.814,0.818,0.824,NaN
+US-101,2,10,ramp,2,0.75,counted from the start,1.426,1.416,1.403,NaN
+I-80,2,10,ramp,2,0.75,counted from the start,0.737,0.750,0.780,NaN
+US-101,2,10,ramp,2,0.75,calm,1.426,1.425,1.424,NaN
+I-80,2,10,ramp,2,0.75,calm,0.737,0.743,0.752,NaN
+US-101,2,10,ramp,4,0,counted from the start,1.867,1.866,1.866,NaN
+I-80,2,10,ramp,4,0,counted from the start,0.996,1.004,1.023,0.41
+US-101,2,10,ramp,4,0,calm,1.867,1.855,1.842,NaN
+I-80,2,10,ramp,4,0,calm,0.996,1.003,1.013,0.46
+US-101,2,10,ramp,4,0.25,counted from the start,1.695,1.685,1.673,NaN
+I-80,2,10,ramp,4,0.25,counted from the start,0.900,0.907,0.923,NaN
+US-101,2,10,ramp,4,0.25,calm,1.695,1.684,1.672,NaN
+I-80,2,10,ramp,4,0.25,calm,0.900,0.908,0.920,NaN
+US-101,2,10,ramp,4,0.5,counted from the start,1.550,1.533,1.512,NaN
+I-80,2,10,ramp,4,0.5,counted from the start,0.814,0.820,0.834,NaN
+US-101,2,10,ramp,4,0.5,calm,1.550,1.539,1.527,NaN
+I-80,2,10,ramp,4,0.5,calm,0.814,0.824,0.837,NaN
+US-101,2,10,ramp,4,0.75,counted from the start,1.426,1.404,1.377,NaN
+I-80,2,10,ramp,4,0.75,counted from the start,0.737,0.744,0.756,NaN
+US-101,2,10,ramp,4,0.75,calm,1.426,1.415,1.403,NaN
+I-80,2,10,ramp,4,0.75,calm,0.737,0.748,0.762,NaN
+US-101,2,15,exponential,1,0,counted from the start,1.867,1.942,2.073,NaN
+I-80,2,15,exponential,1,0,counted from the start,0.996,1.017,1.080,0.16
+US-101,2,15,exponential,1,0,calm,1.867,1.927,2.019,NaN
+I-80,2,15,exponential,1,0,calm,0.996,0.997,1.000,NaN
+US-101,2,15,exponential,1,0.25,counted from the start,1.695,1.755,1.858,NaN
+I-80,2,15,exponential,1,0.25,counted from the start,0.900,0.920,0.979,NaN
+US-101,2,15,exponential,1,0.25,calm,1.695,1.750,1.835,NaN
+I-80,2,15,exponential,1,0.25,calm,0.900,0.904,0.912,NaN
+US-101,2,15,exponential,1,0.5,counted from the start,1.550,1.597,1.678,NaN
+I-80,2,15,exponential,1,0.5,counted from the start,0.814,0.833,0.890,NaN
+US-101,2,15,exponential,1,0.5,calm,1.550,1.599,1.676,NaN
+I-80,2,15,exponential,1,0.5,calm,0.814,0.821,0.834,NaN
+US-101,2,15,exponential,1,0.75,counted from the start,1.426,1.463,1.526,NaN
+I-80,2,15,exponential,1,0.75,counted from the start,0.737,0.756,0.811,NaN
+US-101,2,15,exponential,1,0.75,calm,1.426,1.470,1.539,NaN
+I-80,2,15,exponential,1,0.75,calm,0.737,0.747,0.766,NaN
+US-101,2,15,exponential,2,0,counted from the start,1.867,1.895,1.934,NaN
+I-80,2,15,exponential,2,0,counted from the start,0.996,1.002,1.017,0.59
+US-101,2,15,exponential,2,0,calm,1.867,1.885,1.908,NaN
+I-80,2,15,exponential,2,0,calm,0.996,0.994,0.992,NaN
+US-101,2,15,exponential,2,0.25,counted from the start,1.695,1.712,1.734,NaN
+I-80,2,15,exponential,2,0.25,counted from the start,0.900,0.905,0.918,NaN
+US-101,2,15,exponential,2,0.25,calm,1.695,1.712,1.733,NaN
+I-80,2,15,exponential,2,0.25,calm,0.900,0.899,0.899,NaN
+US-101,2,15,exponential,2,0.5,counted from the start,1.550,1.557,1.568,NaN
+I-80,2,15,exponential,2,0.5,counted from the start,0.814,0.819,0.830,NaN
+US-101,2,15,exponential,2,0.5,calm,1.550,1.565,1.583,NaN
+I-80,2,15,exponential,2,0.5,calm,0.814,0.815,0.817,NaN
+US-101,2,15,exponential,2,0.75,counted from the start,1.426,1.426,1.427,NaN
+I-80,2,15,exponential,2,0.75,counted from the start,0.737,0.742,0.754,NaN
+US-101,2,15,exponential,2,0.75,calm,1.426,1.438,1.454,NaN
+I-80,2,15,exponential,2,0.75,calm,0.737,0.740,0.744,NaN
+US-101,2,15,exponential,4,0,counted from the start,1.867,1.874,1.884,NaN
+I-80,2,15,exponential,4,0,counted from the start,0.996,0.996,0.997,NaN
+US-101,2,15,exponential,4,0,calm,1.867,1.867,1.868,NaN
+I-80,2,15,exponential,4,0,calm,0.996,1.001,1.007,0.79
+US-101,2,15,exponential,4,0.25,counted from the start,1.695,1.693,1.690,NaN
+I-80,2,15,exponential,4,0.25,counted from the start,0.900,0.899,0.898,NaN
+US-101,2,15,exponential,4,0.25,calm,1.695,1.695,1.695,NaN
+I-80,2,15,exponential,4,0.25,calm,0.900,0.906,0.914,NaN
+US-101,2,15,exponential,4,0.5,counted from the start,1.550,1.540,1.528,NaN
+I-80,2,15,exponential,4,0.5,counted from the start,0.814,0.813,0.811,NaN
+US-101,2,15,exponential,4,0.5,calm,1.550,1.550,1.549,NaN
+I-80,2,15,exponential,4,0.5,calm,0.814,0.821,0.830,NaN
+US-101,2,15,exponential,4,0.75,counted from the start,1.426,1.410,1.391,NaN
+I-80,2,15,exponential,4,0.75,counted from the start,0.737,0.737,0.735,NaN
+US-101,2,15,exponential,4,0.75,calm,1.426,1.425,1.424,NaN
+I-80,2,15,exponential,4,0.75,calm,0.737,0.745,0.756,NaN
+US-101,2,15,hyperbola,1,0,counted from the start,1.867,1.928,2.032,NaN
+I-80,2,15,hyperbola,1,0,counted from the start,0.996,0.993,0.986,NaN
+US-101,2,15,hyperbola,1,0,calm,1.867,1.933,2.034,NaN
+I-80,2,15,hyperbola,1,0,calm,0.996,0.998,1.002,4.59
+US-101,2,15,hyperbola,1,0.25,counted from the start,1.695,1.745,1.829,NaN
+I-80,2,15,hyperbola,1,0.25,counted from the start,0.900,0.899,0.897,NaN
+US-101,2,15,hyperbola,1,0.25,calm,1.695,1.755,1.848,NaN
+I-80,2,15,hyperbola,1,0.25,calm,0.900,0.904,0.911,NaN
+US-101,2,15,hyperbola,1,0.5,counted from the start,1.550,1.591,1.659,NaN
+I-80,2,15,hyperbola,1,0.5,counted from the start,0.814,0.815,0.817,NaN
+US-101,2,15,hyperbola,1,0.5,calm,1.550,1.605,1.690,NaN
+I-80,2,15,hyperbola,1,0.5,calm,0.814,0.820,0.831,NaN
+US-101,2,15,hyperbola,1,0.75,counted from the start,1.426,1.459,1.515,NaN
+I-80,2,15,hyperbola,1,0.75,counted from the start,0.737,0.740,0.747,NaN
+US-101,2,15,hyperbola,1,0.75,calm,1.426,1.475,1.552,NaN
+I-80,2,15,hyperbola,1,0.75,calm,0.737,0.746,0.761,NaN
+US-101,2,15,hyperbola,2,0,counted from the start,1.867,1.884,1.906,NaN
+I-80,2,15,hyperbola,2,0,counted from the start,0.996,0.983,0.960,NaN
+US-101,2,15,hyperbola,2,0,calm,1.867,1.891,1.922,NaN
+I-80,2,15,hyperbola,2,0,calm,0.996,0.996,0.996,NaN
+US-101,2,15,hyperbola,2,0.25,counted from the start,1.695,1.704,1.716,NaN
+I-80,2,15,hyperbola,2,0.25,counted from the start,0.900,0.888,0.867,NaN
+US-101,2,15,hyperbola,2,0.25,calm,1.695,1.718,1.746,NaN
+I-80,2,15,hyperbola,2,0.25,calm,0.900,0.900,0.901,NaN
+US-101,2,15,hyperbola,2,0.5,counted from the start,1.550,1.553,1.558,NaN
+I-80,2,15,hyperbola,2,0.5,counted from the start,0.814,0.803,0.785,NaN
+US-101,2,15,hyperbola,2,0.5,calm,1.550,1.570,1.596,NaN
+I-80,2,15,hyperbola,2,0.5,calm,0.814,0.815,0.816,NaN
+US-101,2,15,hyperbola,2,0.75,counted from the start,1.426,1.425,1.424,NaN
+I-80,2,15,hyperbola,2,0.75,counted from the start,0.737,0.728,0.713,NaN
+US-101,2,15,hyperbola,2,0.75,calm,1.426,1.444,1.467,NaN
+I-80,2,15,hyperbola,2,0.75,calm,0.737,0.739,0.742,NaN
+US-101,2,15,hyperbola,4,0,counted from the start,1.867,1.864,1.861,NaN
+I-80,2,15,hyperbola,4,0,counted from the start,0.996,0.980,0.956,NaN
+US-101,2,15,hyperbola,4,0,calm,1.867,1.874,1.881,NaN
+I-80,2,15,hyperbola,4,0,calm,0.996,1.003,1.012,0.46
+US-101,2,15,hyperbola,4,0.25,counted from the start,1.695,1.686,1.676,NaN
+I-80,2,15,hyperbola,4,0.25,counted from the start,0.900,0.885,0.861,NaN
+US-101,2,15,hyperbola,4,0.25,calm,1.695,1.701,1.708,NaN
+I-80,2,15,hyperbola,4,0.25,calm,0.900,0.907,0.916,NaN
+US-101,2,15,hyperbola,4,0.5,counted from the start,1.550,1.537,1.522,NaN
+I-80,2,15,hyperbola,4,0.5,counted from the start,0.814,0.800,0.778,NaN
+US-101,2,15,hyperbola,4,0.5,calm,1.550,1.556,1.562,NaN
+I-80,2,15,hyperbola,4,0.5,calm,0.814,0.821,0.830,NaN
+US-101,2,15,hyperbola,4,0.75,counted from the start,1.426,1.410,1.392,NaN
+I-80,2,15,hyperbola,4,0.75,counted from the start,0.737,0.725,0.705,NaN
+US-101,2,15,hyperbola,4,0.75,calm,1.426,1.431,1.436,NaN
+I-80,2,15,hyperbola,4,0.75,calm,0.737,0.745,0.754,NaN
+US-101,2,15,ramp,1,0,counted from the start,1.867,1.968,2.157,NaN
+I-80,2,15,ramp,1,0,counted from the start,0.996,1.028,1.139,0.11
+US-101,2,15,ramp,1,0,calm,1.867,1.927,2.022,NaN
+I-80,2,15,ramp,1,0,calm,0.996,0.995,0.994,NaN
+US-101,2,15,ramp,1,0.25,counted from the start,1.695,1.775,1.923,NaN
+I-80,2,15,ramp,1,0.25,counted from the start,0.900,0.930,1.035,9.80
+US-101,2,15,ramp,1,0.25,calm,1.695,1.749,1.835,NaN
+I-80,2,15,ramp,1,0.25,calm,0.900,0.903,0.910,NaN
+US-101,2,15,ramp,1,0.5,counted from the start,1.550,1.613,1.728,NaN
+I-80,2,15,ramp,1,0.5,counted from the start,0.814,0.843,0.942,NaN
+US-101,2,15,ramp,1,0.5,calm,1.550,1.599,1.675,NaN
+I-80,2,15,ramp,1,0.5,calm,0.814,0.821,0.835,NaN
+US-101,2,15,ramp,1,0.75,counted from the start,1.426,1.475,1.563,NaN
+I-80,2,15,ramp,1,0.75,counted from the start,0.737,0.765,0.859,NaN
+US-101,2,15,ramp,1,0.75,calm,1.426,1.469,1.537,NaN
+I-80,2,15,ramp,1,0.75,calm,0.737,0.748,0.768,NaN
+US-101,2,15,ramp,2,0,counted from the start,1.867,1.923,2.006,NaN
+I-80,2,15,ramp,2,0,counted from the start,0.996,1.012,1.057,0.21
+US-101,2,15,ramp,2,0,calm,1.867,1.886,1.912,NaN
+I-80,2,15,ramp,2,0,calm,0.996,0.992,0.986,NaN
+US-101,2,15,ramp,2,0.25,counted from the start,1.695,1.734,1.789,NaN
+I-80,2,15,ramp,2,0.25,counted from the start,0.900,0.915,0.957,NaN
+US-101,2,15,ramp,2,0.25,calm,1.695,1.712,1.734,NaN
+I-80,2,15,ramp,2,0.25,calm,0.900,0.898,0.896,NaN
+US-101,2,15,ramp,2,0.5,counted from the start,1.550,1.574,1.609,NaN
+I-80,2,15,ramp,2,0.5,counted from the start,0.814,0.829,0.869,NaN
+US-101,2,15,ramp,2,0.5,calm,1.550,1.565,1.583,NaN
+I-80,2,15,ramp,2,0.5,calm,0.814,0.815,0.817,NaN
+US-101,2,15,ramp,2,0.75,counted from the start,1.426,1.438,1.457,NaN
+I-80,2,15,ramp,2,0.75,counted from the start,0.737,0.752,0.791,NaN
+US-101,2,15,ramp,2,0.75,calm,1.426,1.438,1.453,NaN
+I-80,2,15,ramp,2,0.75,calm,0.737,0.741,0.746,NaN
+US-101,2,15,ramp,4,0,counted from the start,1.867,1.903,1.952,NaN
+I-80,2,15,ramp,4,0,counted from the start,0.996,1.005,1.029,0.37
+US-101,2,15,ramp,4,0,calm,1.867,1.869,1.871,NaN
+I-80,2,15,ramp,4,0,calm,0.996,0.998,1.002,3.08
+US-101,2,15,ramp,4,0.25,counted from the start,1.695,1.715,1.741,NaN
+I-80,2,15,ramp,4,0.25,counted from the start,0.900,0.909,0.931,NaN
+US-101,2,15,ramp,4,0.25,calm,1.695,1.696,1.698,NaN
+I-80,2,15,ramp,4,0.25,calm,0.900,0.905,0.912,NaN
+US-101,2,15,ramp,4,0.5,counted from the start,1.550,1.557,1.566,NaN
+I-80,2,15,ramp,4,0.5,counted from the start,0.814,0.823,0.844,NaN
+US-101,2,15,ramp,4,0.5,calm,1.550,1.550,1.550,NaN
+I-80,2,15,ramp,4,0.5,calm,0.814,0.821,0.831,NaN
+US-101,2,15,ramp,4,0.75,counted from the start,1.426,1.423,1.419,NaN
+I-80,2,15,ramp,4,0.75,counted from the start,0.737,0.746,0.767,NaN
+US-101,2,15,ramp,4,0.75,calm,1.426,1.424,1.423,NaN
+I-80,2,15,ramp,4,0.75,calm,0.737,0.746,0.759,NaN
+US-101,2,20,exponential,1,0,counted from the start,1.867,1.964,2.141,NaN
+I-80,2,20,exponential,1,0,counted from the start,0.996,1.019,1.094,0.15
+US-101,2,20,exponential,1,0,calm,1.867,1.939,2.054,NaN
+I-80,2,20,exponential,1,0,calm,0.996,0.995,0.995,NaN
+US-101,2,20,exponential,1,0.25,counted from the start,1.695,1.773,1.915,NaN
+I-80,2,20,exponential,1,0.25,counted from the start,0.900,0.922,0.993,NaN
+US-101,2,20,exponential,1,0.25,calm,1.695,1.762,1.867,NaN
+I-80,2,20,exponential,1,0.25,calm,0.900,0.903,0.909,NaN
+US-101,2,20,exponential,1,0.5,counted from the start,1.550,1.613,1.726,NaN
+I-80,2,20,exponential,1,0.5,counted from the start,0.814,0.836,0.904,NaN
+US-101,2,20,exponential,1,0.5,calm,1.550,1.610,1.706,NaN
+I-80,2,20,exponential,1,0.5,calm,0.814,0.820,0.833,NaN
+US-101,2,20,exponential,1,0.75,counted from the start,1.426,1.477,1.566,NaN
+I-80,2,20,exponential,1,0.75,counted from the start,0.737,0.759,0.825,NaN
+US-101,2,20,exponential,1,0.75,calm,1.426,1.480,1.566,NaN
+I-80,2,20,exponential,1,0.75,calm,0.737,0.747,0.765,NaN
+US-101,2,20,exponential,2,0,counted from the start,1.867,1.910,1.973,NaN
+I-80,2,20,exponential,2,0,counted from the start,0.996,1.004,1.024,0.46
+US-101,2,20,exponential,2,0,calm,1.867,1.892,1.923,NaN
+I-80,2,20,exponential,2,0,calm,0.996,0.992,0.986,NaN
+US-101,2,20,exponential,2,0.25,counted from the start,1.695,1.724,1.766,NaN
+I-80,2,20,exponential,2,0.25,counted from the start,0.900,0.907,0.925,NaN
+US-101,2,20,exponential,2,0.25,calm,1.695,1.718,1.746,NaN
+I-80,2,20,exponential,2,0.25,calm,0.900,0.898,0.895,NaN
+US-101,2,20,exponential,2,0.5,counted from the start,1.550,1.568,1.593,NaN
+I-80,2,20,exponential,2,0.5,counted from the start,0.814,0.821,0.838,NaN
+US-101,2,20,exponential,2,0.5,calm,1.550,1.570,1.595,NaN
+I-80,2,20,exponential,2,0.5,calm,0.814,0.814,0.814,NaN
+US-101,2,20,exponential,2,0.75,counted from the start,1.426,1.434,1.446,NaN
+I-80,2,20,exponential,2,0.75,counted from the start,0.737,0.745,0.762,NaN
+US-101,2,20,exponential,2,0.75,calm,1.426,1.443,1.465,NaN
+I-80,2,20,exponential,2,0.75,calm,0.737,0.739,0.743,NaN
+US-101,2,20,exponential,4,0,counted from the start,1.867,1.887,1.914,NaN
+I-80,2,20,exponential,4,0,counted from the start,0.996,0.997,1.001,15.25
+US-101,2,20,exponential,4,0,calm,1.867,1.871,1.876,NaN
+I-80,2,20,exponential,4,0,calm,0.996,0.998,1.002,2.67
+US-101,2,20,exponential,4,0.25,counted from the start,1.695,1.703,1.713,NaN
+I-80,2,20,exponential,4,0.25,counted from the start,0.900,0.901,0.903,NaN
+US-101,2,20,exponential,4,0.25,calm,1.695,1.698,1.702,NaN
+I-80,2,20,exponential,4,0.25,calm,0.900,0.904,0.910,NaN
+US-101,2,20,exponential,4,0.5,counted from the start,1.550,1.548,1.545,NaN
+I-80,2,20,exponential,4,0.5,counted from the start,0.814,0.815,0.816,NaN
+US-101,2,20,exponential,4,0.5,calm,1.550,1.552,1.555,NaN
+I-80,2,20,exponential,4,0.5,calm,0.814,0.820,0.828,NaN
+US-101,2,20,exponential,4,0.75,counted from the start,1.426,1.416,1.404,NaN
+I-80,2,20,exponential,4,0.75,counted from the start,0.737,0.739,0.741,NaN
+US-101,2,20,exponential,4,0.75,calm,1.426,1.427,1.429,NaN
+I-80,2,20,exponential,4,0.75,calm,0.737,0.745,0.754,NaN
+US-101,2,20,hyperbola,1,0,counted from the start,1.867,1.943,2.074,NaN
+I-80,2,20,hyperbola,1,0,counted from the start,0.996,0.997,1.001,10.10
+US-101,2,20,hyperbola,1,0,calm,1.867,1.944,2.065,NaN
+I-80,2,20,hyperbola,1,0,calm,0.996,0.998,1.002,3.62
+US-101,2,20,hyperbola,1,0.25,counted from the start,1.695,1.758,1.866,NaN
+I-80,2,20,hyperbola,1,0.25,counted from the start,0.900,0.903,0.911,NaN
+US-101,2,20,hyperbola,1,0.25,calm,1.695,1.766,1.877,NaN
+I-80,2,20,hyperbola,1,0.25,calm,0.900,0.904,0.913,NaN
+US-101,2,20,hyperbola,1,0.5,counted from the start,1.550,1.602,1.692,NaN
+I-80,2,20,hyperbola,1,0.5,counted from the start,0.814,0.818,0.830,NaN
+US-101,2,20,hyperbola,1,0.5,calm,1.550,1.615,1.717,NaN
+I-80,2,20,hyperbola,1,0.5,calm,0.814,0.821,0.833,NaN
+US-101,2,20,hyperbola,1,0.75,counted from the start,1.426,1.470,1.544,NaN
+I-80,2,20,hyperbola,1,0.75,counted from the start,0.737,0.744,0.759,NaN
+US-101,2,20,hyperbola,1,0.75,calm,1.426,1.485,1.577,NaN
+I-80,2,20,hyperbola,1,0.75,calm,0.737,0.746,0.763,NaN
+US-101,2,20,hyperbola,2,0,counted from the start,1.867,1.891,1.923,NaN
+I-80,2,20,hyperbola,2,0,counted from the start,0.996,0.986,0.968,NaN
+US-101,2,20,hyperbola,2,0,calm,1.867,1.896,1.933,NaN
+I-80,2,20,hyperbola,2,0,calm,0.996,0.996,0.996,NaN
+US-101,2,20,hyperbola,2,0.25,counted from the start,1.695,1.710,1.731,NaN
+I-80,2,20,hyperbola,2,0.25,counted from the start,0.900,0.891,0.874,NaN
+US-101,2,20,hyperbola,2,0.25,calm,1.695,1.722,1.756,NaN
+I-80,2,20,hyperbola,2,0.25,calm,0.900,0.900,0.901,NaN
+US-101,2,20,hyperbola,2,0.5,counted from the start,1.550,1.559,1.570,NaN
+I-80,2,20,hyperbola,2,0.5,counted from the start,0.814,0.806,0.792,NaN
+US-101,2,20,hyperbola,2,0.5,calm,1.550,1.575,1.605,NaN
+I-80,2,20,hyperbola,2,0.5,calm,0.814,0.815,0.817,NaN
+US-101,2,20,hyperbola,2,0.75,counted from the start,1.426,1.430,1.435,NaN
+I-80,2,20,hyperbola,2,0.75,counted from the start,0.737,0.731,0.719,NaN
+US-101,2,20,hyperbola,2,0.75,calm,1.426,1.448,1.476,NaN
+I-80,2,20,hyperbola,2,0.75,calm,0.737,0.740,0.743,NaN
+US-101,2,20,hyperbola,4,0,counted from the start,1.867,1.868,1.870,NaN
+I-80,2,20,hyperbola,4,0,counted from the start,0.996,0.982,0.961,NaN
+US-101,2,20,hyperbola,4,0,calm,1.867,1.876,1.886,NaN
+I-80,2,20,hyperbola,4,0,calm,0.996,1.002,1.011,0.51
+US-101,2,20,hyperbola,4,0.25,counted from the start,1.695,1.690,1.683,NaN
+I-80,2,20,hyperbola,4,0.25,counted from the start,0.900,0.887,0.866,NaN
+US-101,2,20,hyperbola,4,0.25,calm,1.695,1.703,1.712,NaN
+I-80,2,20,hyperbola,4,0.25,calm,0.900,0.907,0.915,NaN
+US-101,2,20,hyperbola,4,0.5,counted from the start,1.550,1.540,1.528,NaN
+I-80,2,20,hyperbola,4,0.5,counted from the start,0.814,0.802,0.782,NaN
+US-101,2,20,hyperbola,4,0.5,calm,1.550,1.557,1.565,NaN
+I-80,2,20,hyperbola,4,0.5,calm,0.814,0.821,0.830,NaN
+US-101,2,20,hyperbola,4,0.75,counted from the start,1.426,1.412,1.396,NaN
+I-80,2,20,hyperbola,4,0.75,counted from the start,0.737,0.727,0.709,NaN
+US-101,2,20,hyperbola,4,0.75,calm,1.426,1.432,1.439,NaN
+I-80,2,20,hyperbola,4,0.75,calm,0.737,0.745,0.754,NaN
+US-101,2,20,ramp,1,0,counted from the start,1.867,1.991,2.238,NaN
+I-80,2,20,ramp,1,0,counted from the start,0.996,1.023,1.129,0.13
+US-101,2,20,ramp,1,0,calm,1.867,1.942,2.065,NaN
+I-80,2,20,ramp,1,0,calm,0.996,0.989,0.976,NaN
+US-101,2,20,ramp,1,0.25,counted from the start,1.695,1.794,1.987,NaN
+I-80,2,20,ramp,1,0.25,counted from the start,0.900,0.926,1.026,14.76
+US-101,2,20,ramp,1,0.25,calm,1.695,1.764,1.875,NaN
+I-80,2,20,ramp,1,0.25,calm,0.900,0.898,0.894,NaN
+US-101,2,20,ramp,1,0.5,counted from the start,1.550,1.628,1.778,NaN
+I-80,2,20,ramp,1,0.5,counted from the start,0.814,0.839,0.934,NaN
+US-101,2,20,ramp,1,0.5,calm,1.550,1.612,1.712,NaN
+I-80,2,20,ramp,1,0.5,calm,0.814,0.816,0.822,NaN
+US-101,2,20,ramp,1,0.75,counted from the start,1.426,1.487,1.602,NaN
+I-80,2,20,ramp,1,0.75,counted from the start,0.737,0.762,0.853,NaN
+US-101,2,20,ramp,1,0.75,calm,1.426,1.481,1.570,NaN
+I-80,2,20,ramp,1,0.75,calm,0.737,0.744,0.757,NaN
+US-101,2,20,ramp,2,0,counted from the start,1.867,1.940,2.054,NaN
+I-80,2,20,ramp,2,0,counted from the start,0.996,1.008,1.043,0.30
+US-101,2,20,ramp,2,0,calm,1.867,1.896,1.934,NaN
+I-80,2,20,ramp,2,0,calm,0.996,0.986,0.970,NaN
+US-101,2,20,ramp,2,0.25,counted from the start,1.695,1.746,1.825,NaN
+I-80,2,20,ramp,2,0.25,counted from the start,0.900,0.911,0.945,NaN
+US-101,2,20,ramp,2,0.25,calm,1.695,1.721,1.755,NaN
+I-80,2,20,ramp,2,0.25,calm,0.900,0.893,0.882,NaN
+US-101,2,20,ramp,2,0.5,counted from the start,1.550,1.584,1.634,NaN
+I-80,2,20,ramp,2,0.5,counted from the start,0.814,0.825,0.858,NaN
+US-101,2,20,ramp,2,0.5,calm,1.550,1.572,1.602,NaN
+I-80,2,20,ramp,2,0.5,calm,0.814,0.810,0.805,NaN
+US-101,2,20,ramp,2,0.75,counted from the start,1.426,1.445,1.474,NaN
+I-80,2,20,ramp,2,0.75,counted from the start,0.737,0.749,0.781,NaN
+US-101,2,20,ramp,2,0.75,calm,1.426,1.445,1.470,NaN
+I-80,2,20,ramp,2,0.75,calm,0.737,0.737,0.736,NaN
+US-101,2,20,ramp,4,0,counted from the start,1.867,1.917,1.989,NaN
+I-80,2,20,ramp,4,0,counted from the start,0.996,1.001,1.014,0.84
+US-101,2,20,ramp,4,0,calm,1.867,1.876,1.886,NaN
+I-80,2,20,ramp,4,0,calm,0.996,0.993,0.988,NaN
+US-101,2,20,ramp,4,0.25,counted from the start,1.695,1.725,1.767,NaN
+I-80,2,20,ramp,4,0.25,counted from the start,0.900,0.905,0.917,NaN
+US-101,2,20,ramp,4,0.25,calm,1.695,1.702,1.711,NaN
+I-80,2,20,ramp,4,0.25,calm,0.900,0.900,0.900,NaN
+US-101,2,20,ramp,4,0.5,counted from the start,1.550,1.564,1.583,NaN
+I-80,2,20,ramp,4,0.5,counted from the start,0.814,0.819,0.832,NaN
+US-101,2,20,ramp,4,0.5,calm,1.550,1.555,1.562,NaN
+I-80,2,20,ramp,4,0.5,calm,0.814,0.816,0.820,NaN
+US-101,2,20,ramp,4,0.75,counted from the start,1.426,1.427,1.428,NaN
+I-80,2,20,ramp,4,0.75,counted from the start,0.737,0.743,0.757,NaN
+US-101,2,20,ramp,4,0.75,calm,1.426,1.429,1.434,NaN
+I-80,2,20,ramp,4,0.75,calm,0.737,0.742,0.749,NaN
+US-101,3,5,exponential,1,0,counted from the start,5.369,5.519,5.772,NaN
+I-80,3,5,exponential,1,0,counted from the start,1.565,1.585,1.643,NaN
+US-101,3,5,exponential,1,0,calm,5.369,5.598,5.982,NaN
+I-80,3,5,exponential,1,0,calm,1.565,1.687,1.979,NaN
+US-101,3,5,exponential,1,0.25,counted from the start,4.975,5.119,5.359,NaN
+I-80,3,5,exponential,1,0.25,counted from the start,1.494,1.516,1.577,NaN
+US-101,3,5,exponential,1,0.25,calm,4.975,5.179,5.518,NaN
+I-80,3,5,exponential,1,0.25,calm,1.494,1.602,1.856,NaN
+US-101,3,5,exponential,1,0.5,counted from the start,4.650,4.785,5.010,NaN
+I-80,3,5,exponential,1,0.5,counted from the start,1.417,1.438,1.499,NaN
+US-101,3,5,exponential,1,0.5,calm,4.650,4.830,5.130,NaN
+I-80,3,5,exponential,1,0.5,calm,1.417,1.511,1.730,NaN
+US-101,3,5,exponential,1,0.75,counted from the start,4.380,4.506,4.714,NaN
+I-80,3,5,exponential,1,0.75,counted from the start,1.336,1.357,1.415,NaN
+US-101,3,5,exponential,1,0.75,calm,4.380,4.540,4.804,NaN
+I-80,3,5,exponential,1,0.75,calm,1.336,1.418,1.605,NaN
+US-101,3,5,exponential,2,0,counted from the start,5.369,5.316,5.250,NaN
+I-80,3,5,exponential,2,0,counted from the start,1.565,1.552,1.525,NaN
+US-101,3,5,exponential,2,0,calm,5.369,5.386,5.408,NaN
+I-80,3,5,exponential,2,0,calm,1.565,1.650,1.786,NaN
+US-101,3,5,exponential,2,0.25,counted from the start,4.975,4.940,4.897,NaN
+I-80,3,5,exponential,2,0.25,counted from the start,1.494,1.478,1.446,NaN
+US-101,3,5,exponential,2,0.25,calm,4.975,4.993,5.016,NaN
+I-80,3,5,exponential,2,0.25,calm,1.494,1.562,1.669,NaN
+US-101,3,5,exponential,2,0.5,counted from the start,4.650,4.626,4.597,NaN
+I-80,3,5,exponential,2,0.5,counted from the start,1.417,1.397,1.361,NaN
+US-101,3,5,exponential,2,0.5,calm,4.650,4.667,4.687,NaN
+I-80,3,5,exponential,2,0.5,calm,1.417,1.469,1.550,NaN
+US-101,3,5,exponential,2,0.75,counted from the start,4.380,4.364,4.344,NaN
+I-80,3,5,exponential,2,0.75,counted from the start,1.336,1.314,1.275,NaN
+US-101,3,5,exponential,2,0.75,calm,4.380,4.394,4.412,NaN
+I-80,3,5,exponential,2,0.75,calm,1.336,1.375,1.434,NaN
+US-101,3,5,exponential,4,0,counted from the start,5.369,5.230,5.077,NaN
+I-80,3,5,exponential,4,0,counted from the start,1.565,1.537,1.489,NaN
+US-101,3,5,exponential,4,0,calm,5.369,5.297,5.217,NaN
+I-80,3,5,exponential,4,0,calm,1.565,1.622,1.697,NaN
+US-101,3,5,exponential,4,0.25,counted from the start,4.975,4.865,4.742,NaN
+I-80,3,5,exponential,4,0.25,counted from the start,1.494,1.462,1.409,NaN
+US-101,3,5,exponential,4,0.25,calm,4.975,4.915,4.849,NaN
+I-80,3,5,exponential,4,0.25,calm,1.494,1.540,1.598,NaN
+US-101,3,5,exponential,4,0.5,counted from the start,4.650,4.559,4.459,NaN
+I-80,3,5,exponential,4,0.5,counted from the start,1.417,1.381,1.324,NaN
+US-101,3,5,exponential,4,0.5,calm,4.650,4.597,4.539,NaN
+I-80,3,5,exponential,4,0.5,calm,1.417,1.451,1.496,NaN
+US-101,3,5,exponential,4,0.75,counted from the start,4.380,4.304,4.219,NaN
+I-80,3,5,exponential,4,0.75,counted from the start,1.336,1.297,1.238,NaN
+US-101,3,5,exponential,4,0.75,calm,4.380,4.332,4.280,NaN
+I-80,3,5,exponential,4,0.75,calm,1.336,1.361,1.393,NaN
+US-101,3,5,hyperbola,1,0,counted from the start,5.369,5.525,5.787,NaN
+I-80,3,5,hyperbola,1,0,counted from the start,1.565,1.565,1.564,NaN
+US-101,3,5,hyperbola,1,0,calm,5.369,5.604,5.997,NaN
+I-80,3,5,hyperbola,1,0,calm,1.565,1.688,1.981,NaN
+US-101,3,5,hyperbola,1,0.25,counted from the start,4.975,5.125,5.376,NaN
+I-80,3,5,hyperbola,1,0.25,counted from the start,1.494,1.498,1.507,NaN
+US-101,3,5,hyperbola,1,0.25,calm,4.975,5.185,5.535,NaN
+I-80,3,5,hyperbola,1,0.25,calm,1.494,1.603,1.858,NaN
+US-101,3,5,hyperbola,1,0.5,counted from the start,4.650,4.791,5.027,NaN
+I-80,3,5,hyperbola,1,0.5,counted from the start,1.417,1.422,1.437,NaN
+US-101,3,5,hyperbola,1,0.5,calm,4.650,4.837,5.148,NaN
+I-80,3,5,hyperbola,1,0.5,calm,1.417,1.512,1.732,NaN
+US-101,3,5,hyperbola,1,0.75,counted from the start,4.380,4.512,4.732,NaN
+I-80,3,5,hyperbola,1,0.75,counted from the start,1.336,1.343,1.362,NaN
+US-101,3,5,hyperbola,1,0.75,calm,4.380,4.547,4.823,NaN
+I-80,3,5,hyperbola,1,0.75,calm,1.336,1.419,1.607,NaN
+US-101,3,5,hyperbola,2,0,counted from the start,5.369,5.325,5.270,NaN
+I-80,3,5,hyperbola,2,0,counted from the start,1.565,1.534,1.479,NaN
+US-101,3,5,hyperbola,2,0,calm,5.369,5.394,5.425,NaN
+I-80,3,5,hyperbola,2,0,calm,1.565,1.652,1.791,NaN
+US-101,3,5,hyperbola,2,0.25,counted from the start,4.975,4.949,4.917,NaN
+I-80,3,5,hyperbola,2,0.25,counted from the start,1.494,1.462,1.407,NaN
+US-101,3,5,hyperbola,2,0.25,calm,4.975,5.002,5.035,NaN
+I-80,3,5,hyperbola,2,0.25,calm,1.494,1.564,1.673,NaN
+US-101,3,5,hyperbola,2,0.5,counted from the start,4.650,4.636,4.618,NaN
+I-80,3,5,hyperbola,2,0.5,counted from the start,1.417,1.384,1.329,NaN
+US-101,3,5,hyperbola,2,0.5,calm,4.650,4.675,4.708,NaN
+I-80,3,5,hyperbola,2,0.5,calm,1.417,1.471,1.554,NaN
+US-101,3,5,hyperbola,2,0.75,counted from the start,4.380,4.373,4.365,NaN
+I-80,3,5,hyperbola,2,0.75,counted from the start,1.336,1.303,1.248,NaN
+US-101,3,5,hyperbola,2,0.75,calm,4.380,4.403,4.433,NaN
+I-80,3,5,hyperbola,2,0.75,calm,1.336,1.377,1.439,NaN
+US-101,3,5,hyperbola,4,0,counted from the start,5.369,5.241,5.098,NaN
+I-80,3,5,hyperbola,4,0,counted from the start,1.565,1.519,1.451,NaN
+US-101,3,5,hyperbola,4,0,calm,5.369,5.305,5.235,NaN
+I-80,3,5,hyperbola,4,0,calm,1.565,1.625,1.702,NaN
+US-101,3,5,hyperbola,4,0.25,counted from the start,4.975,4.875,4.764,NaN
+I-80,3,5,hyperbola,4,0.25,counted from the start,1.494,1.448,1.381,NaN
+US-101,3,5,hyperbola,4,0.25,calm,4.975,4.924,4.868,NaN
+I-80,3,5,hyperbola,4,0.25,calm,1.494,1.542,1.603,NaN
+US-101,3,5,hyperbola,4,0.5,counted from the start,4.650,4.570,4.481,NaN
+I-80,3,5,hyperbola,4,0.5,counted from the start,1.417,1.370,1.304,NaN
+US-101,3,5,hyperbola,4,0.5,calm,4.650,4.607,4.560,NaN
+I-80,3,5,hyperbola,4,0.5,calm,1.417,1.454,1.501,NaN
+US-101,3,5,hyperbola,4,0.75,counted from the start,4.380,4.315,4.242,NaN
+I-80,3,5,hyperbola,4,0.75,counted from the start,1.336,1.290,1.225,NaN
+US-101,3,5,hyperbola,4,0.75,calm,4.380,4.343,4.302,NaN
+I-80,3,5,hyperbola,4,0.75,calm,1.336,1.363,1.398,NaN
+US-101,3,5,ramp,1,0,counted from the start,5.369,5.497,5.711,NaN
+I-80,3,5,ramp,1,0,counted from the start,1.565,1.604,1.728,NaN
+US-101,3,5,ramp,1,0,calm,5.369,5.575,5.920,NaN
+I-80,3,5,ramp,1,0,calm,1.565,1.681,1.959,NaN
+US-101,3,5,ramp,1,0.25,counted from the start,4.975,5.096,5.297,NaN
+I-80,3,5,ramp,1,0.25,counted from the start,1.494,1.531,1.649,NaN
+US-101,3,5,ramp,1,0.25,calm,4.975,5.155,5.455,NaN
+I-80,3,5,ramp,1,0.25,calm,1.494,1.596,1.837,NaN
+US-101,3,5,ramp,1,0.5,counted from the start,4.650,4.761,4.947,NaN
+I-80,3,5,ramp,1,0.5,counted from the start,1.417,1.452,1.560,NaN
+US-101,3,5,ramp,1,0.5,calm,4.650,4.806,5.065,NaN
+I-80,3,5,ramp,1,0.5,calm,1.417,1.506,1.712,NaN
+US-101,3,5,ramp,1,0.75,counted from the start,4.380,4.482,4.650,NaN
+I-80,3,5,ramp,1,0.75,counted from the start,1.336,1.369,1.466,NaN
+US-101,3,5,ramp,1,0.75,calm,4.380,4.515,4.739,NaN
+I-80,3,5,ramp,1,0.75,calm,1.336,1.413,1.589,NaN
+US-101,3,5,ramp,2,0,counted from the start,5.369,5.287,5.186,NaN
+I-80,3,5,ramp,2,0,counted from the start,1.565,1.568,1.575,NaN
+US-101,3,5,ramp,2,0,calm,5.369,5.357,5.342,NaN
+I-80,3,5,ramp,2,0,calm,1.565,1.641,1.765,NaN
+US-101,3,5,ramp,2,0.25,counted from the start,4.975,4.911,4.830,NaN
+I-80,3,5,ramp,2,0.25,counted from the start,1.494,1.492,1.488,NaN
+US-101,3,5,ramp,2,0.25,calm,4.975,4.963,4.949,NaN
+I-80,3,5,ramp,2,0.25,calm,1.494,1.554,1.648,NaN
+US-101,3,5,ramp,2,0.5,counted from the start,4.650,4.596,4.530,NaN
+I-80,3,5,ramp,2,0.5,counted from the start,1.417,1.410,1.395,NaN
+US-101,3,5,ramp,2,0.5,calm,4.650,4.636,4.619,NaN
+I-80,3,5,ramp,2,0.5,calm,1.417,1.461,1.531,NaN
+US-101,3,5,ramp,2,0.75,counted from the start,4.380,4.333,4.275,NaN
+I-80,3,5,ramp,2,0.75,counted from the start,1.336,1.325,1.302,NaN
+US-101,3,5,ramp,2,0.75,calm,4.380,4.363,4.342,NaN
+I-80,3,5,ramp,2,0.75,calm,1.336,1.368,1.416,NaN
+US-101,3,5,ramp,4,0,counted from the start,5.369,5.199,5.011,NaN
+I-80,3,5,ramp,4,0,counted from the start,1.565,1.553,1.528,NaN
+US-101,3,5,ramp,4,0,calm,5.369,5.265,5.150,NaN
+I-80,3,5,ramp,4,0,calm,1.565,1.613,1.676,NaN
+US-101,3,5,ramp,4,0.25,counted from the start,4.975,4.833,4.675,NaN
+I-80,3,5,ramp,4,0.25,counted from the start,1.494,1.475,1.440,NaN
+US-101,3,5,ramp,4,0.25,calm,4.975,4.883,4.780,NaN
+I-80,3,5,ramp,4,0.25,calm,1.494,1.531,1.578,NaN
+US-101,3,5,ramp,4,0.5,counted from the start,4.650,4.527,4.390,NaN
+I-80,3,5,ramp,4,0.5,counted from the start,1.417,1.392,1.347,NaN
+US-101,3,5,ramp,4,0.5,calm,4.650,4.564,4.469,NaN
+I-80,3,5,ramp,4,0.5,calm,1.417,1.443,1.477,NaN
+US-101,3,5,ramp,4,0.75,counted from the start,4.380,4.271,4.149,NaN
+I-80,3,5,ramp,4,0.75,counted from the start,1.336,1.306,1.255,NaN
+US-101,3,5,ramp,4,0.75,calm,4.380,4.299,4.209,NaN
+I-80,3,5,ramp,4,0.75,calm,1.336,1.353,1.375,NaN
+US-101,3,7.5,exponential,1,0,counted from the start,5.369,5.554,5.865,NaN
+I-80,3,7.5,exponential,1,0,counted from the start,1.565,1.598,1.697,NaN
+US-101,3,7.5,exponential,1,0,calm,5.369,5.636,6.082,NaN
+I-80,3,7.5,exponential,1,0,calm,1.565,1.686,1.973,NaN
+US-101,3,7.5,exponential,1,0.25,counted from the start,4.975,5.160,5.469,NaN
+I-80,3,7.5,exponential,1,0.25,counted from the start,1.494,1.526,1.621,NaN
+US-101,3,7.5,exponential,1,0.25,calm,4.975,5.222,5.635,NaN
+I-80,3,7.5,exponential,1,0.25,calm,1.494,1.600,1.847,NaN
+US-101,3,7.5,exponential,1,0.5,counted from the start,4.650,4.831,5.133,NaN
+I-80,3,7.5,exponential,1,0.5,counted from the start,1.417,1.447,1.534,NaN
+US-101,3,7.5,exponential,1,0.5,calm,4.650,4.878,5.259,NaN
+I-80,3,7.5,exponential,1,0.5,calm,1.417,1.508,1.718,NaN
+US-101,3,7.5,exponential,1,0.75,counted from the start,4.380,4.555,4.848,NaN
+I-80,3,7.5,exponential,1,0.75,counted from the start,1.336,1.364,1.443,NaN
+US-101,3,7.5,exponential,1,0.75,calm,4.380,4.591,4.944,NaN
+I-80,3,7.5,exponential,1,0.75,calm,1.336,1.415,1.592,NaN
+US-101,3,7.5,exponential,2,0,counted from the start,5.369,5.319,5.258,NaN
+I-80,3,7.5,exponential,2,0,counted from the start,1.565,1.561,1.552,NaN
+US-101,3,7.5,exponential,2,0,calm,5.369,5.392,5.422,NaN
+I-80,3,7.5,exponential,2,0,calm,1.565,1.645,1.774,NaN
+US-101,3,7.5,exponential,2,0.25,counted from the start,4.975,4.946,4.909,NaN
+I-80,3,7.5,exponential,2,0.25,counted from the start,1.494,1.486,1.469,NaN
+US-101,3,7.5,exponential,2,0.25,calm,4.975,5.002,5.034,NaN
+I-80,3,7.5,exponential,2,0.25,calm,1.494,1.557,1.656,NaN
+US-101,3,7.5,exponential,2,0.5,counted from the start,4.650,4.634,4.614,NaN
+I-80,3,7.5,exponential,2,0.5,counted from the start,1.417,1.404,1.379,NaN
+US-101,3,7.5,exponential,2,0.5,calm,4.650,4.676,4.710,NaN
+I-80,3,7.5,exponential,2,0.5,calm,1.417,1.464,1.536,NaN
+US-101,3,7.5,exponential,2,0.75,counted from the start,4.380,4.373,4.364,NaN
+I-80,3,7.5,exponential,2,0.75,counted from the start,1.336,1.320,1.289,NaN
+US-101,3,7.5,exponential,2,0.75,calm,4.380,4.405,4.437,NaN
+I-80,3,7.5,exponential,2,0.75,calm,1.336,1.370,1.421,NaN
+US-101,3,7.5,exponential,4,0,counted from the start,5.369,5.220,5.056,NaN
+I-80,3,7.5,exponential,4,0,counted from the start,1.565,1.545,1.509,NaN
+US-101,3,7.5,exponential,4,0,calm,5.369,5.290,5.202,NaN
+I-80,3,7.5,exponential,4,0,calm,1.565,1.617,1.684,NaN
+US-101,3,7.5,exponential,4,0.25,counted from the start,4.975,4.856,4.723,NaN
+I-80,3,7.5,exponential,4,0.25,counted from the start,1.494,1.469,1.425,NaN
+US-101,3,7.5,exponential,4,0.25,calm,4.975,4.909,4.835,NaN
+I-80,3,7.5,exponential,4,0.25,calm,1.494,1.534,1.586,NaN
+US-101,3,7.5,exponential,4,0.5,counted from the start,4.650,4.551,4.441,NaN
+I-80,3,7.5,exponential,4,0.5,counted from the start,1.417,1.387,1.337,NaN
+US-101,3,7.5,exponential,4,0.5,calm,4.650,4.591,4.527,NaN
+I-80,3,7.5,exponential,4,0.5,calm,1.417,1.446,1.483,NaN
+US-101,3,7.5,exponential,4,0.75,counted from the start,4.380,4.296,4.203,NaN
+I-80,3,7.5,exponential,4,0.75,counted from the start,1.336,1.303,1.248,NaN
+US-101,3,7.5,exponential,4,0.75,calm,4.380,4.327,4.268,NaN
+I-80,3,7.5,exponential,4,0.75,calm,1.336,1.356,1.381,NaN
+US-101,3,7.5,hyperbola,1,0,counted from the start,5.369,5.570,5.909,NaN
+I-80,3,7.5,hyperbola,1,0,counted from the start,1.565,1.572,1.589,NaN
+US-101,3,7.5,hyperbola,1,0,calm,5.369,5.649,6.118,NaN
+I-80,3,7.5,hyperbola,1,0,calm,1.565,1.689,1.980,NaN
+US-101,3,7.5,hyperbola,1,0.25,counted from the start,4.975,5.175,5.514,NaN
+I-80,3,7.5,hyperbola,1,0.25,counted from the start,1.494,1.502,1.525,NaN
+US-101,3,7.5,hyperbola,1,0.25,calm,4.975,5.236,5.673,NaN
+I-80,3,7.5,hyperbola,1,0.25,calm,1.494,1.602,1.853,NaN
+US-101,3,7.5,hyperbola,1,0.5,counted from the start,4.650,4.846,5.178,NaN
+I-80,3,7.5,hyperbola,1,0.5,counted from the start,1.417,1.426,1.450,NaN
+US-101,3,7.5,hyperbola,1,0.5,calm,4.650,4.893,5.300,NaN
+I-80,3,7.5,hyperbola,1,0.5,calm,1.417,1.511,1.724,NaN
+US-101,3,7.5,hyperbola,1,0.75,counted from the start,4.380,4.571,4.894,NaN
+I-80,3,7.5,hyperbola,1,0.75,counted from the start,1.336,1.346,1.371,NaN
+US-101,3,7.5,hyperbola,1,0.75,calm,4.380,4.607,4.987,NaN
+I-80,3,7.5,hyperbola,1,0.75,calm,1.336,1.417,1.598,NaN
+US-101,3,7.5,hyperbola,2,0,counted from the start,5.369,5.341,5.307,NaN
+I-80,3,7.5,hyperbola,2,0,counted from the start,1.565,1.538,1.488,NaN
+US-101,3,7.5,hyperbola,2,0,calm,5.369,5.410,5.461,NaN
+I-80,3,7.5,hyperbola,2,0,calm,1.565,1.650,1.786,NaN
+US-101,3,7.5,hyperbola,2,0.25,counted from the start,4.975,4.968,4.959,NaN
+I-80,3,7.5,hyperbola,2,0.25,counted from the start,1.494,1.465,1.413,NaN
+US-101,3,7.5,hyperbola,2,0.25,calm,4.975,5.020,5.077,NaN
+I-80,3,7.5,hyperbola,2,0.25,calm,1.494,1.561,1.667,NaN
+US-101,3,7.5,hyperbola,2,0.5,counted from the start,4.650,4.656,4.665,NaN
+I-80,3,7.5,hyperbola,2,0.5,counted from the start,1.417,1.386,1.333,NaN
+US-101,3,7.5,hyperbola,2,0.5,calm,4.650,4.696,4.754,NaN
+I-80,3,7.5,hyperbola,2,0.5,calm,1.417,1.468,1.547,NaN
+US-101,3,7.5,hyperbola,2,0.75,counted from the start,4.380,4.395,4.415,NaN
+I-80,3,7.5,hyperbola,2,0.75,counted from the start,1.336,1.304,1.251,NaN
+US-101,3,7.5,hyperbola,2,0.75,calm,4.380,4.426,4.483,NaN
+I-80,3,7.5,hyperbola,2,0.75,calm,1.336,1.374,1.431,NaN
+US-101,3,7.5,hyperbola,4,0,counted from the start,5.369,5.245,5.106,NaN
+I-80,3,7.5,hyperbola,4,0,counted from the start,1.565,1.522,1.457,NaN
+US-101,3,7.5,hyperbola,4,0,calm,5.369,5.309,5.243,NaN
+I-80,3,7.5,hyperbola,4,0,calm,1.565,1.623,1.697,NaN
+US-101,3,7.5,hyperbola,4,0.25,counted from the start,4.975,4.881,4.775,NaN
+I-80,3,7.5,hyperbola,4,0.25,counted from the start,1.494,1.450,1.384,NaN
+US-101,3,7.5,hyperbola,4,0.25,calm,4.975,4.929,4.878,NaN
+I-80,3,7.5,hyperbola,4,0.25,calm,1.494,1.540,1.598,NaN
+US-101,3,7.5,hyperbola,4,0.5,counted from the start,4.650,4.576,4.494,NaN
+I-80,3,7.5,hyperbola,4,0.5,counted from the start,1.417,1.371,1.305,NaN
+US-101,3,7.5,hyperbola,4,0.5,calm,4.650,4.613,4.573,NaN
+I-80,3,7.5,hyperbola,4,0.5,calm,1.417,1.451,1.495,NaN
+US-101,3,7.5,hyperbola,4,0.75,counted from the start,4.380,4.321,4.256,NaN
+I-80,3,7.5,hyperbola,4,0.75,counted from the start,1.336,1.290,1.225,NaN
+US-101,3,7.5,hyperbola,4,0.75,calm,4.380,4.350,4.316,NaN
+I-80,3,7.5,hyperbola,4,0.75,calm,1.336,1.361,1.392,NaN
+US-101,3,7.5,ramp,1,0,counted from the start,5.369,5.531,5.804,NaN
+I-80,3,7.5,ramp,1,0,counted from the start,1.565,1.618,1.802,NaN
+US-101,3,7.5,ramp,1,0,calm,5.369,5.610,6.012,NaN
+I-80,3,7.5,ramp,1,0,calm,1.565,1.681,1.961,NaN
+US-101,3,7.5,ramp,1,0.25,counted from the start,4.975,5.136,5.405,NaN
+I-80,3,7.5,ramp,1,0.25,counted from the start,1.494,1.544,1.715,NaN
+US-101,3,7.5,ramp,1,0.25,calm,4.975,5.195,5.563,NaN
+I-80,3,7.5,ramp,1,0.25,calm,1.494,1.596,1.836,NaN
+US-101,3,7.5,ramp,1,0.5,counted from the start,4.650,4.806,5.066,NaN
+I-80,3,7.5,ramp,1,0.5,counted from the start,1.417,1.464,1.618,NaN
+US-101,3,7.5,ramp,1,0.5,calm,4.650,4.850,5.186,NaN
+I-80,3,7.5,ramp,1,0.5,calm,1.417,1.505,1.709,NaN
+US-101,3,7.5,ramp,1,0.75,counted from the start,4.380,4.529,4.780,NaN
+I-80,3,7.5,ramp,1,0.75,counted from the start,1.336,1.379,1.517,NaN
+US-101,3,7.5,ramp,1,0.75,calm,4.380,4.563,4.869,NaN
+I-80,3,7.5,ramp,1,0.75,calm,1.336,1.412,1.584,NaN
+US-101,3,7.5,ramp,2,0,counted from the start,5.369,5.290,5.191,NaN
+I-80,3,7.5,ramp,2,0,counted from the start,1.565,1.579,1.613,NaN
+US-101,3,7.5,ramp,2,0,calm,5.369,5.359,5.347,NaN
+I-80,3,7.5,ramp,2,0,calm,1.565,1.636,1.753,NaN
+US-101,3,7.5,ramp,2,0.25,counted from the start,4.975,4.915,4.840,NaN
+I-80,3,7.5,ramp,2,0.25,counted from the start,1.494,1.503,1.523,NaN
+US-101,3,7.5,ramp,2,0.25,calm,4.975,4.968,4.958,NaN
+I-80,3,7.5,ramp,2,0.25,calm,1.494,1.549,1.636,NaN
+US-101,3,7.5,ramp,2,0.5,counted from the start,4.650,4.602,4.542,NaN
+I-80,3,7.5,ramp,2,0.5,counted from the start,1.417,1.420,1.427,NaN
+US-101,3,7.5,ramp,2,0.5,calm,4.650,4.642,4.632,NaN
+I-80,3,7.5,ramp,2,0.5,calm,1.417,1.456,1.519,NaN
+US-101,3,7.5,ramp,2,0.75,counted from the start,4.380,4.340,4.290,NaN
+I-80,3,7.5,ramp,2,0.75,counted from the start,1.336,1.334,1.331,NaN
+US-101,3,7.5,ramp,2,0.75,calm,4.380,4.370,4.358,NaN
+I-80,3,7.5,ramp,2,0.75,calm,1.336,1.363,1.404,NaN
+US-101,3,7.5,ramp,4,0,counted from the start,5.369,5.188,4.987,NaN
+I-80,3,7.5,ramp,4,0,counted from the start,1.565,1.562,1.555,NaN
+US-101,3,7.5,ramp,4,0,calm,5.369,5.254,5.126,NaN
+I-80,3,7.5,ramp,4,0,calm,1.565,1.607,1.662,NaN
+US-101,3,7.5,ramp,4,0.25,counted from the start,4.975,4.822,4.652,NaN
+I-80,3,7.5,ramp,4,0.25,counted from the start,1.494,1.485,1.465,NaN
+US-101,3,7.5,ramp,4,0.25,calm,4.975,4.872,4.757,NaN
+I-80,3,7.5,ramp,4,0.25,calm,1.494,1.525,1.565,NaN
+US-101,3,7.5,ramp,4,0.5,counted from the start,4.650,4.516,4.368,NaN
+I-80,3,7.5,ramp,4,0.5,counted from the start,1.417,1.401,1.371,NaN
+US-101,3,7.5,ramp,4,0.5,calm,4.650,4.554,4.447,NaN
+I-80,3,7.5,ramp,4,0.5,calm,1.417,1.437,1.464,NaN
+US-101,3,7.5,ramp,4,0.75,counted from the start,4.380,4.260,4.128,NaN
+I-80,3,7.5,ramp,4,0.75,counted from the start,1.336,1.316,1.277,NaN
+US-101,3,7.5,ramp,4,0.75,calm,4.380,4.289,4.187,NaN
+I-80,3,7.5,ramp,4,0.75,calm,1.336,1.348,1.363,NaN
+US-101,3,10,exponential,1,0,counted from the start,5.369,5.498,5.709,NaN
+I-80,3,10,exponential,1,0,counted from the start,1.565,1.598,1.701,NaN
+US-101,3,10,exponential,1,0,calm,5.369,5.583,5.934,NaN
+I-80,3,10,exponential,1,0,calm,1.565,1.677,1.940,NaN
+US-101,3,10,exponential,1,0.25,counted from the start,4.975,5.106,5.320,NaN
+I-80,3,10,exponential,1,0.25,counted from the start,1.494,1.525,1.620,NaN
+US-101,3,10,exponential,1,0.25,calm,4.975,5.173,5.495,NaN
+I-80,3,10,exponential,1,0.25,calm,1.494,1.591,1.813,NaN
+US-101,3,10,exponential,1,0.5,counted from the start,4.650,4.780,4.992,NaN
+I-80,3,10,exponential,1,0.5,counted from the start,1.417,1.445,1.530,NaN
+US-101,3,10,exponential,1,0.5,calm,4.650,4.831,5.127,NaN
+I-80,3,10,exponential,1,0.5,calm,1.417,1.499,1.685,NaN
+US-101,3,10,exponential,1,0.75,counted from the start,4.380,4.507,4.714,NaN
+I-80,3,10,exponential,1,0.75,counted from the start,1.336,1.362,1.437,NaN
+US-101,3,10,exponential,1,0.75,calm,4.380,4.547,4.819,NaN
+I-80,3,10,exponential,1,0.75,calm,1.336,1.406,1.559,NaN
+US-101,3,10,exponential,2,0,counted from the start,5.369,5.283,5.177,NaN
+I-80,3,10,exponential,2,0,counted from the start,1.565,1.564,1.560,NaN
+US-101,3,10,exponential,2,0,calm,5.369,5.361,5.351,NaN
+I-80,3,10,exponential,2,0,calm,1.565,1.638,1.755,NaN
+US-101,3,10,exponential,2,0.25,counted from the start,4.975,4.911,4.831,NaN
+I-80,3,10,exponential,2,0.25,counted from the start,1.494,1.488,1.475,NaN
+US-101,3,10,exponential,2,0.25,calm,4.975,4.971,4.966,NaN
+I-80,3,10,exponential,2,0.25,calm,1.494,1.549,1.637,NaN
+US-101,3,10,exponential,2,0.5,counted from the start,4.650,4.600,4.539,NaN
+I-80,3,10,exponential,2,0.5,counted from the start,1.417,1.406,1.384,NaN
+US-101,3,10,exponential,2,0.5,calm,4.650,4.647,4.644,NaN
+I-80,3,10,exponential,2,0.5,calm,1.417,1.457,1.518,NaN
+US-101,3,10,exponential,2,0.75,counted from the start,4.380,4.340,4.292,NaN
+I-80,3,10,exponential,2,0.75,counted from the start,1.336,1.322,1.293,NaN
+US-101,3,10,exponential,2,0.75,calm,4.380,4.377,4.374,NaN
+I-80,3,10,exponential,2,0.75,calm,1.336,1.363,1.403,NaN
+US-101,3,10,exponential,4,0,counted from the start,5.369,5.192,4.996,NaN
+I-80,3,10,exponential,4,0,counted from the start,1.565,1.549,1.517,NaN
+US-101,3,10,exponential,4,0,calm,5.369,5.266,5.153,NaN
+I-80,3,10,exponential,4,0,calm,1.565,1.611,1.670,NaN
+US-101,3,10,exponential,4,0.25,counted from the start,4.975,4.828,4.665,NaN
+I-80,3,10,exponential,4,0.25,counted from the start,1.494,1.472,1.432,NaN
+US-101,3,10,exponential,4,0.25,calm,4.975,4.886,4.787,NaN
+I-80,3,10,exponential,4,0.25,calm,1.494,1.528,1.572,NaN
+US-101,3,10,exponential,4,0.5,counted from the start,4.650,4.524,4.385,NaN
+I-80,3,10,exponential,4,0.5,counted from the start,1.417,1.390,1.342,NaN
+US-101,3,10,exponential,4,0.5,calm,4.650,4.569,4.480,NaN
+I-80,3,10,exponential,4,0.5,calm,1.417,1.440,1.470,NaN
+US-101,3,10,exponential,4,0.75,counted from the start,4.380,4.270,4.148,NaN
+I-80,3,10,exponential,4,0.75,counted from the start,1.336,1.305,1.252,NaN
+US-101,3,10,exponential,4,0.75,calm,4.380,4.305,4.223,NaN
+I-80,3,10,exponential,4,0.75,calm,1.336,1.350,1.368,NaN
+US-101,3,10,hyperbola,1,0,counted from the start,5.369,5.524,5.782,NaN
+I-80,3,10,hyperbola,1,0,counted from the start,1.565,1.569,1.580,NaN
+US-101,3,10,hyperbola,1,0,calm,5.369,5.603,5.985,NaN
+I-80,3,10,hyperbola,1,0,calm,1.565,1.681,1.951,NaN
+US-101,3,10,hyperbola,1,0.25,counted from the start,4.975,5.133,5.393,NaN
+I-80,3,10,hyperbola,1,0.25,counted from the start,1.494,1.499,1.513,NaN
+US-101,3,10,hyperbola,1,0.25,calm,4.975,5.193,5.549,NaN
+I-80,3,10,hyperbola,1,0.25,calm,1.494,1.594,1.823,NaN
+US-101,3,10,hyperbola,1,0.5,counted from the start,4.650,4.806,5.065,NaN
+I-80,3,10,hyperbola,1,0.5,counted from the start,1.417,1.422,1.437,NaN
+US-101,3,10,hyperbola,1,0.5,calm,4.650,4.853,5.183,NaN
+I-80,3,10,hyperbola,1,0.5,calm,1.417,1.503,1.694,NaN
+US-101,3,10,hyperbola,1,0.75,counted from the start,4.380,4.533,4.787,NaN
+I-80,3,10,hyperbola,1,0.75,counted from the start,1.336,1.342,1.357,NaN
+US-101,3,10,hyperbola,1,0.75,calm,4.380,4.569,4.877,NaN
+I-80,3,10,hyperbola,1,0.75,calm,1.336,1.409,1.568,NaN
+US-101,3,10,hyperbola,2,0,counted from the start,5.369,5.318,5.255,NaN
+I-80,3,10,hyperbola,2,0,counted from the start,1.565,1.538,1.487,NaN
+US-101,3,10,hyperbola,2,0,calm,5.369,5.386,5.408,NaN
+I-80,3,10,hyperbola,2,0,calm,1.565,1.645,1.774,NaN
+US-101,3,10,hyperbola,2,0.25,counted from the start,4.975,4.946,4.910,NaN
+I-80,3,10,hyperbola,2,0.25,counted from the start,1.494,1.465,1.412,NaN
+US-101,3,10,hyperbola,2,0.25,calm,4.975,4.998,5.026,NaN
+I-80,3,10,hyperbola,2,0.25,calm,1.494,1.557,1.655,NaN
+US-101,3,10,hyperbola,2,0.5,counted from the start,4.650,4.636,4.618,NaN
+I-80,3,10,hyperbola,2,0.5,counted from the start,1.417,1.385,1.330,NaN
+US-101,3,10,hyperbola,2,0.5,calm,4.650,4.675,4.706,NaN
+I-80,3,10,hyperbola,2,0.5,calm,1.417,1.463,1.535,NaN
+US-101,3,10,hyperbola,2,0.75,counted from the start,4.380,4.376,4.370,NaN
+I-80,3,10,hyperbola,2,0.75,counted from the start,1.336,1.303,1.247,NaN
+US-101,3,10,hyperbola,2,0.75,calm,4.380,4.406,4.438,NaN
+I-80,3,10,hyperbola,2,0.75,calm,1.336,1.369,1.419,NaN
+US-101,3,10,hyperbola,4,0,counted from the start,5.369,5.231,5.077,NaN
+I-80,3,10,hyperbola,4,0,counted from the start,1.565,1.524,1.459,NaN
+US-101,3,10,hyperbola,4,0,calm,5.369,5.294,5.212,NaN
+I-80,3,10,hyperbola,4,0,calm,1.565,1.619,1.690,NaN
+US-101,3,10,hyperbola,4,0.25,counted from the start,4.975,4.867,4.746,NaN
+I-80,3,10,hyperbola,4,0.25,counted from the start,1.494,1.451,1.385,NaN
+US-101,3,10,hyperbola,4,0.25,calm,4.975,4.915,4.849,NaN
+I-80,3,10,hyperbola,4,0.25,calm,1.494,1.536,1.591,NaN
+US-101,3,10,hyperbola,4,0.5,counted from the start,4.650,4.563,4.466,NaN
+I-80,3,10,hyperbola,4,0.5,counted from the start,1.417,1.372,1.305,NaN
+US-101,3,10,hyperbola,4,0.5,calm,4.650,4.600,4.544,NaN
+I-80,3,10,hyperbola,4,0.5,calm,1.417,1.448,1.488,NaN
+US-101,3,10,hyperbola,4,0.75,counted from the start,4.380,4.309,4.229,NaN
+I-80,3,10,hyperbola,4,0.75,counted from the start,1.336,1.290,1.223,NaN
+US-101,3,10,hyperbola,4,0.75,calm,4.380,4.337,4.289,NaN
+I-80,3,10,hyperbola,4,0.75,calm,1.336,1.358,1.385,NaN
+US-101,3,10,ramp,1,0,counted from the start,5.369,5.471,5.638,NaN
+I-80,3,10,ramp,1,0,counted from the start,1.565,1.618,1.806,NaN
+US-101,3,10,ramp,1,0,calm,5.369,5.561,5.876,NaN
+I-80,3,10,ramp,1,0,calm,1.565,1.672,1.928,NaN
+US-101,3,10,ramp,1,0.25,counted from the start,4.975,5.080,5.250,NaN
+I-80,3,10,ramp,1,0.25,counted from the start,1.494,1.544,1.717,NaN
+US-101,3,10,ramp,1,0.25,calm,4.975,5.149,5.434,NaN
+I-80,3,10,ramp,1,0.25,calm,1.494,1.587,1.803,NaN
+US-101,3,10,ramp,1,0.5,counted from the start,4.650,4.753,4.923,NaN
+I-80,3,10,ramp,1,0.5,counted from the start,1.417,1.463,1.617,NaN
+US-101,3,10,ramp,1,0.5,calm,4.650,4.807,5.064,NaN
+I-80,3,10,ramp,1,0.5,calm,1.417,1.495,1.675,NaN
+US-101,3,10,ramp,1,0.75,counted from the start,4.380,4.481,4.645,NaN
+I-80,3,10,ramp,1,0.75,counted from the start,1.336,1.378,1.516,NaN
+US-101,3,10,ramp,1,0.75,calm,4.380,4.522,4.754,NaN
+I-80,3,10,ramp,1,0.75,calm,1.336,1.402,1.550,NaN
+US-101,3,10,ramp,2,0,counted from the start,5.369,5.249,5.102,NaN
+I-80,3,10,ramp,2,0,counted from the start,1.565,1.581,1.622,NaN
+US-101,3,10,ramp,2,0,calm,5.369,5.332,5.286,NaN
+I-80,3,10,ramp,2,0,calm,1.565,1.629,1.732,NaN
+US-101,3,10,ramp,2,0.25,counted from the start,4.975,4.877,4.756,NaN
+I-80,3,10,ramp,2,0.25,counted from the start,1.494,1.505,1.532,NaN
+US-101,3,10,ramp,2,0.25,calm,4.975,4.941,4.899,NaN
+I-80,3,10,ramp,2,0.25,calm,1.494,1.541,1.616,NaN
+US-101,3,10,ramp,2,0.5,counted from the start,4.650,4.567,4.464,NaN
+I-80,3,10,ramp,2,0.5,counted from the start,1.417,1.422,1.436,NaN
+US-101,3,10,ramp,2,0.5,calm,4.650,4.616,4.575,NaN
+I-80,3,10,ramp,2,0.5,calm,1.417,1.449,1.499,NaN
+US-101,3,10,ramp,2,0.75,counted from the start,4.380,4.307,4.218,NaN
+I-80,3,10,ramp,2,0.75,counted from the start,1.336,1.337,1.340,NaN
+US-101,3,10,ramp,2,0.75,calm,4.380,4.345,4.303,NaN
+I-80,3,10,ramp,2,0.75,calm,1.336,1.355,1.385,NaN
+US-101,3,10,ramp,4,0,counted from the start,5.369,5.156,4.920,NaN
+I-80,3,10,ramp,4,0,counted from the start,1.565,1.565,1.564,NaN
+US-101,3,10,ramp,4,0,calm,5.369,5.235,5.087,NaN
+I-80,3,10,ramp,4,0,calm,1.565,1.600,1.645,NaN
+US-101,3,10,ramp,4,0.25,counted from the start,4.975,4.792,4.589,NaN
+I-80,3,10,ramp,4,0.25,counted from the start,1.494,1.488,1.475,NaN
+US-101,3,10,ramp,4,0.25,calm,4.975,4.853,4.718,NaN
+I-80,3,10,ramp,4,0.25,calm,1.494,1.518,1.549,NaN
+US-101,3,10,ramp,4,0.5,counted from the start,4.650,4.488,4.309,NaN
+I-80,3,10,ramp,4,0.5,counted from the start,1.417,1.405,1.381,NaN
+US-101,3,10,ramp,4,0.5,calm,4.650,4.535,4.409,NaN
+I-80,3,10,ramp,4,0.5,calm,1.417,1.430,1.448,NaN
+US-101,3,10,ramp,4,0.75,counted from the start,4.380,4.234,4.072,NaN
+I-80,3,10,ramp,4,0.75,counted from the start,1.336,1.320,1.287,NaN
+US-101,3,10,ramp,4,0.75,calm,4.380,4.270,4.149,NaN
+I-80,3,10,ramp,4,0.75,calm,1.336,1.341,1.347,NaN
+US-101,3,15,exponential,1,0,counted from the start,5.369,5.483,5.669,NaN
+I-80,3,15,exponential,1,0,counted from the start,1.565,1.597,1.703,NaN
+US-101,3,15,exponential,1,0,calm,5.369,5.581,5.927,NaN
+I-80,3,15,exponential,1,0,calm,1.565,1.664,1.895,NaN
+US-101,3,15,exponential,1,0.25,counted from the start,4.975,5.093,5.286,NaN
+I-80,3,15,exponential,1,0.25,counted from the start,1.494,1.522,1.612,NaN
+US-101,3,15,exponential,1,0.25,calm,4.975,5.172,5.491,NaN
+I-80,3,15,exponential,1,0.25,calm,1.494,1.577,1.764,NaN
+US-101,3,15,exponential,1,0.5,counted from the start,4.650,4.768,4.960,NaN
+I-80,3,15,exponential,1,0.5,counted from the start,1.417,1.441,1.514,NaN
+US-101,3,15,exponential,1,0.5,calm,4.650,4.831,5.125,NaN
+I-80,3,15,exponential,1,0.5,calm,1.417,1.484,1.634,NaN
+US-101,3,15,exponential,1,0.75,counted from the start,4.380,4.496,4.685,NaN
+I-80,3,15,exponential,1,0.75,counted from the start,1.336,1.356,1.416,NaN
+US-101,3,15,exponential,1,0.75,calm,4.380,4.547,4.818,NaN
+I-80,3,15,exponential,1,0.75,calm,1.336,1.390,1.508,NaN
+US-101,3,15,exponential,2,0,counted from the start,5.369,5.254,5.111,NaN
+I-80,3,15,exponential,2,0,counted from the start,1.565,1.565,1.565,NaN
+US-101,3,15,exponential,2,0,calm,5.369,5.344,5.314,NaN
+I-80,3,15,exponential,2,0,calm,1.565,1.626,1.725,NaN
+US-101,3,15,exponential,2,0.25,counted from the start,4.975,4.883,4.768,NaN
+I-80,3,15,exponential,2,0.25,counted from the start,1.494,1.489,1.477,NaN
+US-101,3,15,exponential,2,0.25,calm,4.975,4.956,4.932,NaN
+I-80,3,15,exponential,2,0.25,calm,1.494,1.538,1.607,NaN
+US-101,3,15,exponential,2,0.5,counted from the start,4.650,4.573,4.478,NaN
+I-80,3,15,exponential,2,0.5,counted from the start,1.417,1.406,1.383,NaN
+US-101,3,15,exponential,2,0.5,calm,4.650,4.632,4.610,NaN
+I-80,3,15,exponential,2,0.5,calm,1.417,1.445,1.488,NaN
+US-101,3,15,exponential,2,0.75,counted from the start,4.380,4.314,4.232,NaN
+I-80,3,15,exponential,2,0.75,counted from the start,1.336,1.321,1.290,NaN
+US-101,3,15,exponential,2,0.75,calm,4.380,4.362,4.341,NaN
+I-80,3,15,exponential,2,0.75,calm,1.336,1.351,1.373,NaN
+US-101,3,15,exponential,4,0,counted from the start,5.369,5.156,4.921,NaN
+I-80,3,15,exponential,4,0,counted from the start,1.565,1.551,1.522,NaN
+US-101,3,15,exponential,4,0,calm,5.369,5.244,5.106,NaN
+I-80,3,15,exponential,4,0,calm,1.565,1.600,1.645,NaN
+US-101,3,15,exponential,4,0.25,counted from the start,4.975,4.794,4.592,NaN
+I-80,3,15,exponential,4,0.25,counted from the start,1.494,1.475,1.435,NaN
+US-101,3,15,exponential,4,0.25,calm,4.975,4.864,4.741,NaN
+I-80,3,15,exponential,4,0.25,calm,1.494,1.517,1.547,NaN
+US-101,3,15,exponential,4,0.5,counted from the start,4.650,4.491,4.314,NaN
+I-80,3,15,exponential,4,0.5,counted from the start,1.417,1.392,1.344,NaN
+US-101,3,15,exponential,4,0.5,calm,4.650,4.548,4.435,NaN
+I-80,3,15,exponential,4,0.5,calm,1.417,1.429,1.446,NaN
+US-101,3,15,exponential,4,0.75,counted from the start,4.380,4.237,4.079,NaN
+I-80,3,15,exponential,4,0.75,counted from the start,1.336,1.307,1.252,NaN
+US-101,3,15,exponential,4,0.75,calm,4.380,4.284,4.179,NaN
+I-80,3,15,exponential,4,0.75,calm,1.336,1.340,1.344,NaN
+US-101,3,15,hyperbola,1,0,counted from the start,5.369,5.533,5.806,NaN
+I-80,3,15,hyperbola,1,0,counted from the start,1.565,1.568,1.577,NaN
+US-101,3,15,hyperbola,1,0,calm,5.369,5.611,6.006,NaN
+I-80,3,15,hyperbola,1,0,calm,1.565,1.672,1.916,NaN
+US-101,3,15,hyperbola,1,0.25,counted from the start,4.975,5.142,5.419,NaN
+I-80,3,15,hyperbola,1,0.25,counted from the start,1.494,1.496,1.502,NaN
+US-101,3,15,hyperbola,1,0.25,calm,4.975,5.203,5.573,NaN
+I-80,3,15,hyperbola,1,0.25,calm,1.494,1.584,1.784,NaN
+US-101,3,15,hyperbola,1,0.5,counted from the start,4.650,4.816,5.091,NaN
+I-80,3,15,hyperbola,1,0.5,counted from the start,1.417,1.417,1.419,NaN
+US-101,3,15,hyperbola,1,0.5,calm,4.650,4.863,5.209,NaN
+I-80,3,15,hyperbola,1,0.5,calm,1.417,1.491,1.652,NaN
+US-101,3,15,hyperbola,1,0.75,counted from the start,4.380,4.543,4.813,NaN
+I-80,3,15,hyperbola,1,0.75,counted from the start,1.336,1.336,1.335,NaN
+US-101,3,15,hyperbola,1,0.75,calm,4.380,4.579,4.903,NaN
+I-80,3,15,hyperbola,1,0.75,calm,1.336,1.396,1.525,NaN
+US-101,3,15,hyperbola,2,0,counted from the start,5.369,5.316,5.250,NaN
+I-80,3,15,hyperbola,2,0,counted from the start,1.565,1.540,1.490,NaN
+US-101,3,15,hyperbola,2,0,calm,5.369,5.383,5.400,NaN
+I-80,3,15,hyperbola,2,0,calm,1.565,1.639,1.757,NaN
+US-101,3,15,hyperbola,2,0.25,counted from the start,4.975,4.944,4.905,NaN
+I-80,3,15,hyperbola,2,0.25,counted from the start,1.494,1.465,1.411,NaN
+US-101,3,15,hyperbola,2,0.25,calm,4.975,4.995,5.020,NaN
+I-80,3,15,hyperbola,2,0.25,calm,1.494,1.550,1.636,NaN
+US-101,3,15,hyperbola,2,0.5,counted from the start,4.650,4.633,4.613,NaN
+I-80,3,15,hyperbola,2,0.5,counted from the start,1.417,1.385,1.327,NaN
+US-101,3,15,hyperbola,2,0.5,calm,4.650,4.673,4.701,NaN
+I-80,3,15,hyperbola,2,0.5,calm,1.417,1.456,1.516,NaN
+US-101,3,15,hyperbola,2,0.75,counted from the start,4.380,4.373,4.366,NaN
+I-80,3,15,hyperbola,2,0.75,counted from the start,1.336,1.302,1.242,NaN
+US-101,3,15,hyperbola,2,0.75,calm,4.380,4.404,4.433,NaN
+I-80,3,15,hyperbola,2,0.75,calm,1.336,1.362,1.400,NaN
+US-101,3,15,hyperbola,4,0,counted from the start,5.369,5.224,5.061,NaN
+I-80,3,15,hyperbola,4,0,counted from the start,1.565,1.527,1.463,NaN
+US-101,3,15,hyperbola,4,0,calm,5.369,5.286,5.194,NaN
+I-80,3,15,hyperbola,4,0,calm,1.565,1.614,1.678,NaN
+US-101,3,15,hyperbola,4,0.25,counted from the start,4.975,4.860,4.730,NaN
+I-80,3,15,hyperbola,4,0.25,counted from the start,1.494,1.453,1.387,NaN
+US-101,3,15,hyperbola,4,0.25,calm,4.975,4.907,4.832,NaN
+I-80,3,15,hyperbola,4,0.25,calm,1.494,1.531,1.578,NaN
+US-101,3,15,hyperbola,4,0.5,counted from the start,4.650,4.556,4.450,NaN
+I-80,3,15,hyperbola,4,0.5,counted from the start,1.417,1.373,1.304,NaN
+US-101,3,15,hyperbola,4,0.5,calm,4.650,4.592,4.528,NaN
+I-80,3,15,hyperbola,4,0.5,calm,1.417,1.442,1.475,NaN
+US-101,3,15,hyperbola,4,0.75,counted from the start,4.380,4.301,4.213,NaN
+I-80,3,15,hyperbola,4,0.75,counted from the start,1.336,1.291,1.221,NaN
+US-101,3,15,hyperbola,4,0.75,calm,4.380,4.329,4.273,NaN
+I-80,3,15,hyperbola,4,0.75,calm,1.336,1.352,1.372,NaN
+US-101,3,15,ramp,1,0,counted from the start,5.369,5.435,5.544,NaN
+I-80,3,15,ramp,1,0,counted from the start,1.565,1.612,1.786,NaN
+US-101,3,15,ramp,1,0,calm,5.369,5.555,5.859,NaN
+I-80,3,15,ramp,1,0,calm,1.565,1.657,1.874,NaN
+US-101,3,15,ramp,1,0.25,counted from the start,4.975,5.047,5.165,NaN
+I-80,3,15,ramp,1,0.25,counted from the start,1.494,1.537,1.691,NaN
+US-101,3,15,ramp,1,0.25,calm,4.975,5.146,5.424,NaN
+I-80,3,15,ramp,1,0.25,calm,1.494,1.570,1.745,NaN
+US-101,3,15,ramp,1,0.5,counted from the start,4.650,4.723,4.843,NaN
+I-80,3,15,ramp,1,0.5,counted from the start,1.417,1.455,1.588,NaN
+US-101,3,15,ramp,1,0.5,calm,4.650,4.805,5.058,NaN
+I-80,3,15,ramp,1,0.5,calm,1.417,1.478,1.615,NaN
+US-101,3,15,ramp,1,0.75,counted from the start,4.380,4.452,4.569,NaN
+I-80,3,15,ramp,1,0.75,counted from the start,1.336,1.370,1.483,NaN
+US-101,3,15,ramp,1,0.75,calm,4.380,4.521,4.751,NaN
+I-80,3,15,ramp,1,0.75,calm,1.336,1.384,1.490,NaN
+US-101,3,15,ramp,2,0,counted from the start,5.369,5.199,4.989,NaN
+I-80,3,15,ramp,2,0,counted from the start,1.565,1.577,1.610,NaN
+US-101,3,15,ramp,2,0,calm,5.369,5.313,5.244,NaN
+I-80,3,15,ramp,2,0,calm,1.565,1.614,1.694,NaN
+US-101,3,15,ramp,2,0.25,counted from the start,4.975,4.830,4.650,NaN
+I-80,3,15,ramp,2,0.25,counted from the start,1.494,1.501,1.521,NaN
+US-101,3,15,ramp,2,0.25,calm,4.975,4.924,4.862,NaN
+I-80,3,15,ramp,2,0.25,calm,1.494,1.526,1.577,NaN
+US-101,3,15,ramp,2,0.5,counted from the start,4.650,4.521,4.362,NaN
+I-80,3,15,ramp,2,0.5,counted from the start,1.417,1.419,1.426,NaN
+US-101,3,15,ramp,2,0.5,calm,4.650,4.601,4.540,NaN
+I-80,3,15,ramp,2,0.5,calm,1.417,1.434,1.460,NaN
+US-101,3,15,ramp,2,0.75,counted from the start,4.380,4.263,4.118,NaN
+I-80,3,15,ramp,2,0.75,counted from the start,1.336,1.334,1.330,NaN
+US-101,3,15,ramp,2,0.75,calm,4.380,4.331,4.271,NaN
+I-80,3,15,ramp,2,0.75,calm,1.336,1.340,1.347,NaN
+US-101,3,15,ramp,4,0,counted from the start,5.369,5.099,4.800,NaN
+I-80,3,15,ramp,4,0,counted from the start,1.565,1.562,1.553,NaN
+US-101,3,15,ramp,4,0,calm,5.369,5.210,5.035,NaN
+I-80,3,15,ramp,4,0,calm,1.565,1.586,1.612,NaN
+US-101,3,15,ramp,4,0.25,counted from the start,4.975,4.738,4.475,NaN
+I-80,3,15,ramp,4,0.25,counted from the start,1.494,1.486,1.467,NaN
+US-101,3,15,ramp,4,0.25,calm,4.975,4.830,4.670,NaN
+I-80,3,15,ramp,4,0.25,calm,1.494,1.504,1.517,NaN
+US-101,3,15,ramp,4,0.5,counted from the start,4.650,4.436,4.199,NaN
+I-80,3,15,ramp,4,0.5,counted from the start,1.417,1.404,1.375,NaN
+US-101,3,15,ramp,4,0.5,calm,4.650,4.514,4.364,NaN
+I-80,3,15,ramp,4,0.5,calm,1.417,1.417,1.417,NaN
+US-101,3,15,ramp,4,0.75,counted from the start,4.380,4.183,3.965,NaN
+I-80,3,15,ramp,4,0.75,counted from the start,1.336,1.319,1.282,NaN
+US-101,3,15,ramp,4,0.75,calm,4.380,4.250,4.107,NaN
+I-80,3,15,ramp,4,0.75,calm,1.336,1.327,1.317,NaN
+US-101,3,20,exponential,1,0,counted from the start,5.369,5.449,5.580,NaN
+I-80,3,20,exponential,1,0,counted from the start,1.565,1.603,1.740,NaN
+US-101,3,20,exponential,1,0,calm,5.369,5.558,5.862,NaN
+I-80,3,20,exponential,1,0,calm,1.565,1.663,1.897,NaN
+US-101,3,20,exponential,1,0.25,counted from the start,4.975,5.060,5.199,NaN
+I-80,3,20,exponential,1,0.25,counted from the start,1.494,1.528,1.646,NaN
+US-101,3,20,exponential,1,0.25,calm,4.975,5.149,5.427,NaN
+I-80,3,20,exponential,1,0.25,calm,1.494,1.576,1.765,NaN
+US-101,3,20,exponential,1,0.5,counted from the start,4.650,4.736,4.876,NaN
+I-80,3,20,exponential,1,0.5,counted from the start,1.417,1.447,1.545,NaN
+US-101,3,20,exponential,1,0.5,calm,4.650,4.809,5.064,NaN
+I-80,3,20,exponential,1,0.5,calm,1.417,1.483,1.634,NaN
+US-101,3,20,exponential,1,0.75,counted from the start,4.380,4.464,4.602,NaN
+I-80,3,20,exponential,1,0.75,counted from the start,1.336,1.362,1.444,NaN
+US-101,3,20,exponential,1,0.75,calm,4.380,4.526,4.759,NaN
+I-80,3,20,exponential,1,0.75,calm,1.336,1.389,1.507,NaN
+US-101,3,20,exponential,2,0,counted from the start,5.369,5.220,5.034,NaN
+I-80,3,20,exponential,2,0,counted from the start,1.565,1.568,1.574,NaN
+US-101,3,20,exponential,2,0,calm,5.369,5.321,5.261,NaN
+I-80,3,20,exponential,2,0,calm,1.565,1.621,1.711,NaN
+US-101,3,20,exponential,2,0.25,counted from the start,4.975,4.850,4.694,NaN
+I-80,3,20,exponential,2,0.25,counted from the start,1.494,1.492,1.485,NaN
+US-101,3,20,exponential,2,0.25,calm,4.975,4.933,4.881,NaN
+I-80,3,20,exponential,2,0.25,calm,1.494,1.532,1.593,NaN
+US-101,3,20,exponential,2,0.5,counted from the start,4.650,4.541,4.406,NaN
+I-80,3,20,exponential,2,0.5,counted from the start,1.417,1.409,1.391,NaN
+US-101,3,20,exponential,2,0.5,calm,4.650,4.610,4.562,NaN
+I-80,3,20,exponential,2,0.5,calm,1.417,1.439,1.475,NaN
+US-101,3,20,exponential,2,0.75,counted from the start,4.380,4.282,4.162,NaN
+I-80,3,20,exponential,2,0.75,counted from the start,1.336,1.324,1.297,NaN
+US-101,3,20,exponential,2,0.75,calm,4.380,4.341,4.294,NaN
+I-80,3,20,exponential,2,0.75,calm,1.336,1.346,1.361,NaN
+US-101,3,20,exponential,4,0,counted from the start,5.369,5.122,4.847,NaN
+I-80,3,20,exponential,4,0,counted from the start,1.565,1.552,1.523,NaN
+US-101,3,20,exponential,4,0,calm,5.369,5.220,5.055,NaN
+I-80,3,20,exponential,4,0,calm,1.565,1.592,1.628,NaN
+US-101,3,20,exponential,4,0.25,counted from the start,4.975,4.760,4.520,NaN
+I-80,3,20,exponential,4,0.25,counted from the start,1.494,1.476,1.436,NaN
+US-101,3,20,exponential,4,0.25,calm,4.975,4.841,4.693,NaN
+I-80,3,20,exponential,4,0.25,calm,1.494,1.510,1.531,NaN
+US-101,3,20,exponential,4,0.5,counted from the start,4.650,4.458,4.244,NaN
+I-80,3,20,exponential,4,0.5,counted from the start,1.417,1.393,1.344,NaN
+US-101,3,20,exponential,4,0.5,calm,4.650,4.526,4.389,NaN
+I-80,3,20,exponential,4,0.5,calm,1.417,1.422,1.430,NaN
+US-101,3,20,exponential,4,0.75,counted from the start,4.380,4.205,4.010,NaN
+I-80,3,20,exponential,4,0.75,counted from the start,1.336,1.308,1.253,NaN
+US-101,3,20,exponential,4,0.75,calm,4.380,4.263,4.134,NaN
+I-80,3,20,exponential,4,0.75,calm,1.336,1.333,1.329,NaN
+US-101,3,20,hyperbola,1,0,counted from the start,5.369,5.521,5.773,NaN
+I-80,3,20,hyperbola,1,0,counted from the start,1.565,1.577,1.611,NaN
+US-101,3,20,hyperbola,1,0,calm,5.369,5.598,5.967,NaN
+I-80,3,20,hyperbola,1,0,calm,1.565,1.675,1.930,NaN
+US-101,3,20,hyperbola,1,0.25,counted from the start,4.975,5.130,5.384,NaN
+I-80,3,20,hyperbola,1,0.25,counted from the start,1.494,1.504,1.533,NaN
+US-101,3,20,hyperbola,1,0.25,calm,4.975,5.189,5.533,NaN
+I-80,3,20,hyperbola,1,0.25,calm,1.494,1.586,1.796,NaN
+US-101,3,20,hyperbola,1,0.5,counted from the start,4.650,4.803,5.056,NaN
+I-80,3,20,hyperbola,1,0.5,counted from the start,1.417,1.425,1.448,NaN
+US-101,3,20,hyperbola,1,0.5,calm,4.650,4.849,5.170,NaN
+I-80,3,20,hyperbola,1,0.5,calm,1.417,1.493,1.662,NaN
+US-101,3,20,hyperbola,1,0.75,counted from the start,4.380,4.530,4.777,NaN
+I-80,3,20,hyperbola,1,0.75,counted from the start,1.336,1.343,1.361,NaN
+US-101,3,20,hyperbola,1,0.75,calm,4.380,4.566,4.865,NaN
+I-80,3,20,hyperbola,1,0.75,calm,1.336,1.399,1.535,NaN
+US-101,3,20,hyperbola,2,0,counted from the start,5.369,5.306,5.226,NaN
+I-80,3,20,hyperbola,2,0,counted from the start,1.565,1.545,1.504,NaN
+US-101,3,20,hyperbola,2,0,calm,5.369,5.371,5.373,NaN
+I-80,3,20,hyperbola,2,0,calm,1.565,1.638,1.755,NaN
+US-101,3,20,hyperbola,2,0.25,counted from the start,4.975,4.933,4.881,NaN
+I-80,3,20,hyperbola,2,0.25,counted from the start,1.494,1.470,1.424,NaN
+US-101,3,20,hyperbola,2,0.25,calm,4.975,4.983,4.993,NaN
+I-80,3,20,hyperbola,2,0.25,calm,1.494,1.548,1.634,NaN
+US-101,3,20,hyperbola,2,0.5,counted from the start,4.650,4.623,4.588,NaN
+I-80,3,20,hyperbola,2,0.5,counted from the start,1.417,1.390,1.338,NaN
+US-101,3,20,hyperbola,2,0.5,calm,4.650,4.661,4.675,NaN
+I-80,3,20,hyperbola,2,0.5,calm,1.417,1.455,1.514,NaN
+US-101,3,20,hyperbola,2,0.75,counted from the start,4.380,4.362,4.341,NaN
+I-80,3,20,hyperbola,2,0.75,counted from the start,1.336,1.307,1.252,NaN
+US-101,3,20,hyperbola,2,0.75,calm,4.380,4.392,4.408,NaN
+I-80,3,20,hyperbola,2,0.75,calm,1.336,1.361,1.398,NaN
+US-101,3,20,hyperbola,4,0,counted from the start,5.369,5.214,5.039,NaN
+I-80,3,20,hyperbola,4,0,counted from the start,1.565,1.531,1.472,NaN
+US-101,3,20,hyperbola,4,0,calm,5.369,5.274,5.169,NaN
+I-80,3,20,hyperbola,4,0,calm,1.565,1.612,1.672,NaN
+US-101,3,20,hyperbola,4,0.25,counted from the start,4.975,4.850,4.708,NaN
+I-80,3,20,hyperbola,4,0.25,counted from the start,1.494,1.457,1.394,NaN
+US-101,3,20,hyperbola,4,0.25,calm,4.975,4.896,4.808,NaN
+I-80,3,20,hyperbola,4,0.25,calm,1.494,1.528,1.573,NaN
+US-101,3,20,hyperbola,4,0.5,counted from the start,4.650,4.545,4.427,NaN
+I-80,3,20,hyperbola,4,0.5,counted from the start,1.417,1.376,1.310,NaN
+US-101,3,20,hyperbola,4,0.5,calm,4.650,4.581,4.504,NaN
+I-80,3,20,hyperbola,4,0.5,calm,1.417,1.440,1.470,NaN
+US-101,3,20,hyperbola,4,0.75,counted from the start,4.380,4.291,4.190,NaN
+I-80,3,20,hyperbola,4,0.75,counted from the start,1.336,1.293,1.226,NaN
+US-101,3,20,hyperbola,4,0.75,calm,4.380,4.318,4.250,NaN
+I-80,3,20,hyperbola,4,0.75,calm,1.336,1.350,1.367,NaN
+US-101,3,20,ramp,1,0,counted from the start,5.369,5.342,5.300,NaN
+I-80,3,20,ramp,1,0,counted from the start,1.565,1.608,1.785,NaN
+US-101,3,20,ramp,1,0,calm,5.369,5.512,5.744,NaN
+I-80,3,20,ramp,1,0,calm,1.565,1.651,1.861,NaN
+US-101,3,20,ramp,1,0.25,counted from the start,4.975,4.958,4.930,NaN
+I-80,3,20,ramp,1,0.25,counted from the start,1.494,1.532,1.685,NaN
+US-101,3,20,ramp,1,0.25,calm,4.975,5.106,5.315,NaN
+I-80,3,20,ramp,1,0.25,calm,1.494,1.563,1.728,NaN
+US-101,3,20,ramp,1,0.5,counted from the start,4.650,4.637,4.616,NaN
+I-80,3,20,ramp,1,0.5,counted from the start,1.417,1.450,1.579,NaN
+US-101,3,20,ramp,1,0.5,calm,4.650,4.768,4.957,NaN
+I-80,3,20,ramp,1,0.5,calm,1.417,1.471,1.596,NaN
+US-101,3,20,ramp,1,0.75,counted from the start,4.380,4.368,4.349,NaN
+I-80,3,20,ramp,1,0.75,counted from the start,1.336,1.365,1.473,NaN
+US-101,3,20,ramp,1,0.75,calm,4.380,4.486,4.656,NaN
+I-80,3,20,ramp,1,0.75,calm,1.336,1.377,1.470,NaN
+US-101,3,20,ramp,2,0,counted from the start,5.369,5.101,4.771,NaN
+I-80,3,20,ramp,2,0,counted from the start,1.565,1.570,1.585,NaN
+US-101,3,20,ramp,2,0,calm,5.369,5.268,5.143,NaN
+I-80,3,20,ramp,2,0,calm,1.565,1.604,1.669,NaN
+US-101,3,20,ramp,2,0.25,counted from the start,4.975,4.736,4.441,NaN
+I-80,3,20,ramp,2,0.25,counted from the start,1.494,1.494,1.494,NaN
+US-101,3,20,ramp,2,0.25,calm,4.975,4.882,4.768,NaN
+I-80,3,20,ramp,2,0.25,calm,1.494,1.516,1.551,NaN
+US-101,3,20,ramp,2,0.5,counted from the start,4.650,4.430,4.161,NaN
+I-80,3,20,ramp,2,0.5,counted from the start,1.417,1.412,1.398,NaN
+US-101,3,20,ramp,2,0.5,calm,4.650,4.562,4.454,NaN
+I-80,3,20,ramp,2,0.5,calm,1.417,1.423,1.433,NaN
+US-101,3,20,ramp,2,0.75,counted from the start,4.380,4.175,3.922,NaN
+I-80,3,20,ramp,2,0.75,counted from the start,1.336,1.327,1.303,NaN
+US-101,3,20,ramp,2,0.75,calm,4.380,4.295,4.190,NaN
+I-80,3,20,ramp,2,0.75,calm,1.336,1.330,1.320,NaN
+US-101,3,20,ramp,4,0,counted from the start,5.369,4.998,4.589,NaN
+I-80,3,20,ramp,4,0,counted from the start,1.565,1.553,1.522,NaN
+US-101,3,20,ramp,4,0,calm,5.369,5.164,4.937,NaN
+I-80,3,20,ramp,4,0,calm,1.565,1.575,1.587,NaN
+US-101,3,20,ramp,4,0.25,counted from the start,4.975,4.641,4.273,NaN
+I-80,3,20,ramp,4,0.25,counted from the start,1.494,1.477,1.434,NaN
+US-101,3,20,ramp,4,0.25,calm,4.975,4.787,4.580,NaN
+I-80,3,20,ramp,4,0.25,calm,1.494,1.492,1.490,NaN
+US-101,3,20,ramp,4,0.5,counted from the start,4.650,4.343,4.004,NaN
+I-80,3,20,ramp,4,0.5,counted from the start,1.417,1.395,1.342,NaN
+US-101,3,20,ramp,4,0.5,calm,4.650,4.474,4.280,NaN
+I-80,3,20,ramp,4,0.5,calm,1.417,1.405,1.389,NaN
+US-101,3,20,ramp,4,0.75,counted from the start,4.380,4.092,3.775,NaN
+I-80,3,20,ramp,4,0.75,counted from the start,1.336,1.310,1.250,NaN
+US-101,3,20,ramp,4,0.75,calm,4.380,4.213,4.029,NaN
+I-80,3,20,ramp,4,0.75,calm,1.336,1.315,1.289,NaN

@@ -1,0 +1,6 @@
+block,windows,faulty_windows,rmse5,rmse5_without_faulty,errors_above_20m,of_these_faulty,loop_cars,loop_cars_faulty
+C,81713,679,3.377,3.352,55,3,60,3
+C2,25512,82,3.300,3.289,22,1,60,2
+I1,98551,5262,4.109,3.977,156,44,30,13
+I2,124268,2488,3.546,3.449,147,40,30,4
+I3,142285,2454,3.398,3.318,107,27,30,9

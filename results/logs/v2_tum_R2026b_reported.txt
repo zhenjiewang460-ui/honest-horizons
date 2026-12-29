@@ -1,0 +1,18 @@
+FIRST RUN IN REAL MATLAB, V2 AS DELIVERED
+Transcribed from the author's message of 29 December 2026 (run in the author's MATLAB Online session). The original log.txt, summary.csv
+and report.md are in the author's MATLAB Drive (acceptance/). They were not copied here.
+
+Environment   TUM campus licence, MATLAB Online, R2026b Update 2 (26.2.0.3468271), GLNXA64, gcc
+              license('test') = 1 for Simulink and Deep Learning Toolbox
+Run           tum_acceptance, 00:40:37 to 00:41:25
+Verdict       FAILED: 8 passed, 1 failed, 1 not run
+
+T0-T6  PASS   145 m-files without syntax errors; locked GRU RMSE at 5 s 3.373 m (81,713 windows, 1,286 vehicles)
+T7     FAIL   stage 1 build ok, simulink/hh_closed_loop.slx was created
+              stage 2 compile failed at run_simulink:20, set_param(mdl,'SimulationCommand','update')
+              cause: hh_closed_loop/GRU Predictor/predictor, the size of output p is not completely set
+              Diagnostic Viewer, twice: incompatible array sizes [1 x 5] and [1 x 29], dimension 2,
+              hhStepPredictor.m line 34 column 12, zz-Us(1,:)
+              stages 3 (24 runs) and 4 (negative control) were NOT reached
+T8     PASS   gruLayer, complementary update gate, largest difference 4.17e-7
+T9     NOT RUN  blocks A and B are not in the V2 package

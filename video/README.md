@@ -1,0 +1,3 @@
+# Final demo video (4:57)
+
+`Honest-Horizons-V2.5-Demo-Final-Candidate.mp4`: 297 seconds, 1920 x 1080, 20 fps, English captions, no sound. First 273 s preserve the prior film, including the actual 14.5-second Simulink and Scope footage in scene 10 and 9.5 seconds of labelled original static evidence. At 4:33, the film adds the author-originated hypotheses, exact MATLAB comparison and division of human and AI roles. The end includes #GlobalStudentChallenge2026. All numbers remain from genuine results; no synthetic screen recordings, human trials, or safety guarantees. The prior review cut and source media are preserved privately.

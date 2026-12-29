@@ -1,0 +1,13 @@
+PASS  tGradient          back-propagation vs finite differences: max error 3.0e-11
+PASS  tBlank             inputs with K = 0 do not change when all leaders are changed
+PASS  tCausal            9037 windows: inputs identical after the future was randomised
+PASS  tLeaky             zero-phase filter reacts to the future (1.98 m), as intended for targets only
+PASS  tKalmanTwin        recursive vs batch Kalman filter: max difference 0.0e+00
+PASS  tWaveExact         max error 0.000 m up to 4.8 s (interpolation only)
+PASS  tEligibility       1 of 18070 eligible windows lost their future (no survivorship selection)
+PASS  tDelayedFeedback   a 5 s forecast issued at t influences intervals from t+5 s on, not earlier
+PASS  tConformal         mean coverage 0.900 for nominal 0.900
+PASS  tEmbargo           gap between blocks: A->B 61 s, B->C 223 s
+PASS  tStepTwin          98 forecasts, max |recursive - batch| = 0.0000 m
+PASS  tClosedLoop        4 controllers with noise, drop-outs and latency: finite, smallest gap 0.8 m
+ans = 1

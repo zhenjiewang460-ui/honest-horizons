@@ -1,0 +1,25 @@
+file in hf/,bytes,checksum
+hf_collect.m,783,25112406
+hf_figures.m,4826,911618596
+hf_make_traces.m,2427,226609052
+hf_noise.m,1403,76561679
+hf_ride.m,5143,983059509
+hf_run_all.m,450,8570230
+hf_twins.m,607,13791979
+hf_warning.m,5896,1314014875
+startup_hf.m,344,5148567
+src/hfCandidates.m,998,33927300
+src/hfControl.m,1497,78223815
+src/hfEpisodes.m,634,15154241
+src/hfIssue.m,443,7660598
+src/hfJerk.m,229,2112011
+src/hfJudge.m,808,24836760
+src/hfLoad.m,470,8671529
+src/hfLookAhead.m,1058,41527588
+src/hfMetrics.m,1230,57865298
+src/hfPath.m,543,10783976
+src/hfRollout.m,1228,54735929
+src/hfScore.m,457,8007616
+src/hfTwins.m,1268,59791980
+tests/hf_tests.m,6423,1565066453
+data/hf_traces.mat,11543404,1439156616

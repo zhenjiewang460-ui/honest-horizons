@@ -1,0 +1,5 @@
+C    81713 windows,  679 with a tracking fault (0.83 %) | RMSE at 5 s 3.377, without them 3.352 m | errors above 20 m:  55, of these faulty   3 | followed cars 60, faulty 3: 636 932 237 
+C2   25512 windows,   82 with a tracking fault (0.32 %) | RMSE at 5 s 3.300, without them 3.289 m | errors above 20 m:  22, of these faulty   1 | followed cars 60, faulty 2: 1668 1795 
+I1   98551 windows, 5262 with a tracking fault (5.34 %) | RMSE at 5 s 4.109, without them 3.977 m | errors above 20 m: 156, of these faulty  44 | followed cars 30, faulty 13: 3016 1897 573 1541 1898 2346 2401 2475 1924 2863 1847 835 307 
+I2  124268 windows, 2488 with a tracking fault (2.00 %) | RMSE at 5 s 3.546, without them 3.449 m | errors above 20 m: 147, of these faulty  40 | followed cars 30, faulty 4: 2423 1547 851 1908 
+I3  142285 windows, 2454 with a tracking fault (1.72 %) | RMSE at 5 s 3.398, without them 3.318 m | errors above 20 m: 107, of these faulty  27 | followed cars 30, faulty 9: 844 2142 673 1232 1214 1841 1517 1712 346 

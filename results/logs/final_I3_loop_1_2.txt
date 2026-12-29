@@ -1,0 +1,8 @@
+--- clean sensing: 15 vehicles
+                   min time gap      time below 0.9 s  rms jerk          strongest braking mean time gap     rms accel         smallest distance 
+reactive     Tg1.50 h0.0 k2 0.60 k1 0.12 s0 2.0 1.554    0.000    0.885    -1.923   1.968    0.561    1.809    
+reactive     Tg1.60 h0.0 k2 0.15 k1 0.55 s0 2.5 1.583    0.000    0.595    -1.643   2.146    0.564    1.838    
+preview CV   Tg1.70 h1.0 k2 0.40 k1 0.12 s0 2.0 1.682    0.001    0.786    -1.703   2.136    0.517    0.772    
+preview GRU  Tg1.60 h1.0 k2 0.40 k1 0.12 s0 2.0 0.989    0.017    0.458    -1.437   1.968    0.398    -3.890   
+GRU + bound  Tg1.50 h1.0 k2 0.40 k1 0.12 s0 2.0 1.399    0.003    0.434    -1.581   2.242    0.410    0.651    
+GRU + bound  Tg1.50 h1.0 k2 0.40 k1 0.12 s0 2.0 1.488    0.000    0.428    -1.322   2.236    0.378    1.835    

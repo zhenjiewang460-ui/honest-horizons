@@ -1,0 +1,55 @@
+set,tracks,controller,runs,contacts,below_1p5m,mean_smallest_m,worst_smallest_m,rms_jerk,mean_time_gap_s,contacts_from4s,below_1p5m_from4s
+C2,all,"reactive, tuned",60,0,0,8.516,1.623,0.477,1.961,0,0
+C2,all,"repaired (GRU + bound + fallback)",60,0,0,8.267,2.052,0.348,1.862,0,0
+C2,all,"without bound",60,0,3,7.907,1.008,0.348,1.764,0,3
+C2,all,"without fallback (V1 frozen)",60,0,2,8.076,0.691,0.365,1.855,0,2
+C2,all,"fixed intervals",60,0,0,8.294,2.052,0.351,1.874,0,0
+C2,all,"one visible leader",60,0,0,8.256,2.049,0.359,1.886,0,0
+C2,all,"training seed 2",60,0,0,8.333,2.049,0.367,1.867,0,0
+C2,all,"training seed 3",60,0,0,8.301,2.048,0.347,1.869,0,0
+C2,all,"preview, constant speed",60,0,1,8.622,1.487,0.675,1.984,0,1
+C2,without tracking faults,"reactive, tuned",58,0,0,8.370,1.623,0.473,1.964,0,0
+C2,without tracking faults,"repaired (GRU + bound + fallback)",58,0,0,8.124,2.052,0.347,1.868,0,0
+C2,without tracking faults,"without bound",58,0,3,7.763,1.008,0.347,1.768,0,3
+C2,without tracking faults,"without fallback (V1 frozen)",58,0,2,7.932,0.691,0.365,1.862,0,2
+C2,without tracking faults,"fixed intervals",58,0,0,8.157,2.052,0.350,1.880,0,0
+C2,without tracking faults,"one visible leader",58,0,0,8.112,2.049,0.358,1.893,0,0
+C2,without tracking faults,"training seed 2",58,0,0,8.196,2.049,0.365,1.873,0,0
+C2,without tracking faults,"training seed 3",58,0,0,8.164,2.048,0.347,1.875,0,0
+C2,without tracking faults,"preview, constant speed",58,0,1,8.459,1.487,0.668,1.986,0,1
+C2,with tracking faults,"reactive, tuned",2,0,0,12.760,12.130,0.614,1.859,0,0
+C2,with tracking faults,"repaired (GRU + bound + fallback)",2,0,0,12.401,11.413,0.371,1.680,0,0
+C2,with tracking faults,"without bound",2,0,0,12.082,10.774,0.381,1.655,0,0
+C2,with tracking faults,"without fallback (V1 frozen)",2,0,0,12.258,11.411,0.371,1.669,0,0
+C2,with tracking faults,"fixed intervals",2,0,0,12.273,11.158,0.378,1.691,0,0
+C2,with tracking faults,"one visible leader",2,0,0,12.419,11.449,0.366,1.692,0,0
+C2,with tracking faults,"training seed 2",2,0,0,12.308,11.226,0.409,1.701,0,0
+C2,with tracking faults,"training seed 3",2,0,0,12.271,11.153,0.372,1.693,0,0
+C2,with tracking faults,"preview, constant speed",2,0,0,13.366,13.343,0.856,1.914,0,0
+I-80,all,"reactive, tuned",90,0,0,7.713,1.618,0.641,2.099,0,0
+I-80,all,"repaired (GRU + bound + fallback)",90,0,0,7.972,1.835,0.446,2.135,0,0
+I-80,all,"without bound",90,1,10,7.268,-3.944,0.481,1.889,1,10
+I-80,all,"without fallback (V1 frozen)",90,0,2,7.811,0.651,0.449,2.129,0,2
+I-80,all,"fixed intervals",90,0,0,8.011,1.830,0.461,2.157,0,0
+I-80,all,"one visible leader",90,0,0,8.042,1.988,0.480,2.184,0,0
+I-80,all,"training seed 2",90,0,0,7.895,1.993,0.452,2.127,0,0
+I-80,all,"training seed 3",90,0,0,8.023,1.866,0.451,2.146,0,0
+I-80,all,"preview, constant speed",90,0,0,7.799,1.680,0.847,2.099,0,0
+I-80,without tracking faults,"reactive, tuned",64,0,0,7.915,1.618,0.564,2.084,0,0
+I-80,without tracking faults,"repaired (GRU + bound + fallback)",64,0,0,8.236,2.017,0.385,2.093,0,0
+I-80,without tracking faults,"without bound",64,0,5,7.572,0.291,0.411,1.876,0,5
+I-80,without tracking faults,"without fallback (V1 frozen)",64,0,1,8.085,0.651,0.387,2.083,0,1
+I-80,without tracking faults,"fixed intervals",64,0,0,8.286,2.016,0.402,2.119,0,0
+I-80,without tracking faults,"one visible leader",64,0,0,8.329,1.988,0.427,2.137,0,0
+I-80,without tracking faults,"training seed 2",64,0,0,8.138,2.003,0.400,2.093,0,0
+I-80,without tracking faults,"training seed 3",64,0,0,8.266,2.019,0.394,2.103,0,0
+I-80,without tracking faults,"preview, constant speed",64,0,0,7.999,1.680,0.780,2.078,0,0
+I-80,with tracking faults,"reactive, tuned",26,0,0,7.216,1.665,0.831,2.136,0,0
+I-80,with tracking faults,"repaired (GRU + bound + fallback)",26,0,0,7.321,1.835,0.594,2.240,0,0
+I-80,with tracking faults,"without bound",26,1,5,6.521,-3.944,0.652,1.923,1,5
+I-80,with tracking faults,"without fallback (V1 frozen)",26,0,1,7.136,0.674,0.602,2.241,0,1
+I-80,with tracking faults,"fixed intervals",26,0,0,7.334,1.830,0.607,2.250,0,0
+I-80,with tracking faults,"one visible leader",26,0,0,7.336,1.993,0.612,2.300,0,0
+I-80,with tracking faults,"training seed 2",26,0,0,7.296,1.993,0.580,2.212,0,0
+I-80,with tracking faults,"training seed 3",26,0,0,7.427,1.866,0.592,2.253,0,0
+I-80,with tracking faults,"preview, constant speed",26,0,0,7.307,1.785,1.012,2.151,0,0

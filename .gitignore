@@ -1,0 +1,7 @@
+cache/
+slprj/
+*.slxc
+*.asv
+*.autosave
+octave-workspace
+results/matlab_session.txt

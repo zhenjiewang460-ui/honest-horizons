@@ -1,0 +1,217 @@
+group,controller minus reactive,metric,difference,lower,upper
+"B, development","preview, accepted","rms",-0.0952,-0.1307,-0.0568
+"B, development","preview, accepted","share above jS",-0.1490,-0.1742,-0.1244
+"B, development","preview, accepted","longest episode [s]",-3.8250,-5.7958,-1.8292
+"B, development","preview, accepted","share in long episodes",-0.2028,-0.2801,-0.1237
+"B, development","preview, accepted","integral per min",-5.8910,-7.1074,-4.7067
+"B, development","preview, accepted","integral above jS per min",-4.3800,-5.4603,-3.3262
+"B, development","preview, accepted","p95",-0.2903,-0.3498,-0.2297
+"B, development","preview, accepted","p99",0.0334,-0.2030,0.2939
+"B, development","preview, accepted","peak",0.7187,0.2795,1.1313
+"B, development","preview, accepted","jolts per min",0.3121,0.0000,0.6718
+"B, development","preview, accepted","crest factor",2.5657,1.7376,3.3225
+"B, development","preview, accepted","fourth-power mean",0.0193,-0.0747,0.1188
+"B, development","preview, guard off","rms",-0.1509,-0.1774,-0.1238
+"B, development","preview, guard off","share above jS",-0.1557,-0.1815,-0.1303
+"B, development","preview, guard off","longest episode [s]",-4.0250,-5.9500,-2.1375
+"B, development","preview, guard off","share in long episodes",-0.2182,-0.3011,-0.1358
+"B, development","preview, guard off","integral per min",-6.9380,-8.0206,-5.9385
+"B, development","preview, guard off","integral above jS per min",-5.3701,-6.3035,-4.4730
+"B, development","preview, guard off","p95",-0.3557,-0.4051,-0.3050
+"B, development","preview, guard off","p99",-0.3465,-0.5363,-0.1281
+"B, development","preview, guard off","peak",-0.1731,-0.4960,0.1610
+"B, development","preview, guard off","jolts per min",-0.3901,-0.6940,-0.1150
+"B, development","preview, guard off","crest factor",1.0418,0.4539,1.5922
+"B, development","preview, guard off","fourth-power mean",-0.1701,-0.2352,-0.0935
+"US-101, C and C2","preview, accepted","rms",-0.1123,-0.1253,-0.1000
+"US-101, C and C2","preview, accepted","share above jS",-0.1554,-0.1647,-0.1464
+"US-101, C and C2","preview, accepted","longest episode [s]",-4.4892,-5.4217,-3.6042
+"US-101, C and C2","preview, accepted","share in long episodes",-0.2393,-0.2691,-0.2070
+"US-101, C and C2","preview, accepted","integral per min",-6.0701,-6.4797,-5.6656
+"US-101, C and C2","preview, accepted","integral above jS per min",-4.4588,-4.8212,-4.1202
+"US-101, C and C2","preview, accepted","p95",-0.2958,-0.3210,-0.2702
+"US-101, C and C2","preview, accepted","p99",-0.1425,-0.2275,-0.0529
+"US-101, C and C2","preview, accepted","peak",0.3509,0.1976,0.5021
+"US-101, C and C2","preview, accepted","jolts per min",0.1995,0.0618,0.3329
+"US-101, C and C2","preview, accepted","crest factor",1.9898,1.6725,2.2947
+"US-101, C and C2","preview, accepted","fourth-power mean",-0.0551,-0.0892,-0.0203
+"US-101, C and C2","preview, guard off","rms",-0.1398,-0.1521,-0.1271
+"US-101, C and C2","preview, guard off","share above jS",-0.1577,-0.1668,-0.1491
+"US-101, C and C2","preview, guard off","longest episode [s]",-4.6508,-5.5717,-3.7775
+"US-101, C and C2","preview, guard off","share in long episodes",-0.2441,-0.2731,-0.2119
+"US-101, C and C2","preview, guard off","integral per min",-6.5836,-7.0031,-6.1673
+"US-101, C and C2","preview, guard off","integral above jS per min",-4.9428,-5.3228,-4.5931
+"US-101, C and C2","preview, guard off","p95",-0.3309,-0.3530,-0.3093
+"US-101, C and C2","preview, guard off","p99",-0.3321,-0.4128,-0.2391
+"US-101, C and C2","preview, guard off","peak",-0.1804,-0.3267,-0.0264
+"US-101, C and C2","preview, guard off","jolts per min",-0.1720,-0.2954,-0.0557
+"US-101, C and C2","preview, guard off","crest factor",0.9940,0.7207,1.2811
+"US-101, C and C2","preview, guard off","fourth-power mean",-0.1558,-0.1878,-0.1200
+"I-80","preview, accepted","rms",-0.1275,-0.1514,-0.1023
+"I-80","preview, accepted","share above jS",-0.1544,-0.1677,-0.1414
+"I-80","preview, accepted","longest episode [s]",-3.3556,-4.4944,-2.3133
+"I-80","preview, accepted","share in long episodes",-0.1568,-0.1919,-0.1204
+"I-80","preview, accepted","integral per min",-7.1938,-7.9105,-6.4663
+"I-80","preview, accepted","integral above jS per min",-5.4465,-6.0538,-4.8191
+"I-80","preview, accepted","p95",-0.2996,-0.3656,-0.2256
+"I-80","preview, accepted","p99",-0.1699,-0.3222,-0.0102
+"I-80","preview, accepted","peak",0.0136,-0.2935,0.2857
+"I-80","preview, accepted","jolts per min",-0.1705,-0.4244,0.0970
+"I-80","preview, accepted","crest factor",1.5103,1.1479,1.8491
+"I-80","preview, accepted","fourth-power mean",-0.0864,-0.1542,-0.0203
+"I-80","preview, guard off","rms",-0.1952,-0.2135,-0.1764
+"I-80","preview, guard off","share above jS",-0.1600,-0.1723,-0.1478
+"I-80","preview, guard off","longest episode [s]",-3.6756,-4.7789,-2.7278
+"I-80","preview, guard off","share in long episodes",-0.1793,-0.2149,-0.1438
+"I-80","preview, guard off","integral per min",-8.7181,-9.3559,-8.1009
+"I-80","preview, guard off","integral above jS per min",-6.9133,-7.4802,-6.3362
+"I-80","preview, guard off","p95",-0.4344,-0.4762,-0.3945
+"I-80","preview, guard off","p99",-0.5687,-0.6905,-0.4427
+"I-80","preview, guard off","peak",-0.5682,-0.8661,-0.2767
+"I-80","preview, guard off","jolts per min",-0.8255,-1.0517,-0.5949
+"I-80","preview, guard off","crest factor",0.8527,0.4911,1.2150
+"I-80","preview, guard off","fourth-power mean",-0.2609,-0.3209,-0.2037
+"C","preview, accepted","rms",-0.1161,-0.1345,-0.0967
+"C","preview, accepted","share above jS",-0.1615,-0.1743,-0.1486
+"C","preview, accepted","longest episode [s]",-4.4200,-5.5533,-3.3067
+"C","preview, accepted","share in long episodes",-0.2555,-0.2922,-0.2201
+"C","preview, accepted","integral per min",-6.2988,-6.9207,-5.6720
+"C","preview, accepted","integral above jS per min",-4.6350,-5.1665,-4.0999
+"C","preview, accepted","p95",-0.3057,-0.3391,-0.2661
+"C","preview, accepted","p99",-0.1492,-0.2648,-0.0168
+"C","preview, accepted","peak",0.4163,0.2018,0.6264
+"C","preview, accepted","jolts per min",0.1422,-0.0663,0.3311
+"C","preview, accepted","crest factor",2.2424,1.7802,2.6699
+"C","preview, accepted","fourth-power mean",-0.0506,-0.0995,0.0009
+"C","preview, guard off","rms",-0.1503,-0.1667,-0.1338
+"C","preview, guard off","share above jS",-0.1646,-0.1773,-0.1521
+"C","preview, guard off","longest episode [s]",-4.7983,-5.8850,-3.7600
+"C","preview, guard off","share in long episodes",-0.2653,-0.3017,-0.2307
+"C","preview, guard off","integral per min",-6.8944,-7.4915,-6.3496
+"C","preview, guard off","integral above jS per min",-5.1953,-5.7297,-4.7219
+"C","preview, guard off","p95",-0.3401,-0.3691,-0.3124
+"C","preview, guard off","p99",-0.3992,-0.5120,-0.2848
+"C","preview, guard off","peak",-0.2776,-0.4897,-0.0715
+"C","preview, guard off","jolts per min",-0.2844,-0.5012,-0.1018
+"C","preview, guard off","crest factor",0.9419,0.5022,1.3503
+"C","preview, guard off","fourth-power mean",-0.1800,-0.2247,-0.1351
+"C2","preview, accepted","rms",-0.1084,-0.1250,-0.0909
+"C2","preview, accepted","share above jS",-0.1493,-0.1628,-0.1363
+"C2","preview, accepted","longest episode [s]",-4.5583,-6.0900,-3.1650
+"C2","preview, accepted","share in long episodes",-0.2231,-0.2752,-0.1730
+"C2","preview, accepted","integral per min",-5.8413,-6.3852,-5.2646
+"C2","preview, accepted","integral above jS per min",-4.2826,-4.7150,-3.8216
+"C2","preview, accepted","p95",-0.2859,-0.3211,-0.2474
+"C2","preview, accepted","p99",-0.1358,-0.2526,-0.0037
+"C2","preview, accepted","peak",0.2855,0.0895,0.4879
+"C2","preview, accepted","jolts per min",0.2647,0.1047,0.4303
+"C2","preview, accepted","crest factor",1.7371,1.3503,2.1303
+"C2","preview, accepted","fourth-power mean",-0.0596,-0.1047,-0.0109
+"C2","preview, guard off","rms",-0.1294,-0.1456,-0.1105
+"C2","preview, guard off","share above jS",-0.1509,-0.1641,-0.1381
+"C2","preview, guard off","longest episode [s]",-4.5033,-5.9750,-3.1550
+"C2","preview, guard off","share in long episodes",-0.2229,-0.2736,-0.1732
+"C2","preview, guard off","integral per min",-6.2728,-6.8422,-5.6828
+"C2","preview, guard off","integral above jS per min",-4.6903,-5.1717,-4.2011
+"C2","preview, guard off","p95",-0.3217,-0.3533,-0.2899
+"C2","preview, guard off","p99",-0.2649,-0.3756,-0.1163
+"C2","preview, guard off","peak",-0.0833,-0.2727,0.1406
+"C2","preview, guard off","jolts per min",-0.0441,-0.1598,0.0599
+"C2","preview, guard off","crest factor",1.0461,0.6905,1.4368
+"C2","preview, guard off","fourth-power mean",-0.1315,-0.1762,-0.0724
+"I1","preview, accepted","rms",-0.1170,-0.1611,-0.0690
+"I1","preview, accepted","share above jS",-0.1240,-0.1459,-0.1017
+"I1","preview, accepted","longest episode [s]",-3.5200,-5.3500,-1.8200
+"I1","preview, accepted","share in long episodes",-0.1147,-0.1742,-0.0576
+"I1","preview, accepted","integral per min",-6.3670,-7.6561,-4.9642
+"I1","preview, accepted","integral above jS per min",-5.0693,-6.2753,-3.7682
+"I1","preview, accepted","p95",-0.2368,-0.3620,-0.0936
+"I1","preview, accepted","p99",-0.1697,-0.4476,0.1073
+"I1","preview, accepted","peak",-0.3208,-1.0666,0.2057
+"I1","preview, accepted","jolts per min",-0.1037,-0.6370,0.4600
+"I1","preview, accepted","crest factor",0.8841,0.2379,1.4083
+"I1","preview, accepted","fourth-power mean",-0.1241,-0.2723,0.0035
+"I1","preview, guard off","rms",-0.2152,-0.2483,-0.1847
+"I1","preview, guard off","share above jS",-0.1332,-0.1536,-0.1134
+"I1","preview, guard off","longest episode [s]",-4.0467,-5.7867,-2.4567
+"I1","preview, guard off","share in long episodes",-0.1476,-0.2106,-0.0860
+"I1","preview, guard off","integral per min",-8.6239,-9.6451,-7.5848
+"I1","preview, guard off","integral above jS per min",-7.2395,-8.2493,-6.2318
+"I1","preview, guard off","p95",-0.4387,-0.5206,-0.3612
+"I1","preview, guard off","p99",-0.7417,-0.9735,-0.5314
+"I1","preview, guard off","peak",-1.2184,-1.8213,-0.8092
+"I1","preview, guard off","jolts per min",-1.2094,-1.6936,-0.7822
+"I1","preview, guard off","crest factor",-0.0797,-0.6093,0.4118
+"I1","preview, guard off","fourth-power mean",-0.3801,-0.4913,-0.2961
+"I2","preview, accepted","rms",-0.1190,-0.1629,-0.0753
+"I2","preview, accepted","share above jS",-0.1667,-0.1915,-0.1412
+"I2","preview, accepted","longest episode [s]",-3.7400,-6.5067,-1.1333
+"I2","preview, accepted","share in long episodes",-0.2117,-0.2749,-0.1489
+"I2","preview, accepted","integral per min",-7.4904,-8.9867,-6.0224
+"I2","preview, accepted","integral above jS per min",-5.5654,-6.8523,-4.3115
+"I2","preview, accepted","p95",-0.3058,-0.4160,-0.1793
+"I2","preview, accepted","p99",-0.0059,-0.2517,0.2522
+"I2","preview, accepted","peak",0.3511,0.0073,0.6890
+"I2","preview, accepted","jolts per min",0.1712,-0.2573,0.6726
+"I2","preview, accepted","crest factor",1.9114,1.4156,2.4502
+"I2","preview, accepted","fourth-power mean",-0.0219,-0.1140,0.0739
+"I2","preview, guard off","rms",-0.1804,-0.2153,-0.1498
+"I2","preview, guard off","share above jS",-0.1726,-0.1958,-0.1481
+"I2","preview, guard off","longest episode [s]",-4.3333,-6.8800,-2.0233
+"I2","preview, guard off","share in long episodes",-0.2437,-0.2999,-0.1868
+"I2","preview, guard off","integral per min",-8.8021,-10.1748,-7.4949
+"I2","preview, guard off","integral above jS per min",-6.8110,-8.0241,-5.6966
+"I2","preview, guard off","p95",-0.4245,-0.5028,-0.3558
+"I2","preview, guard off","p99",-0.3765,-0.5839,-0.1862
+"I2","preview, guard off","peak",-0.1631,-0.5021,0.1289
+"I2","preview, guard off","jolts per min",-0.5136,-0.9247,-0.1729
+"I2","preview, guard off","crest factor",1.3914,0.8656,1.9857
+"I2","preview, guard off","fourth-power mean",-0.1831,-0.2647,-0.1115
+"I3","preview, accepted","rms",-0.1465,-0.1849,-0.1029
+"I3","preview, accepted","share above jS",-0.1726,-0.1915,-0.1506
+"I3","preview, accepted","longest episode [s]",-2.8067,-3.8100,-1.7467
+"I3","preview, accepted","share in long episodes",-0.1441,-0.1958,-0.0754
+"I3","preview, accepted","integral per min",-7.7241,-8.7460,-6.7032
+"I3","preview, accepted","integral above jS per min",-5.7048,-6.5565,-4.8721
+"I3","preview, accepted","p95",-0.3562,-0.4578,-0.2318
+"I3","preview, accepted","p99",-0.3340,-0.5679,-0.0576
+"I3","preview, accepted","peak",0.0105,-0.4052,0.4345
+"I3","preview, accepted","jolts per min",-0.4635,-0.8316,-0.0240
+"I3","preview, accepted","crest factor",1.7354,1.1359,2.3897
+"I3","preview, accepted","fourth-power mean",-0.1131,-0.2131,-0.0035
+"I3","preview, guard off","rms",-0.1901,-0.2197,-0.1573
+"I3","preview, guard off","share above jS",-0.1742,-0.1922,-0.1518
+"I3","preview, guard off","longest episode [s]",-2.6467,-3.7267,-1.4567
+"I3","preview, guard off","share in long episodes",-0.1467,-0.2006,-0.0775
+"I3","preview, guard off","integral per min",-8.7283,-9.7190,-7.7785
+"I3","preview, guard off","integral above jS per min",-6.6893,-7.6077,-5.8712
+"I3","preview, guard off","p95",-0.4399,-0.5055,-0.3783
+"I3","preview, guard off","p99",-0.5878,-0.7642,-0.3826
+"I3","preview, guard off","peak",-0.3233,-0.8385,0.2489
+"I3","preview, guard off","jolts per min",-0.8217,-1.1728,-0.4436
+"I3","preview, guard off","crest factor",1.2465,0.5587,1.9423
+"I3","preview, guard off","fourth-power mean",-0.2196,-0.3199,-0.1084
+"I-80 without cars with tracking faults","preview, accepted","rms",-0.1246,-0.1507,-0.0966
+"I-80 without cars with tracking faults","preview, accepted","share above jS",-0.1583,-0.1730,-0.1430
+"I-80 without cars with tracking faults","preview, accepted","longest episode [s]",-3.3906,-4.8750,-2.0141
+"I-80 without cars with tracking faults","preview, accepted","share in long episodes",-0.1471,-0.1882,-0.1011
+"I-80 without cars with tracking faults","preview, accepted","integral per min",-7.0222,-7.8236,-6.2239
+"I-80 without cars with tracking faults","preview, accepted","integral above jS per min",-5.1969,-5.8765,-4.5239
+"I-80 without cars with tracking faults","preview, accepted","p95",-0.3137,-0.3789,-0.2413
+"I-80 without cars with tracking faults","preview, accepted","p99",-0.1562,-0.3250,0.0204
+"I-80 without cars with tracking faults","preview, accepted","peak",0.2532,0.0063,0.4952
+"I-80 without cars with tracking faults","preview, accepted","jolts per min",-0.0517,-0.3679,0.2759
+"I-80 without cars with tracking faults","preview, accepted","crest factor",1.7597,1.3761,2.1436
+"I-80 without cars with tracking faults","preview, accepted","fourth-power mean",-0.0609,-0.1274,0.0060
+"I-80 without cars with tracking faults","preview, guard off","rms",-0.1784,-0.1950,-0.1602
+"I-80 without cars with tracking faults","preview, guard off","share above jS",-0.1612,-0.1757,-0.1464
+"I-80 without cars with tracking faults","preview, guard off","longest episode [s]",-3.5906,-5.0484,-2.2359
+"I-80 without cars with tracking faults","preview, guard off","share in long episodes",-0.1632,-0.2029,-0.1176
+"I-80 without cars with tracking faults","preview, guard off","integral per min",-8.1134,-8.8024,-7.3634
+"I-80 without cars with tracking faults","preview, guard off","integral above jS per min",-6.2555,-6.8960,-5.6219
+"I-80 without cars with tracking faults","preview, guard off","p95",-0.3996,-0.4412,-0.3582
+"I-80 without cars with tracking faults","preview, guard off","p99",-0.4850,-0.5926,-0.3811
+"I-80 without cars with tracking faults","preview, guard off","peak",-0.3536,-0.5520,-0.1513
+"I-80 without cars with tracking faults","preview, guard off","jolts per min",-0.6205,-0.8805,-0.3679
+"I-80 without cars with tracking faults","preview, guard off","crest factor",0.9820,0.6085,1.3641
+"I-80 without cars with tracking faults","preview, guard off","fourth-power mean",-0.2188,-0.2598,-0.1763

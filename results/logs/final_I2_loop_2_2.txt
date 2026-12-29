@@ -1,0 +1,8 @@
+--- noise 0.3 m, V2X loss 30 %, latency 0.2 s: 15 vehicles
+                   min time gap      time below 0.9 s  rms jerk          strongest braking mean time gap     rms accel         smallest distance 
+reactive     Tg1.50 h0.0 k2 0.60 k1 0.12 s0 2.0 1.687    0.000    1.455    -2.042   2.084    0.644    1.553    
+reactive     Tg1.60 h0.0 k2 0.15 k1 0.55 s0 2.5 1.756    0.000    0.926    -1.689   2.224    0.628    2.104    
+preview CV   Tg1.70 h1.0 k2 0.40 k1 0.12 s0 2.0 1.873    0.000    1.345    -1.790   2.257    0.594    1.729    
+preview GRU  Tg1.60 h1.0 k2 0.40 k1 0.12 s0 2.0 1.724    0.000    0.630    -1.429   2.195    0.459    1.588    
+GRU + bound  Tg1.50 h1.0 k2 0.40 k1 0.12 s0 2.0 1.775    0.000    0.576    -1.214   2.335    0.429    2.155    
+GRU + bound  Tg1.50 h1.0 k2 0.40 k1 0.12 s0 2.0 1.773    0.000    0.582    -1.218   2.334    0.432    2.155    

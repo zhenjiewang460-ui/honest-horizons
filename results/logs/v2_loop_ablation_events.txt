@@ -1,0 +1,40 @@
+C2 none 0 part 2 of 4: 15 runs per controller
+22:30:50
+C2 none 0 part 1 of 4: 15 runs per controller
+22:30:55
+C2 none 0 part 3 of 4: 15 runs per controller
+22:31:12
+I1 none 0 part 1 of 2: 15 runs per controller
+22:34:13
+I1 none 0 part 2 of 2: 15 runs per controller
+22:34:38
+C2 none 0 part 4 of 4: 15 runs per controller
+22:35:18
+I2 none 0 part 2 of 2: 15 runs per controller
+22:38:16
+I2 none 0 part 1 of 2: 15 runs per controller
+22:38:59
+C brake 2 part 1 of 2: 29 runs per controller
+22:40:28
+I3 none 0 part 1 of 2: 15 runs per controller
+22:40:53
+C brake 2 part 2 of 2: 26 runs per controller
+22:41:43
+C brake 4 part 1 of 2: 29 runs per controller
+22:42:21
+I3 none 0 part 2 of 2: 15 runs per controller
+22:42:45
+C brake 4 part 2 of 2: 26 runs per controller
+22:42:49
+C brake 6 part 1 of 2: 29 runs per controller
+22:43:47
+C brake 6 part 2 of 2: 26 runs per controller
+22:44:10
+C brake 8 part 1 of 2: 29 runs per controller
+22:44:21
+C brake 8 part 2 of 2: 26 runs per controller
+22:44:53
+C cutin 4.5 part 1 of 2: 27 runs per controller
+22:45:07
+C cutin 4.5 part 2 of 2: 20 runs per controller
+22:45:09

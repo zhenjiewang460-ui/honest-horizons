@@ -1,0 +1,29 @@
+--- final pipeline on block C2, nominal 90 %
+constant  cover 1/3/5 s 0.919 0.939 0.954 [0.949 0.958] | width5 13.46 | winkler5 15.63 | by regime 0.95 0.94 0.95 0.97 0.96  | worst minute 0.00
+scaled    cover 1/3/5 s 0.909 0.908 0.909 [0.902 0.914] | width5 11.07 | winkler5 14.78 | by regime 0.93 0.90 0.91 0.91 0.91  | worst minute 0.00
+regime    cover 1/3/5 s 0.910 0.912 0.913 [0.907 0.919] | width5 11.22 | winkler5 14.80 | by regime 0.92 0.90 0.92 0.93 0.91  | worst minute 0.00
+online    cover 1/3/5 s 0.906 0.903 0.904 [0.897 0.910] | width5 10.88 | winkler5 14.77 | by regime 0.93 0.90 0.91 0.91 0.90  | worst minute 0.00
+--- final pipeline
+leaders 0: rmse 0.62 2.77 6.06  cover 0.89 0.91 0.91  | noise 0.0 m: rmse 0.50 1.75 3.42  cover 0.91 0.91 0.91  online 0.91 0.90 0.91 
+leaders 1: rmse 0.51 1.89 4.27  cover 0.91 0.92 0.93  | noise 0.1 m: rmse 0.55 1.84 3.52  cover 0.89 0.90 0.91  online 0.89 0.90 0.90 
+leaders 2: rmse 0.50 1.77 3.65  cover 0.91 0.91 0.92  | noise 0.3 m: rmse 0.67 2.00 3.72  cover 0.82 0.87 0.89  online 0.86 0.88 0.89 
+leaders 3: rmse 0.50 1.75 3.46  cover 0.91 0.91 0.92  | noise 0.6 m: rmse 0.89 2.42 4.50  cover 0.68 0.79 0.80  online 0.80 0.84 0.85 
+leaders 4: rmse 0.50 1.75 3.42  cover 0.91 0.91 0.91  | noise 1.0 m: rmse 1.42 3.20 5.60  cover 0.50 0.67 0.70  online 0.71 0.78 0.79 
+latency 0.0 s: rmse 0.50 1.75 3.42  cover 0.91 0.91 0.91  | compensated 0.50 1.75 3.42 
+latency 0.2 s: rmse 1.93 2.62 3.76  cover 0.13 0.73 0.85  | compensated 0.61 1.90 3.42 
+latency 0.4 s: rmse 3.73 4.19 4.88  cover 0.04 0.37 0.68  | compensated 0.72 2.06 3.42 
+latency 0.6 s: rmse 5.56 5.94 6.38  cover 0.03 0.18 0.43  | compensated 0.84 2.21 3.42 
+GRU K4 vs ridge K4                   -0.281 m [-0.323 -0.240]  -7.8 %
+GRU K4 vs IDM                        -1.195 m [-1.269 -1.115]  -26.6 %
+GRU K4 vs GRU K1                     -0.847 m [-0.919 -0.778]  -20.4 %
+GRU K1 vs GRU K0                     -1.664 m [-1.754 -1.589]  -28.6 %
+hybrid vs GRU K4                     -0.014 m [-0.025 -0.003]  -0.4 %
+zero-phase inputs vs causal (GRU)    -0.456 m [-0.477 -0.434]  -13.8 %
+closed loop clean, GRU+bound minus tuned reactive: jerk -0.112 [-0.132 -0.090], min time gap -0.198 [-0.250 -0.151]
+closed loop degraded, GRU+bound minus tuned reactive: jerk -0.349 [-0.368 -0.329], min time gap -0.083 [-0.135 -0.026]
+H1 supported     RMSE at 5 s vs ridge -0.28 m [-0.32 -0.24]; vs IDM -1.20 m [-1.27 -1.12]
+H2 supported     four leaders vs one: -20.4 %
+H3 supported     zero-phase inputs: -13.8 % at 5 s; -67 % at 1 s
+H4 supported     online coverage at 1/3/5 s: 0.906 0.903 0.904
+H5 refuted       rms jerk -24 %; mean time gap -0.11 s; time below 0.9 s +0.07 points; smallest distance 0.7 m vs 1.6 m
+C2: 25512 windows, 565 vehicles, mean speed 8.6 m/s | GRU 1 s with zero-phase inputs -67 %

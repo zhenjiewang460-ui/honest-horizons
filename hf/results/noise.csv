@@ -1,0 +1,11 @@
+case,rms,share above jS,p99,jolts per min
+"recorded drivers, smoothed over 1.1 s",5.616,0.748,18.655,7.342
+"recorded drivers, smoothed over 2.1 s",2.493,0.788,7.911,9.652
+"recorded drivers, smoothed over 3.1 s",1.564,0.762,4.637,15.626
+"recorded drivers, smoothed over 4.1 s",1.129,0.724,3.237,12.398
+"reactive, raw positions",0.494,0.460,1.494,0.465
+"preview, accepted, raw positions",0.379,0.297,1.279,0.608
+"preview, guard off, raw positions",0.344,0.294,1.070,0.181
+"reactive, smoothed positions",0.483,0.457,1.447,0.349
+"preview, accepted, smoothed positions",0.366,0.286,1.223,0.517
+"preview, guard off, smoothed positions",0.335,0.284,1.043,0.181

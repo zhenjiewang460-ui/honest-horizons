@@ -1,0 +1,56 @@
+--- clean sensing: 6 vehicles
+                   min time gap      time below 0.9 s  rms jerk          strongest braking mean time gap     rms accel         smallest distance 
+reactive     Tg1.50 h0.0 k2 0.60 k1 0.12 s0 2.0 1.549    0.000    0.769    -1.694   1.780    0.636    1.733    
+reactive     Tg1.60 h0.0 k2 0.15 k1 0.55 s0 2.5 1.575    0.000    0.495    -1.617   1.953    0.646    1.637    
+preview CV   Tg1.70 h1.0 k2 0.40 k1 0.12 s0 2.0 1.734    0.000    0.677    -1.589   1.972    0.604    1.778    
+preview GRU  Tg1.60 h1.0 k2 0.40 k1 0.12 s0 2.0 1.450    0.000    0.346    -1.142   1.841    0.493    2.597    
+GRU + bound  Tg1.50 h1.0 k2 0.40 k1 0.12 s0 2.0 1.473    0.000    0.353    -1.085   1.847    0.486    2.729    
+[1]-  Done                    timeout 250 octave --no-gui -q --eval "warning('off','all'); startup_hh; final_loop('B',$s,1,10);"
+--- noise 0.3 m, V2X loss 30 %, latency 0.2 s: 6 vehicles
+                   min time gap      time below 0.9 s  rms jerk          strongest braking mean time gap     rms accel         smallest distance 
+reactive     Tg1.50 h0.0 k2 0.60 k1 0.12 s0 2.0 1.663    0.000    1.384    -1.866   2.029    0.687    1.824    
+reactive     Tg1.60 h0.0 k2 0.15 k1 0.55 s0 2.5 1.692    0.000    0.859    -1.976   2.162    0.669    1.980    
+preview CV   Tg1.70 h1.0 k2 0.40 k1 0.12 s0 2.0 1.840    0.000    1.282    -1.737   2.210    0.647    1.922    
+preview GRU  Tg1.60 h1.0 k2 0.40 k1 0.12 s0 2.0 1.640    0.000    0.512    -1.234   2.067    0.509    2.619    
+GRU + bound  Tg1.50 h1.0 k2 0.40 k1 0.12 s0 2.0 1.694    0.000    0.501    -1.148   2.130    0.495    2.996    
+[2]+  Done                    timeout 250 octave --no-gui -q --eval "warning('off','all'); startup_hh; final_loop('B',$s,1,10);"
+--- final pipeline on block B, nominal 90 %
+constant  cover 1/3/5 s 0.913 0.933 0.947 [0.944 0.950] | width5 13.46 | winkler5 16.01 | by regime 0.91 0.95 0.95 0.96 0.95  | worst minute 0.92
+scaled    cover 1/3/5 s 0.906 0.905 0.904 [0.900 0.908] | width5 11.19 | winkler5 15.25 | by regime 0.90 0.91 0.90 0.91 0.91  | worst minute 0.88
+regime    cover 1/3/5 s 0.907 0.910 0.907 [0.903 0.911] | width5 11.32 | winkler5 15.27 | by regime 0.88 0.90 0.91 0.92 0.91  | worst minute 0.89
+online    cover 1/3/5 s 0.901 0.900 0.900 [0.896 0.904] | width5 11.04 | winkler5 15.25 | by regime 0.89 0.90 0.90 0.90 0.90  | worst minute 0.88
+--- final pipeline
+leaders 0: rmse 0.70 3.02 6.66  cover 0.88 0.90 0.89  | noise 0.0 m: rmse 0.56 1.88 3.62  cover 0.91 0.91 0.90  online 0.90 0.90 0.90 
+leaders 1: rmse 0.58 2.11 4.79  cover 0.91 0.90 0.90  | noise 0.1 m: rmse 0.61 1.95 3.70  cover 0.89 0.90 0.90  online 0.90 0.90 0.90 
+leaders 2: rmse 0.56 1.93 4.02  cover 0.91 0.90 0.90  | noise 0.3 m: rmse 0.73 2.13 3.94  cover 0.82 0.87 0.88  online 0.89 0.89 0.90 
+leaders 3: rmse 0.56 1.90 3.74  cover 0.91 0.90 0.91  | noise 0.6 m: rmse 0.93 2.53 4.69  cover 0.68 0.79 0.80  online 0.87 0.88 0.88 
+leaders 4: rmse 0.56 1.88 3.62  cover 0.91 0.91 0.90  | noise 1.0 m: rmse 1.45 3.34 5.89  cover 0.50 0.66 0.69  online 0.84 0.86 0.86 
+latency 0.0 s: rmse 0.56 1.88 3.62  cover 0.91 0.91 0.90  | compensated 0.56 1.88 3.62 
+latency 0.2 s: rmse 2.12 2.80 3.98  cover 0.16 0.71 0.85  | compensated 0.68 2.04 3.62 
+latency 0.4 s: rmse 4.11 4.53 5.21  cover 0.08 0.36 0.65  | compensated 0.81 2.19 3.62 
+latency 0.6 s: rmse 6.13 6.45 6.87  cover 0.06 0.20 0.41  | compensated 0.93 2.35 3.62 
+vehicles 1075 (train 1297)   traffic speed split-half r = 0.28
+time gap        raw r=0.69 [0.65 0.72]   adjusted r=0.70 [0.66 0.73]
+accel. s.d.     raw r=0.06 [0.00 0.13]   adjusted r=0.04 [-0.02 0.10]
+relative speed  raw r=0.18 [0.12 0.24]   adjusted r=0.21 [0.16 0.27]
+lateral wander  raw r=0.14 [0.07 0.20]   adjusted r=-0.02 [-0.08 0.05]
+coupling        raw r=0.30 [0.24 0.36]   adjusted r=0.12 [0.05 0.19]
+cluster ARI raw 0.14 0.12 0.15  | adjusted 0.13 0.05 0.02 
+same label  raw 0.78 0.61 0.58  | adjusted 0.82 0.58 0.64  | chance 0.78 0.50 0.62 
+GRU K4 vs ridge K4                   -0.458 m [-0.575 -0.338]  -11.9 %
+GRU K4 vs IDM                        -1.415 m [-1.544 -1.238]  -29.3 %
+GRU K4 vs GRU K1                     -1.086 m [-1.159 -1.012]  -24.2 %
+GRU K1 vs GRU K0                     -1.775 m [-1.842 -1.694]  -28.3 %
+hybrid vs GRU K4                     -0.015 m [-0.025 -0.003]  -0.4 %
+zero-phase inputs vs causal (GRU)    -0.526 m [-0.631 -0.463]  -15.4 %
+closed loop clean, GRU+bound minus tuned reactive: jerk -0.142 [-0.227 -0.070], min time gap -0.102 [-0.234 +0.109]
+closed loop degraded, GRU+bound minus tuned reactive: jerk -0.358 [-0.416 -0.314], min time gap +0.002 [-0.180 +0.240]
+H1 supported     RMSE at 5 s vs ridge -0.46 m [-0.58 -0.34]; vs IDM -1.41 m [-1.54 -1.24]
+H2 supported     four leaders vs one: -24.2 %
+H3 supported     zero-phase inputs: -15.4 % at 5 s; -65 % at 1 s
+H4 supported     online coverage at 1/3/5 s: 0.901 0.900 0.900
+H5 refuted       rms jerk -29 %; mean time gap -0.11 s; time below 0.9 s +0.00 points; smallest distance 2.7 m vs 1.6 m
+H6 supported     time gap r = 0.70; largest other r = 0.21; largest ARI = 0.15
+B: 76867 windows, 1503 vehicles, mean speed 9.2 m/s | GRU 1 s with zero-phase inputs -65 %
+
+[exited with code 0]

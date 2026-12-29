@@ -1,0 +1,2 @@
+time until the command is below -2 m/s2, median: reactive 1.30  V1 1.85  V2 0.95 s, n 22; median delay V1 0.60, V2 -0.40
+1.6 s after the start of braking: forecast for the next 3 s median 24.9 m, recorded+event 1.8 m

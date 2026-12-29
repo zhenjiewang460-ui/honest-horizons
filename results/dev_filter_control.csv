@@ -1,0 +1,6 @@
+inputs,model,rmse1,rmse2,rmse3,rmse4,rmse5,rmse_mean
+causal Kalman filter,ridge,0.528,1.201,1.983,2.874,3.865,2.108
+one-sided fit 1.1 s,ridge,0.557,1.233,2.020,2.914,3.908,2.141
+one-sided fit 2.1 s,ridge,0.608,1.287,2.077,2.975,3.971,2.190
+zero-phase 1.1 s,ridge,0.312,0.961,1.714,2.580,3.547,1.875
+zero-phase 2.1 s,ridge,0.177,0.832,1.567,2.411,3.356,1.745

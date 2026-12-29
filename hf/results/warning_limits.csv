@@ -1,0 +1,15 @@
+controller,score,correlation with the largest jerk 1 to 4 s ahead
+"reactive","jerk now",0.12
+"reactive","leader now",0.14
+"reactive","constant speed",0.22
+"reactive","constant acceleration",0.16
+"reactive","GRU",0.33
+"reactive","GRU with interval",0.33
+"reactive","true future (yardstick)",0.91
+"preview, accepted","jerk now",0.16
+"preview, accepted","leader now",0.11
+"preview, accepted","constant speed",0.20
+"preview, accepted","constant acceleration",0.16
+"preview, accepted","GRU",0.24
+"preview, accepted","GRU with interval",0.22
+"preview, accepted","true future (yardstick)",0.63

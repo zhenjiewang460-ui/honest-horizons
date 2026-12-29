@@ -1,0 +1,23 @@
+RUN OF V2.1 IN REAL MATLAB AND SIMULINK
+Transcribed from the author's message of 29 December 2026, which passes on what Dot ran and read in
+the author's MATLAB Online session. This is NOT the original log. The originals are in the author's
+MATLAB Drive: acceptance/20261229_014950_MATLAB_R2026b/ (log.txt, summary.csv, report.md, pictures).
+Consistency check here: the V2.1 package holds 149 m-files in the folders that T1 checks, V2 145.
+Both numbers equal the reported ones.
+
+Environment   TUM campus licence, MATLAB Online, R2026b Update 2
+01:49:33      precheck_simulink: build ok, compile ok, 74 ports, 0 wrong, PRECHECK PASSED
+01:49:50      tum_acceptance: ACCEPTED, 9 passed, 0 failed, 1 not run
+
+T0-T6  PASS     149 m-files, 0 syntax errors
+T7     PASS     stage 1 build ok: /MATLAB Drive/honest-horizons-v2.1/simulink/hh_closed_loop.slx
+                stage 2 compile ok
+                stage 3 24 runs, largest deviation 7.1e-15 (limit 1e-6)
+                stage 4 wrong actuator lag, deviation 3.8e-02 (must be large)
+                SIMULINK ACCEPTANCE PASSED
+T8     PASS     gruLayer, largest difference 4.17e-07
+T9     NOT RUN  optional, blocks A and B are not in the package
+
+Seen by Dot   Figure 4: gap and command of Simulink and of the reference loop lie on each other.
+Warning       MATLAB reported a second model of the same name on the path (the V2 folder). The output
+              names the V2.1 file. V2 was not deleted.

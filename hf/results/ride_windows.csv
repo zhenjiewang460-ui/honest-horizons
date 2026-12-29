@@ -1,0 +1,3 @@
+group,windows of 20 s,preview has lower rms,of these with more jolts,of these with higher peak,rank correlation rms-share,rms-longest,rms-p99,rms-peak,rms-jolts
+"US-101, C and C2",377,352,19,81,0.84,0.68,0.90,0.83,0.45
+"I-80",288,256,7,57,0.84,0.71,0.93,0.90,0.70

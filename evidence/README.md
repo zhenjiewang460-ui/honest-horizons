@@ -1,0 +1,3 @@
+# Evidence provenance
+
+The baseline acceptance run and the later rebuilt model are separate actual MATLAB/Simulink R2026b executions. `v21_acceptance/` contains the exact non-empty entries extracted from the original evidence archive; the original had four zero-byte entries, retained only in the private archive and excluded here. `hh_v21_rebuilt_slx.zip` is the actual later rebuilt SLX, independently reopened and compiled. `hf_matlab_r2026b_evidence_20261229.zip` and `hf2_matlab_author_evidence_20261229.zip` are the original unmodified MATLAB evidence files for the two add-ons. They contain logs, results, figures and the author result. No human trials or road safety certification.

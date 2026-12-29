@@ -1,0 +1,10 @@
+--- EXPLORATORY, block C, clean: 20 vehicles
+                   min time gap      time below 0.9 s  rms jerk          strongest braking mean time gap     rms accel         smallest distance 
+GRU + bound  Tg1.50 h1.0 k2 0.40 k1 0.12 s0 2.0 1.438    0.000    0.374    -1.398   1.993    0.521    0.822    
+GRU + bound  Tg1.50 h1.0 k2 0.40 k1 0.12 s0 2.0 1.469    0.000    0.361    -1.322   1.999    0.514    2.122    
+preview GRU  Tg1.60 h1.0 k2 0.40 k1 0.12 s0 2.0 1.440    0.000    0.356    -1.226   1.938    0.511    1.776    
+--- EXPLORATORY, block C, degraded: 20 vehicles
+                   min time gap      time below 0.9 s  rms jerk          strongest braking mean time gap     rms accel         smallest distance 
+GRU + bound  Tg1.50 h1.0 k2 0.40 k1 0.12 s0 2.0 1.678    0.000    0.522    -1.373   2.293    0.530    2.643    
+GRU + bound  Tg1.50 h1.0 k2 0.40 k1 0.12 s0 2.0 1.670    0.000    0.528    -1.448   2.287    0.532    2.258    
+preview GRU  Tg1.60 h1.0 k2 0.40 k1 0.12 s0 2.0 1.611    0.000    0.536    -1.361   2.135    0.527    1.976    

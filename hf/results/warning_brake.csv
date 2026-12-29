@@ -1,0 +1,9 @@
+braking of the followed car [m/s2],controller,runs with a jolt,median time from the cause to the jolt [s],share with at least 1 s,score,warned at least 1 s before the jolt,of these warnings issued before the cause
+4,"reactive",17,0.9,0.35,"constant acceleration",0.29,0.00
+4,"reactive",17,0.9,0.35,"GRU with interval",0.29,0.00
+4,"preview, accepted",23,0.7,0.17,"constant acceleration",0.04,0.00
+4,"preview, accepted",23,0.7,0.17,"GRU with interval",0.04,0.00
+8,"reactive",22,0.6,0.00,"constant acceleration",0.00,0.00
+8,"reactive",22,0.6,0.00,"GRU with interval",0.00,0.00
+8,"preview, accepted",23,0.5,0.04,"constant acceleration",0.00,0.00
+8,"preview, accepted",23,0.5,0.04,"GRU with interval",0.00,0.00

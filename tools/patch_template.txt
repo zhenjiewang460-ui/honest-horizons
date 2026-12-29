@@ -1,0 +1,67 @@
+function ok = apply_v2_1_patch(mode)
+%APPLY_V2_1_PATCH  Repair the signal sizes of the Simulink model in an unpacked V2.
+%   Put this file into the project folder, next to tum_acceptance.m, and run
+%     apply_v2_1_patch            patch, then precheck (build, compile, measured sizes)
+%     apply_v2_1_patch('test')    the same, then the complete, unchanged tum_acceptance
+%     apply_v2_1_patch('files')   patch only
+%   One file is replaced (simulink/build_hh_model.m), three are new (portSizes, setPortSizes,
+%   precheck_simulink). The old file and the model that did not compile are copied to
+%   acceptance/V2_before_patch_<date> first. Earlier acceptance folders are not touched.
+%   Before writing, the script proves that the test itself is the one of V2: runner,
+%   comparison, reference loop, step functions and network weights must be unchanged.
+%   STATUS when delivered: file handling tested in GNU Octave. Never run in MATLAB.
+if nargin<1, mode = 'precheck'; end
+assert(any(strcmp(mode,{'precheck','test','files'})),'unknown option %s',mode);
+root = fileparts(mfilename('fullpath')); ok = false;
+assert(exist(fullfile(root,'tum_acceptance.m'),'file')>0,'Put apply_v2_1_patch.m into the project folder, next to tum_acceptance.m.');
+%    file, fingerprint in V2 (-1: does not exist there), fingerprint after the patch
+N = {@NEW@};
+%    files that must be identical to V2, before and after
+K = {@SAME@};
+% ---- 1 check, nothing is written yet --------------------------------------------------
+for i = 1:size(K,1), assert(finger(root,K{i,1})==K{i,2},'%s is not the file of V2. Nothing was changed.',K{i,1}); end
+fprintf('1 check    %d files of test, reference and network identical to V2\n',size(K,1));
+now_ = zeros(size(N,1),1); for i = 1:size(N,1), now_(i) = finger(root,N{i,1}); end
+for i = 1:size(N,1), assert(any(now_(i)==[N{i,2:3}]),'%s was edited by hand. Nothing was changed.',N{i,1}); end
+C = cell(size(N,1),1); src = strrep(fileread([mfilename('fullpath') '.m']),char(13),'');
+for i = 1:size(N,1), C{i} = embedded(src,N{i,1}); assert(hash(uint8(C{i}))==N{i,3},'This patch file is damaged (%s). Download it again. Nothing was changed.',N{i,1}); end
+% ---- 2 keep the old state -------------------------------------------------------------
+if isequal(now_,[N{:,3}]'), fprintf('2 backup   not needed, the patch is already installed\n3 write    nothing to do\n');
+else
+    b = fullfile(root,'acceptance',['V2_before_patch_' datestr(now,'yyyymmdd_HHMMSS')]); mkdir(b); q = [N(:,1);{'simulink/hh_closed_loop.slx'}]; m = 0; %#ok<TNOW1,DATST>
+    for i = 1:numel(q)
+        f = fullfile(root,q{i}); if ~exist(f,'file'), continue, end
+        [~,s,x] = fileparts(f); [good,msg] = copyfile(f,fullfile(b,[s x])); assert(good,'backup failed: %s. Nothing was changed.',msg); m = m+1;
+    end
+    fprintf('2 backup   %d files in %s\n',m,strrep(b,[root filesep],''));
+    % ---- 3 write and read back ----
+    for i = 1:size(N,1)
+        h = fopen(fullfile(root,N{i,1}),'w'); assert(h>0,'cannot write %s',N{i,1}); fwrite(h,uint8(C{i})); fclose(h);
+        assert(finger(root,N{i,1})==N{i,3},'%s was not written correctly',N{i,1}); fprintf('3 write    ok %s\n',N{i,1});
+    end
+end
+for i = 1:size(K,1), assert(finger(root,K{i,1})==K{i,2},'%s changed unexpectedly',K{i,1}); end
+clear build_hh_model portSizes setPortSizes precheck_simulink; rehash;
+if strcmp(mode,'files'), ok = true; fprintf('Patch installed. Next: precheck_simulink, then tum_acceptance\n'); return, end
+% ---- 4 real Simulink ------------------------------------------------------------------
+if exist('OCTAVE_VERSION','builtin'), fprintf('4 precheck NOT RUN, needs MATLAB with Simulink\n'); return, end
+old = cd(root); back = onCleanup(@() cd(old)); %#ok<NASGU>
+startup_hh;
+fprintf('4 precheck with %s\n',which('build_hh_model')); assert(finger(fileparts(which('build_hh_model')),'build_hh_model.m')==N{1,3},'another copy of the project is first on the path');
+ok = precheck_simulink();
+if ok && strcmp(mode,'test'), r = tum_acceptance(); ok = strcmp(r.verdict,'ACCEPTED'); end
+end
+
+function h = finger(root,f)
+% Fingerprint of a file, -1 if it does not exist. Line ends of text files do not count.
+p = fullfile(root,f); h = -1; if ~exist(p,'file'), return, end
+k = fopen(p,'r'); b = fread(k,inf,'*uint8'); fclose(k); if strcmp(f(end-1:end),'.m'), b(b==13) = []; end
+h = hash(b);
+end
+function h = hash(b), h = 0; b = double(b); for i = 1:numel(b), h = mod(h*31+b(i),4294967296); end, end
+function t = embedded(src,f)
+n = char(10); a = strfind(src,[n '%<<< ' f n]); assert(isscalar(a),'%s is missing in this patch file',f); %#ok<CHARTEN>
+e = strfind(src,[n '%>>>' n]); e = e(find(e>a,1)); t = src(a+numel(f)+7:e); t = strrep([n t],[n '%:'],n); t = t(2:end);
+end
+
+% ===== new files, each line starts with %: ==============================================

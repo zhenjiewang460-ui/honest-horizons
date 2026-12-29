@@ -1,0 +1,43 @@
+# Size propagation on the ORIGINAL V2 diagram (Octave, tests/traceSizes.m). A model of Simulink's rules, not Simulink.
+builder in use: honest-horizons-v2/simulink/build_hh_model.m
+dry run: model graph complete, NO .slx written
+V2: 150 ports known, 37 ports open
+  open: Scene and History/features, input "gap"
+  open: Scene and History/features, input "vE"
+  open: Scene and History/features, output "z"
+  open: GRU Predictor/predictor, input "z"
+  open: GRU Predictor/predictor, output "p"
+  open: GRU Predictor/predictor, output "s"
+  open: Conformal Monitor/monitor, input "p"
+  open: Conformal Monitor/monitor, input "s"
+  open: Conformal Monitor/monitor, output "half"
+  open: Conformal Monitor/monitor, output "trust"
+  open: Risk-aware ACC/controller, input "gap"
+  open: Risk-aware ACC/controller, input "vE"
+  open: Risk-aware ACC/controller, input "p"
+  open: Risk-aware ACC/controller, input "half"
+  open: Risk-aware ACC/controller, input "trust"
+  open: Ego Vehicle/lag error, input 2
+  open: Ego Vehicle/lag error, output 1
+  open: Ego Vehicle/1 over tau, input 1
+  open: Ego Vehicle/1 over tau, output 1
+  open: Ego Vehicle/accel, input 1
+  open: Ego Vehicle/accel, output 1
+  open: Ego Vehicle/speed, input 1
+  open: Ego Vehicle/speed, output 1
+  open: Ego Vehicle/position, input 1
+  open: Ego Vehicle/position, output 1
+  open: Gap/gapcalc, input "sE"
+  open: Gap/gapcalc, output "gapEst"
+  open: Gap/gapcalc, output "gapTrue"
+  open: log_gap, input 1
+  open: log_v, input 1
+  open: log_a, input 1
+  open: log_p, input 1
+  open: log_half, input 1
+  open: log_trust, input 1
+  open: mux, input 1
+  open: mux, input 2
+  open: mux, input 3
+predictor H known: [8 31]
+scalar z, all sizes else correct: operator -: nonconformant arguments (op1 is 1x5, op2 is 1x29) (hhStepPredictor:34)

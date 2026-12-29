@@ -1,0 +1,5 @@
+block,windows,rmse5,median5,p95,p99,max,share_sq_error_worst_1pct,worst1pct_vehicles,worst1pct_too_far,backwards_share,above_leader_share,regime_mostly_in_worst,regime_share_worst,regime_share_all
+C,81713,3.377,1.998,6.58,10.03,43.9,0.172,338,0.405,0.0094,0.0066,free,0.207,0.117
+I1,98551,4.109,2.385,8.06,12.60,53.2,0.175,498,0.517,0.0026,0.0096,free,0.243,0.139
+I2,124268,3.546,1.968,6.91,10.93,65.1,0.204,506,0.475,0.0143,0.0075,accelerating,0.235,0.169
+I3,142285,3.398,1.919,6.69,10.22,99.2,0.187,577,0.461,0.0230,0.0079,accelerating,0.248,0.169

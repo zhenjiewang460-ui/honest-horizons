@@ -1,0 +1,7 @@
+hypothesis,verdict,evidence
+H1,supported,"RMSE at 5 s vs ridge -0.30 m [-0.34 -0.28]; vs IDM -1.27 m [-1.32 -1.22]"
+H2,supported,"four leaders vs one: -28.7 %"
+H3,supported,"zero-phase inputs: -14.6 % at 5 s; -65 % at 1 s"
+H4,supported,"online coverage at 1/3/5 s: 0.901 0.901 0.901"
+H5,supported,"rms jerk -29 %; mean time gap +0.00 s; time below 0.9 s +0.00 points; smallest distance 2.0 m vs 2.0 m"
+H7,supported,"static coverage 0.859 0.853 0.858; online 0.901 0.901 0.901"

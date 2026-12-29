@@ -1,0 +1,8 @@
+descriptor,r_raw,lo,hi,r_adjusted,lo,hi
+time gap,0.709,0.674,0.741,0.709,0.675,0.742
+accel. s.d.,0.164,0.096,0.236,0.184,0.116,0.258
+relative speed,-0.049,-0.112,0.016,0.034,-0.035,0.101
+lateral wander,0.167,0.095,0.231,0.090,0.018,0.157
+coupling,0.235,0.165,0.296,0.095,0.034,0.155
+cluster ARI k=2..4 raw,0.115,0.177,0.203
+cluster ARI k=2..4 adjusted,0.065,0.062,0.067

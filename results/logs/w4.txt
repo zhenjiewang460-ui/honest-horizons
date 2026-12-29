@@ -1,0 +1,14 @@
+final pipeline seed 1 (103 s)
+final pipeline seed 2 (138 s)
+final pipeline seed 3 (141 s)
+leaky seed 1
+leaky seed 2
+leaky seed 3
+plain 70 s
+robust 63 s
+part 1 vehicle  knn    s1 n=53985   0.54  1.19  1.95  2.83  3.85  2.08 (7 s)
+part 1 block    ridge  s1 n=53985   0.53  1.25  2.09  3.06  4.14  2.24 (3 s)
+part 2 sg21     ridge  s1 n=75736   0.18  0.83  1.57  2.41  3.36  1.74 (3 s)
+part 1 window   gru    s2 n=53985   0.45  1.01  1.65  2.39  3.23  1.76 (54 s)
+part 2 sg21     gru    s2 n=75736   0.17  0.72  1.33  2.05  2.87  1.49 (138 s)
+part 1 block    gru    s3 n=53985   0.47  1.08  1.77  2.59  3.51  1.90 (45 s)

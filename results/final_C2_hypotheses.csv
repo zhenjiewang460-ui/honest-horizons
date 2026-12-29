@@ -1,0 +1,7 @@
+comparison,diff_rmse5_m,lo,hi,percent
+GRU K4 vs ridge K4,-0.281,-0.323,-0.240,-7.8
+GRU K4 vs IDM,-1.195,-1.269,-1.115,-26.6
+GRU K4 vs GRU K1,-0.847,-0.919,-0.778,-20.4
+GRU K1 vs GRU K0,-1.664,-1.754,-1.589,-28.6
+hybrid vs GRU K4,-0.014,-0.025,-0.003,-0.4
+zero-phase inputs vs causal (GRU),-0.456,-0.477,-0.434,-13.8

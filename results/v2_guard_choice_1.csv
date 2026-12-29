@@ -1,0 +1,7 @@
+guard_mps2,contacts_brake2,contacts_brake4,contacts_brake6,contacts_brake8,contacts_cutin,worst_after_brake2,worst_after_brake4,worst_after_brake6,worst_after_brake8,worst_after_cutin,recorded_smallest_m,recorded_rms_jerk,recorded_time_gap_s,admissible
+reactive,0,0,0,0,0,1.754,1.008,0.6346,0.8602,1.574,1.552,0.5017,1.972,0
+off,0,13,10,9,0,0.7566,-2.4,-3.241,-3.159,3.623,2.102,0.3505,1.909,0
+-0.5,0,0,0,0,0,2.043,0.9067,0.279,0.06335,3.576,2.104,0.7386,2.016,1
+-1.0,0,0,0,2,0,2.042,0.8978,0.0477,-0.2049,3.649,2.102,0.7331,1.977,0
+-1.5,0,0,3,4,0,2.042,0.7297,-0.3199,-0.682,3.649,2.102,0.6436,1.948,0
+-2.0,0,0,6,6,0,1.832,0.7997,-1.002,-1.36,3.638,2.102,0.5037,1.926,0

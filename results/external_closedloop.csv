@@ -1,0 +1,25 @@
+data,sensing,controller,runs,rms_jerk,mean_time_gap_s,share_below_0p9s,mean_smallest_distance_m,worst_smallest_distance_m,runs_below_1p5m,runs_with_contact
+US-101 unseen minutes,clean,"reactive ACC, default",60,0.765,1.787,0.0000,8.10,1.30,1,0
+US-101 unseen minutes,clean,"reactive ACC, tuned",60,0.477,1.961,0.0000,8.86,1.62,0,0
+US-101 unseen minutes,clean,"preview, constant speed",60,0.673,1.976,0.0005,8.84,0.69,3,0
+US-101 unseen minutes,clean,"preview, GRU",60,0.344,1.845,0.0009,8.40,0.40,5,0
+US-101 unseen minutes,clean,"preview, GRU + 90 % bound",60,0.365,1.855,0.0007,8.24,0.69,2,0
+US-101 unseen minutes,clean,"preview, GRU + 90 % bound, tuned fallback",60,0.348,1.862,0.0000,8.47,2.05,0,0
+US-101 unseen minutes,degraded,"reactive ACC, default",60,1.398,2.041,0.0000,9.32,1.66,0,0
+US-101 unseen minutes,degraded,"reactive ACC, tuned",60,0.857,2.168,0.0000,9.80,2.02,0,0
+US-101 unseen minutes,degraded,"preview, constant speed",60,1.302,2.223,0.0000,10.20,1.79,0,0
+US-101 unseen minutes,degraded,"preview, GRU",60,0.529,2.083,0.0000,9.72,0.96,1,0
+US-101 unseen minutes,degraded,"preview, GRU + 90 % bound",60,0.508,2.125,0.0000,9.68,2.00,0,0
+US-101 unseen minutes,degraded,"preview, GRU + 90 % bound, tuned fallback",60,0.515,2.119,0.0000,9.57,2.00,0,0
+I-80 pooled,clean,"reactive ACC, default",90,0.941,1.916,0.0000,7.35,1.67,0,0
+I-80 pooled,clean,"reactive ACC, tuned",90,0.641,2.099,0.0000,8.05,1.62,0,0
+I-80 pooled,clean,"preview, constant speed",90,0.842,2.095,0.0005,8.09,0.61,2,0
+I-80 pooled,clean,"preview, GRU",90,0.472,1.974,0.0044,7.88,-3.89,10,1
+I-80 pooled,clean,"preview, GRU + 90 % bound",90,0.449,2.129,0.0009,8.09,0.65,2,0
+I-80 pooled,clean,"preview, GRU + 90 % bound, tuned fallback",90,0.446,2.135,0.0000,8.27,1.84,0,0
+I-80 pooled,degraded,"reactive ACC, default",90,1.500,2.173,0.0000,8.34,1.37,3,0
+I-80 pooled,degraded,"reactive ACC, tuned",90,0.977,2.307,0.0000,8.88,1.91,0,0
+I-80 pooled,degraded,"preview, constant speed",90,1.397,2.337,0.0000,9.15,1.44,1,0
+I-80 pooled,degraded,"preview, GRU",90,0.700,2.203,0.0014,8.92,-1.22,7,1
+I-80 pooled,degraded,"preview, GRU + 90 % bound",90,0.606,2.489,0.0000,9.49,2.12,0,0
+I-80 pooled,degraded,"preview, GRU + 90 % bound, tuned fallback",90,0.610,2.492,0.0000,9.44,2.12,0,0

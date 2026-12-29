@@ -1,0 +1,14 @@
+dry run: model graph complete, NO .slx written
+sizes: 215 ports known, 0 open; without both safeguards 57 open, z among them (the fault of V2)
+blocks 153, lines 167, MATLAB Function blocks 6
+fault case 1 mode 0: state 0.0e+00 forecast 0.0e+00 interval 0.0e+00 command 0.0e+00 speed 0.0e+00 gap 0.0e+00  no deviation
+fault case 1 mode 1: state 0.0e+00 forecast 0.0e+00 interval 0.0e+00 command 0.0e+00 speed 0.0e+00 gap 0.0e+00  no deviation
+fault case 1 mode 2: state 0.0e+00 forecast 0.0e+00 interval 0.0e+00 command 0.0e+00 speed 0.0e+00 gap 0.0e+00  no deviation
+fault case 1 mode 3: state 0.0e+00 forecast 0.0e+00 interval 0.0e+00 command 0.0e+00 speed 0.0e+00 gap 0.0e+00  no deviation
+fault case 2 mode 0: state 0.0e+00 forecast 0.0e+00 interval 0.0e+00 command 0.0e+00 speed 0.0e+00 gap 0.0e+00  no deviation
+fault case 2 mode 1: state 0.0e+00 forecast 0.0e+00 interval 0.0e+00 command 0.0e+00 speed 0.0e+00 gap 0.0e+00  no deviation
+fault case 2 mode 2: state 0.0e+00 forecast 0.0e+00 interval 0.0e+00 command 0.0e+00 speed 0.0e+00 gap 0.0e+00  no deviation
+fault case 2 mode 3: state 0.0e+00 forecast 0.0e+00 interval 0.0e+00 command 0.0e+00 speed 0.0e+00 gap 0.0e+00  no deviation
+model workspace is self-contained
+negative control (actuator lag 0.41 s): 2.4e-02, first deviation at sample 3 in "speed"
+dry run PASSED (wiring equals reference; not a Simulink result)

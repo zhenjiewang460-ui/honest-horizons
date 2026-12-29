@@ -1,0 +1,30 @@
+--- plain pipeline, trained and calibrated on A on block B, nominal 90 %
+constant  cover 1/3/5 s 0.944 0.935 0.943 [0.939 0.946] | width5 12.59 | winkler5 15.22 | by regime 0.91 0.94 0.94 0.96 0.95  | worst minute 0.89
+scaled    cover 1/3/5 s 0.941 0.934 0.939 [0.936 0.942] | width5 12.52 | winkler5 15.19 | by regime 0.94 0.94 0.93 0.94 0.94  | worst minute 0.92
+regime    cover 1/3/5 s 0.944 0.939 0.937 [0.934 0.940] | width5 12.51 | winkler5 15.21 | by regime 0.95 0.92 0.94 0.95 0.94  | worst minute 0.92
+online    cover 1/3/5 s 0.913 0.911 0.913 [0.909 0.917] | width5 11.24 | winkler5 14.84 | by regime 0.92 0.91 0.91 0.91 0.91  | worst minute 0.88
+--- plain pipeline, trained and calibrated on A
+leaders 0: rmse 0.78 3.49 7.59  cover 0.93 0.81 0.77  | noise 0.0 m: rmse 0.50 1.81 3.48  cover 0.94 0.94 0.94  online 0.91 0.91 0.91 
+leaders 1: rmse 0.57 2.48 5.91  cover 0.91 0.95 0.94  | noise 0.1 m: rmse 1.23 3.01 4.84  cover 0.52 0.71 0.82  online 0.85 0.87 0.89 
+leaders 2: rmse 0.52 1.97 4.45  cover 0.89 0.85 0.86  | noise 0.3 m: rmse 2.10 4.82 7.33  cover 0.29 0.46 0.61  online 0.82 0.85 0.86 
+leaders 3: rmse 0.52 1.91 3.92  cover 0.92 0.91 0.90  | noise 0.6 m: rmse 2.61 5.88 8.94  cover 0.23 0.39 0.52  online 0.81 0.83 0.85 
+leaders 4: rmse 0.50 1.81 3.48  cover 0.94 0.94 0.94  | noise 1.0 m: rmse 3.17 6.92 10.37  cover 0.19 0.34 0.47  online 0.79 0.82 0.84 
+latency 0.0 s: rmse 0.50 1.81 3.48  cover 0.94 0.94 0.94  | compensated 0.50 1.81 3.48 
+latency 0.2 s: rmse 2.11 2.79 3.95  cover 0.17 0.74 0.89  | compensated 0.63 1.96 3.48 
+latency 0.4 s: rmse 4.11 4.55 5.26  cover 0.08 0.39 0.71  | compensated 0.75 2.11 3.48 
+latency 0.6 s: rmse 6.13 6.48 6.95  cover 0.06 0.22 0.46  | compensated 0.87 2.26 3.48 
+--- robust pipeline, trained and calibrated on A on block B, nominal 90 %
+constant  cover 1/3/5 s 0.947 0.947 0.958 [0.955 0.961] | width5 14.46 | winkler5 16.66 | by regime 0.93 0.96 0.95 0.97 0.97  | worst minute 0.93
+scaled    cover 1/3/5 s 0.938 0.929 0.931 [0.927 0.934] | width5 12.69 | winkler5 15.84 | by regime 0.95 0.94 0.92 0.93 0.92  | worst minute 0.91
+regime    cover 1/3/5 s 0.935 0.933 0.936 [0.932 0.939] | width5 13.01 | winkler5 15.96 | by regime 0.95 0.92 0.93 0.96 0.94  | worst minute 0.91
+online    cover 1/3/5 s 0.911 0.908 0.909 [0.905 0.913] | width5 11.63 | winkler5 15.60 | by regime 0.94 0.92 0.90 0.91 0.90  | worst minute 0.88
+--- robust pipeline, trained and calibrated on A
+leaders 0: rmse 0.72 3.07 6.80  cover 0.92 0.88 0.88  | noise 0.0 m: rmse 0.58 1.91 3.65  cover 0.94 0.93 0.93  online 0.91 0.91 0.91 
+leaders 1: rmse 0.60 2.14 4.84  cover 0.94 0.92 0.91  | noise 0.1 m: rmse 0.61 1.95 3.70  cover 0.93 0.93 0.93  online 0.91 0.91 0.91 
+leaders 2: rmse 0.59 1.97 4.06  cover 0.94 0.92 0.92  | noise 0.3 m: rmse 0.73 2.13 3.96  cover 0.88 0.90 0.92  online 0.90 0.90 0.90 
+leaders 3: rmse 0.58 1.92 3.75  cover 0.95 0.94 0.93  | noise 0.6 m: rmse 0.93 2.54 4.85  cover 0.77 0.83 0.84  online 0.88 0.89 0.89 
+leaders 4: rmse 0.58 1.91 3.65  cover 0.94 0.93 0.93  | noise 1.0 m: rmse 1.43 3.36 6.24  cover 0.58 0.71 0.73  online 0.85 0.87 0.87 
+latency 0.0 s: rmse 0.58 1.91 3.65  cover 0.94 0.93 0.93  | compensated 0.58 1.91 3.65 
+latency 0.2 s: rmse 2.14 2.85 4.05  cover 0.21 0.75 0.88  | compensated 0.70 2.06 3.65 
+latency 0.4 s: rmse 4.13 4.58 5.30  cover 0.09 0.41 0.70  | compensated 0.83 2.22 3.65 
+latency 0.6 s: rmse 6.15 6.50 6.96  cover 0.07 0.24 0.47  | compensated 0.95 2.38 3.65 

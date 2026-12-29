@@ -1,0 +1,3 @@
+# Dataset licensing
+
+U.S. DOT Federal Highway Administration (2016), Next Generation Simulation (NGSIM) Vehicle Trajectories and Supporting Data, https://doi.org/10.21949/1504477. Official dataset and licence metadata: https://data.transportation.gov/api/views/8ect-6jqj. Original data and adaptations (including data matrices, stored trajectory/closed-loop runs and derived dataset files in `data/`, `hf/data/`, `hf2/data/` and supporting results/evidence) are provided under Creative Commons Attribution-ShareAlike 3.0, https://creativecommons.org/licenses/by-sa/3.0/. Modifications and mirror sources are described in `data/README.md`. MIT applies to the project's code and original documentation, not the dataset. No endorsement by the source or MathWorks is implied.

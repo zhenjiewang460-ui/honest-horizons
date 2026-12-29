@@ -1,0 +1,11 @@
+Edge cases, GNU Octave 8.4.0
+1  future scrambled after t* = 269 s: 9037 windows, largest input change 0 (recorded data)
+2  control: zero-phase speed at t0 does change, by up to 264 m/s
+3  5 % NaN and 1 % Inf in the sensors: finite, smallest distance 3.40 m (clean 3.24 m)
+4  leader lost for 2 s: finite, largest gap change 0.09 m
+5  sensor starts 0.5 s late: finite, smallest distance 3.24 m
+6  tracks of 1, 2, 6, 41 and 45 samples run
+7  standing leader: ego stops, smallest distance 2.00 m, final speed 0.000 m/s
+8  20000 random controller inputs: finite, lowest command -8.00 m/s^2, largest jerk 20.0 m/s^3
+9  2000 random predictor inputs: 0 not finite, negative or without width
+edge cases PASSED
